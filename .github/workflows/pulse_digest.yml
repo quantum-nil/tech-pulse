@@ -17,6 +17,7 @@ jobs:
   digest:
     runs-on: ubuntu-latest
     env:
+      GIT_DEFAULT_HASH: sha256
       GIT_AUTHOR_NAME: ${{ secrets.COMMIT_NAME || 'Nilavra Nag' }}
       GIT_AUTHOR_EMAIL: ${{ secrets.COMMIT_EMAIL || '224355465+quantum-nil@users.noreply.github.com' }}
     steps:
