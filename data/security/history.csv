@@ -1,0 +1,2 @@
+timestamp,content_hash,kev_total_catalog,latest_kev_cve,gh_advisories_count,latest_ghsa_id
+2026-12-21T18:02:27Z,bf1fc2faa1b17824,1861,CVE-2026-152070,15,GHSA-22pj-m7g6-rh43

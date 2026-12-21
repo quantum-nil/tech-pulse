@@ -1,0 +1,31 @@
+{
+  "updated_at": "2026-12-21T18:02:55Z",
+  "updated_label": "2026-12-21 18:00 UTC",
+  "digest_date": "2026-12-21",
+  "digest_hash": "5a9b3fa502c4ba6a",
+  "days_tracked": 1,
+  "total_snapshots": 4,
+  "top_keywords": {
+    "AI": 22,
+    "vulnerability": 16,
+    "agent": 14,
+    "Rust": 6,
+    "MCP": 5,
+    "Python": 4,
+    "security": 4,
+    "compiler": 1,
+    "LLM": 1
+  },
+  "latest_metrics": {
+    "date": "2026-12-21",
+    "updated_at": "2026-12-21T18:02:55Z",
+    "hn_avg_score": 286.1,
+    "hn_total_comments": 1749,
+    "gh_repos_tracked": 40,
+    "gh_top_stars": 28819,
+    "arxiv_papers": 20,
+    "kev_total": 1861,
+    "gh_advisories": 15,
+    "top_keyword": "AI"
+  }
+}

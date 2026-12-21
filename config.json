@@ -1,0 +1,47 @@
+{
+  "project_name": "Tech & AI Pulse",
+  "description": "An automated, open-source intelligence hub tracking Hacker News, rising GitHub repositories, arXiv CS/AI research, and CISA/GitHub security advisories.",
+  "hackernews": {
+    "top_limit": 15,
+    "show_limit": 10,
+    "ask_limit": 10
+  },
+  "github_radar": {
+    "categories": [
+      {
+        "name": "AI & ML",
+        "query": "topic:ai created:>{since} stars:>15",
+        "limit": 10
+      },
+      {
+        "name": "Developer Tools",
+        "query": "topic:cli created:>{since} stars:>10",
+        "limit": 10
+      },
+      {
+        "name": "Security & Privacy",
+        "query": "topic:security created:>{since} stars:>5",
+        "limit": 10
+      },
+      {
+        "name": "Systems & Cloud",
+        "query": "language:Rust created:>{since} stars:>15",
+        "limit": 10
+      }
+    ],
+    "lookback_days": 14
+  },
+  "arxiv": {
+    "categories": ["cs.AI", "cs.LG", "cs.CL", "cs.CR", "cs.SE"],
+    "max_results": 20
+  },
+  "security": {
+    "kev_limit": 15,
+    "gh_advisories_limit": 15
+  },
+  "keywords": [
+    "AI", "LLM", "agent", "transformer", "diffusion", "Rust", "Python",
+    "TypeScript", "Kubernetes", "security", "vulnerability", "CVE", "zero-day",
+    "open source", "database", "compiler", "GPU", "inference", "MCP", "WebAssembly"
+  ]
+}

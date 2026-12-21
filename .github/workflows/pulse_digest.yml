@@ -1,0 +1,71 @@
+name: Tech Pulse — Digest, Chart & README Refresh
+
+on:
+  schedule:
+    # Runs every 6 hours UTC (4 runs/day)
+    - cron: "35 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tech-pulse-repo-write
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    env:
+      GIT_AUTHOR_NAME: ${{ secrets.COMMIT_NAME || 'Nilavra Nag' }}
+      GIT_AUTHOR_EMAIL: ${{ secrets.COMMIT_EMAIL || '224355465+quantum-nil@users.noreply.github.com' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Configure git identity
+        run: |
+          git config user.name "$GIT_AUTHOR_NAME"
+          git config user.email "$GIT_AUTHOR_EMAIL"
+
+      - name: Build & commit daily digest and metrics
+        run: |
+          MSG=$(python3 scripts/build_digest.py || true)
+          echo "$MSG"
+          if [ -n "$(git status --porcelain digests data/stats/daily_metrics.csv data/stats/summary.json)" ]; then
+            git add digests data/stats/daily_metrics.csv data/stats/summary.json
+            SUMMARY=$(echo "$MSG" | sed 's/^UPDATED: //')
+            git commit -m "docs(digest): ${SUMMARY:-update daily intelligence digest}"
+          fi
+
+      - name: Regenerate & commit trend SVG chart
+        run: |
+          python3 scripts/build_chart.py
+          if [ -n "$(git status --porcelain data/stats/trend_chart.svg)" ]; then
+            git add data/stats/trend_chart.svg
+            git commit -m "chore(chart): refresh cross-feed trend dashboard SVG"
+          fi
+
+      - name: Refresh & commit README dashboard
+        run: |
+          python3 scripts/update_readme.py
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git add README.md
+            git commit -m "docs(readme): refresh live intelligence dashboard"
+          fi
+
+      - name: Push new commits
+        run: |
+          if [ "$(git rev-list --count @{u}..HEAD)" -gt 0 ]; then
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No new commits to push."
+          fi

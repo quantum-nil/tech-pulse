@@ -1,0 +1,286 @@
+{
+  "source": "security",
+  "updated_at": "2026-12-21T18:02:27Z",
+  "updated_label": "2026-12-21 18:00 UTC",
+  "content_hash": "bf1fc2faa1b17824",
+  "stats": {
+    "kev_total_catalog": 1861,
+    "gh_advisories_count": 15,
+    "latest_kev_cve": "CVE-2026-152070",
+    "latest_ghsa_id": "GHSA-22pj-m7g6-rh43"
+  },
+  "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-152070",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-152079",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146859",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146857",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155117",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155112",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-151754",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2022-32793",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2022-26771",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown"
+    }
+  ],
+  "gh_advisories": [
+    {
+      "ghsa_id": "GHSA-22pj-m7g6-rh43",
+      "cve_id": "CVE-2026-59182",
+      "severity": "MEDIUM",
+      "summary": "ShellHub passes untrusted environment variables into SSH sessions",
+      "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
+      "published_at": "2026-12-21"
+    },
+    {
+      "ghsa_id": "GHSA-v4w4-w6jm-frqw",
+      "cve_id": "CVE-2024-52808",
+      "severity": "MEDIUM",
+      "summary": "Minder emails have HTML injection through organization names",
+      "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
+      "published_at": "2026-12-21"
+    },
+    {
+      "ghsa_id": "GHSA-4j9p-q6f9-vmwg",
+      "cve_id": "CVE-2026-136173",
+      "severity": "LOW",
+      "summary": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-25pm-c39m-65gr",
+      "cve_id": "CVE-2026-120350",
+      "severity": "MEDIUM",
+      "summary": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-gw7g-m6j7-48mw",
+      "cve_id": "CVE-2026-110737",
+      "severity": "LOW",
+      "summary": "Vaadin Flow push endpoint permits cross-origin reads",
+      "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-r86g-382c-jjp2",
+      "cve_id": "CVE-2026-34583",
+      "severity": "HIGH",
+      "summary": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-gwfx-7pfc-xg68",
+      "cve_id": "CVE-2026-91860",
+      "severity": "MEDIUM",
+      "summary": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-7574-87vg-px7c",
+      "cve_id": "CVE-2026-93547",
+      "severity": "MEDIUM",
+      "summary": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-m257-f4fp-gr9f",
+      "cve_id": "CVE-2026-61657",
+      "severity": "HIGH",
+      "summary": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+      "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-w2xj-4v44-6rqr",
+      "cve_id": "",
+      "severity": "HIGH",
+      "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+      "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-fv8q-rwj8-2c55",
+      "cve_id": "",
+      "severity": "MEDIUM",
+      "summary": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+      "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-5948-5q78-cvg6",
+      "cve_id": "",
+      "severity": "HIGH",
+      "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+      "published_at": "2026-12-18"
+    },
+    {
+      "ghsa_id": "GHSA-w8m6-r35w-9xrq",
+      "cve_id": "CVE-2026-59872",
+      "severity": "HIGH",
+      "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
+      "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+      "published_at": "2026-12-17"
+    },
+    {
+      "ghsa_id": "GHSA-x786-6gw9-p85p",
+      "cve_id": "CVE-2026-143945",
+      "severity": "CRITICAL",
+      "summary": "Node.js: V8's JSON parser has a use-after-free",
+      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+      "published_at": "2026-12-17"
+    },
+    {
+      "ghsa_id": "GHSA-v8x5-rchq-jr47",
+      "cve_id": "CVE-2026-68540",
+      "severity": "HIGH",
+      "summary": "fulgur denial of service via quadratic style processing",
+      "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
+      "published_at": "2026-12-17"
+    }
+  ]
+}
