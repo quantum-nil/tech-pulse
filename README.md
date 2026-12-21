@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-21 18:00 UTC` · **Days Tracked:** `1` · **Total Snapshots:** `4`
+> **Last Refreshed:** `2026-12-21 18:00 UTC` · **Days Tracked:** `1` · **Total Snapshots:** `6`
 
 ## Live Trend Dashboard
 
@@ -17,8 +17,8 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-21 18:00 UTC` | Avg score `286.1` · `1749` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-21 18:00 UTC` | `40` repos · top `28819★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-21 18:00 UTC` | Avg score `270.3` · `1607` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-21 18:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-21 18:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-21 18:00 UTC` | `1861` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
@@ -28,18 +28,18 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Pi Roam](https://pi.dev/roam) — **153 pts**, 40 comments ([HN](https://news.ycombinator.com/item?id=50993391))
-- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — **118 pts**, 37 comments ([HN](https://news.ycombinator.com/item?id=50992330))
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) — **231 pts**, 64 comments ([HN](https://news.ycombinator.com/item?id=50990663))
-- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) — **138 pts**, 61 comments ([HN](https://news.ycombinator.com/item?id=50991498))
-- [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/) — **147 pts**, 43 comments ([HN](https://news.ycombinator.com/item?id=50991037))
+- [Pi Roam](https://pi.dev/roam) — **202 pts**, 68 comments ([HN](https://news.ycombinator.com/item?id=50993391))
+- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — **134 pts**, 45 comments ([HN](https://news.ycombinator.com/item?id=50992330))
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) — **240 pts**, 67 comments ([HN](https://news.ycombinator.com/item?id=50990663))
+- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) — **146 pts**, 66 comments ([HN](https://news.ycombinator.com/item?id=50991498))
+- [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/) — **157 pts**, 45 comments ([HN](https://news.ycombinator.com/item?id=50991037))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) (2435★, `Rust`) — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj…
 - **Developer Tools:** [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (8334★, `Python`) — Your own uncensored AI on your computer or phone. One command checks your device, picks t…
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
-- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (28819★, `Rust`) — No description provided.
+- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (28870★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
