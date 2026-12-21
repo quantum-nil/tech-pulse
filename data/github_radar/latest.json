@@ -1,14 +1,14 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-21T18:02:55Z",
+  "updated_at": "2026-12-21T18:21:08Z",
   "updated_label": "2026-12-21 18:00 UTC",
   "lookback_days": 14,
-  "content_hash": "0d14a897464eb6de",
+  "content_hash": "4b91cc02ab1e953a",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
     "top_repo": "anthropics/rattle",
-    "top_repo_stars": 28819
+    "top_repo_stars": 28870
   },
   "categories": {
     "AI & ML": [
@@ -68,7 +68,7 @@
         "url": "https://github.com/MassLab-SII/WorldAAKit",
         "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and rob…",
         "language": "Python",
-        "stars": 471,
+        "stars": 473,
         "forks": 18,
         "open_issues": 0,
         "created_at": "2026-12-08",
@@ -102,7 +102,7 @@
         "url": "https://github.com/gmidave/ai-motion-studio",
         "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
         "language": "Shell",
-        "stars": 365,
+        "stars": 367,
         "forks": 48,
         "open_issues": 0,
         "created_at": "2026-12-17",
@@ -112,40 +112,6 @@
           "manim",
           "motion-graphics",
           "remotion"
-        ]
-      },
-      {
-        "full_name": "lock2049/nextjs-app-router-kit",
-        "url": "https://github.com/lock2049/nextjs-app-router-kit",
-        "description": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-        "language": "JavaScript",
-        "stars": 292,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-21",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "ai-agents",
-          "ai-avatar-video",
-          "ai-image-generation"
-        ]
-      },
-      {
-        "full_name": "embersocket/docs-ai-kit",
-        "url": "https://github.com/embersocket/docs-ai-kit",
-        "description": "Production Agent Skills for Docs & Ai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-        "language": "JavaScript",
-        "stars": 292,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-21",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "ai-agents",
-          "anthropic",
-          "claude-code"
         ]
       },
       {
@@ -170,9 +136,9 @@
         "url": "https://github.com/ftooling/fcode",
         "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
         "language": "Rust",
-        "stars": 200,
+        "stars": 201,
         "forks": 4,
-        "open_issues": 13,
+        "open_issues": 15,
         "created_at": "2026-12-17",
         "topics": [
           "acp",
@@ -180,6 +146,40 @@
           "ai",
           "ai-agent",
           "cli"
+        ]
+      },
+      {
+        "full_name": "bharinosha/best-ai-stocks",
+        "url": "https://github.com/bharinosha/best-ai-stocks",
+        "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
+        "language": "Python",
+        "stars": 198,
+        "forks": 6,
+        "open_issues": 0,
+        "created_at": "2026-12-17",
+        "topics": [
+          "ai",
+          "ai-stocks",
+          "best-ai-stocks",
+          "cli",
+          "dow-jones"
+        ]
+      },
+      {
+        "full_name": "OskarGroth/ZeroKit",
+        "url": "https://github.com/OskarGroth/ZeroKit",
+        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+        "language": "Swift",
+        "stars": 188,
+        "forks": 5,
+        "open_issues": 0,
+        "created_at": "2026-12-18",
+        "topics": [
+          "accessibility",
+          "ai",
+          "appkit",
+          "ios",
+          "macos"
         ]
       }
     ],
@@ -190,7 +190,7 @@
         "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Oll…",
         "language": "Python",
         "stars": 8334,
-        "forks": 911,
+        "forks": 912,
         "open_issues": 71,
         "created_at": "2026-12-10",
         "topics": [
@@ -240,9 +240,9 @@
         "url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stars": 1036,
+        "stars": 1038,
         "forks": 88,
-        "open_issues": 9,
+        "open_issues": 8,
         "created_at": "2026-12-14",
         "topics": [
           "ai-agents",
@@ -274,7 +274,7 @@
         "url": "https://github.com/xsser/agx",
         "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex…",
         "language": "Python",
-        "stars": 788,
+        "stars": 790,
         "forks": 89,
         "open_issues": 4,
         "created_at": "2026-12-12",
@@ -388,23 +388,6 @@
           "kde-plasma",
           "linux",
           "live-iso"
-        ]
-      },
-      {
-        "full_name": "EstebanHartman68/solana-security-kit",
-        "url": "https://github.com/EstebanHartman68/solana-security-kit",
-        "description": "Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-        "language": "JavaScript",
-        "stars": 292,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-21",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "anthropic",
-          "browser-agent-type-safety",
-          "claude-code"
         ]
       },
       {
@@ -525,6 +508,23 @@
           "hashicorp-consul",
           "hashicorp-nomad"
         ]
+      },
+      {
+        "full_name": "Hidayat-claudia/teleport",
+        "url": "https://github.com/Hidayat-claudia/teleport",
+        "description": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg…",
+        "language": "Rust",
+        "stars": 189,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "firewall",
+          "go",
+          "quantum-teleportation",
+          "rendering",
+          "security"
+        ]
       }
     ],
     "Systems & Cloud": [
@@ -533,9 +533,9 @@
         "url": "https://github.com/anthropics/rattle",
         "description": "No description provided.",
         "language": "Rust",
-        "stars": 28819,
-        "forks": 2318,
-        "open_issues": 575,
+        "stars": 28870,
+        "forks": 2325,
+        "open_issues": 576,
         "created_at": "2026-12-17",
         "topics": []
       },
@@ -544,7 +544,7 @@
         "url": "https://github.com/lymvista/DeskDive",
         "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any m…",
         "language": "Rust",
-        "stars": 4884,
+        "stars": 4886,
         "forks": 532,
         "open_issues": 47,
         "created_at": "2026-12-15",
@@ -561,8 +561,8 @@
         "url": "https://github.com/stencil-hq/tern",
         "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
         "language": "Rust",
-        "stars": 2440,
-        "forks": 211,
+        "stars": 2447,
+        "forks": 212,
         "open_issues": 106,
         "created_at": "2026-12-08",
         "topics": [
@@ -606,9 +606,9 @@
         "url": "https://github.com/aliumutidiz/frame-rust",
         "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with l…",
         "language": "Rust",
-        "stars": 1153,
-        "forks": 49,
-        "open_issues": 13,
+        "stars": 1157,
+        "forks": 51,
+        "open_issues": 12,
         "created_at": "2026-12-13",
         "topics": [
           "animated-wallpaper",
@@ -623,9 +623,9 @@
         "url": "https://github.com/larp-more-better/larp-more-better",
         "description": "No description provided.",
         "language": "Rust",
-        "stars": 1152,
+        "stars": 1154,
         "forks": 71,
-        "open_issues": 327,
+        "open_issues": 328,
         "created_at": "2026-12-10",
         "topics": []
       },
@@ -634,9 +634,9 @@
         "url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stars": 1036,
+        "stars": 1038,
         "forks": 88,
-        "open_issues": 9,
+        "open_issues": 8,
         "created_at": "2026-12-14",
         "topics": [
           "ai-agents",
