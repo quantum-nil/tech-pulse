@@ -1,15 +1,15 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-21T18:02:21Z",
+  "updated_at": "2026-12-21T18:21:04Z",
   "updated_label": "2026-12-21 18:00 UTC",
-  "content_hash": "9be19c7adb5cac9e",
+  "content_hash": "729f09c96af1f66e",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 286.1,
-    "max_top_score": 1175,
-    "total_comments": 1749
+    "avg_top_score": 270.3,
+    "max_top_score": 1189,
+    "total_comments": 1607
   },
   "keywords": {
     "AI": 4,
@@ -23,8 +23,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50993391",
       "domain": "pi.dev",
       "by": "warthog",
-      "score": 153,
-      "comments": 40,
+      "score": 202,
+      "comments": 68,
       "time": 1797872756
     },
     {
@@ -34,8 +34,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50992330",
       "domain": "research.jfrog.com",
       "by": "acossta",
-      "score": 118,
-      "comments": 37,
+      "score": 134,
+      "comments": 45,
       "time": 1797868202
     },
     {
@@ -45,8 +45,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50990663",
       "domain": "openai.com",
       "by": "chaos_emergent",
-      "score": 231,
-      "comments": 64,
+      "score": 240,
+      "comments": 67,
       "time": 1797861381
     },
     {
@@ -56,8 +56,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50991498",
       "domain": "math.columbia.edu",
       "by": "jjgreen",
-      "score": 138,
-      "comments": 61,
+      "score": 146,
+      "comments": 66,
       "time": 1797865005
     },
     {
@@ -67,8 +67,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50991037",
       "domain": "darktable.org",
       "by": "xiaoyu2006",
-      "score": 147,
-      "comments": 43,
+      "score": 157,
+      "comments": 45,
       "time": 1797863154
     },
     {
@@ -78,8 +78,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50991112",
       "domain": "quantamagazine.org",
       "by": "ourmandave",
-      "score": 140,
-      "comments": 67,
+      "score": 145,
+      "comments": 73,
       "time": 1797863494
     },
     {
@@ -89,8 +89,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50989948",
       "domain": "cam.ac.uk",
       "by": "frostbyte7",
-      "score": 225,
-      "comments": 74,
+      "score": 236,
+      "comments": 77,
       "time": 1797857686
     },
     {
@@ -100,20 +100,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50993159",
       "domain": "cardiff.ac.uk",
       "by": "giuliomagnifico",
-      "score": 36,
-      "comments": 17,
+      "score": 42,
+      "comments": 26,
       "time": 1797871761
-    },
-    {
-      "id": 50991352,
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "hn_url": "https://news.ycombinator.com/item?id=50991352",
-      "domain": "simmsreeve.com",
-      "by": "ISNIT",
-      "score": 733,
-      "comments": 343,
-      "time": 1797864465
     },
     {
       "id": 50988234,
@@ -122,7 +111,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50988234",
       "domain": "blogs.igalia.com",
       "by": "robin_reala",
-      "score": 351,
+      "score": 353,
       "comments": 112,
       "time": 1797846448
     },
@@ -133,7 +122,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50959836",
       "domain": "vitalik.eth.link",
       "by": "gurjeet",
-      "score": 38,
+      "score": 42,
       "comments": 0,
       "time": 1797641148
     },
@@ -144,20 +133,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50988103",
       "domain": "twitter.com",
       "by": "matthieu_bl",
-      "score": 1175,
-      "comments": 468,
+      "score": 1189,
+      "comments": 482,
       "time": 1797845554
-    },
-    {
-      "id": 50989370,
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "url": "https://actionmeshv2.rsabathier.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50989370",
-      "domain": "actionmeshv2.rsabathier.com",
-      "by": "lnyan",
-      "score": 111,
-      "comments": 18,
-      "time": 1797854504
     },
     {
       "id": 50952351,
@@ -166,9 +144,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=50952351",
       "domain": "buttondown.com",
       "by": "jgrodziski",
-      "score": 315,
+      "score": 319,
       "comments": 119,
       "time": 1797605897
+    },
+    {
+      "id": 50989370,
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50989370",
+      "domain": "actionmeshv2.rsabathier.com",
+      "by": "lnyan",
+      "score": 116,
+      "comments": 20,
+      "time": 1797854504
     },
     {
       "id": 50990681,
@@ -177,9 +166,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=50990681",
       "domain": "openai.com",
       "by": "thm",
-      "score": 381,
-      "comments": 286,
+      "score": 393,
+      "comments": 292,
       "time": 1797861481
+    },
+    {
+      "id": 50989599,
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50989599",
+      "domain": "schneier.com",
+      "by": "ndr",
+      "score": 340,
+      "comments": 115,
+      "time": 1797855781
     }
   ],
   "show": [
@@ -190,9 +190,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=50957728",
       "domain": "tryrumio.com",
       "by": "leoliuuu",
-      "score": 4,
+      "score": 5,
       "comments": 2,
       "time": 1797630094
+    },
+    {
+      "id": 50994158,
+      "title": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
+      "url": "https://describebrowser.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994158",
+      "domain": "describebrowser.com",
+      "by": "wheatmap",
+      "score": 3,
+      "comments": 0,
+      "time": 1797875854
     },
     {
       "id": 50956987,
@@ -217,6 +228,28 @@
       "time": 1797870060
     },
     {
+      "id": 50993488,
+      "title": "Show HN: Chmig – migrate Postgres without WAL access",
+      "url": "https://github.com/ClickHouse/chmig",
+      "hn_url": "https://news.ycombinator.com/item?id=50993488",
+      "domain": "github.com",
+      "by": "saisrirampur",
+      "score": 3,
+      "comments": 0,
+      "time": 1797873190
+    },
+    {
+      "id": 50975131,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "hn_url": "https://news.ycombinator.com/item?id=50975131",
+      "domain": "news.ycombinator.com",
+      "by": "johndamaia",
+      "score": 474,
+      "comments": 209,
+      "time": 1797760206
+    },
+    {
       "id": 50993102,
       "title": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
       "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
@@ -228,28 +261,6 @@
       "time": 1797871501
     },
     {
-      "id": 50975131,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "hn_url": "https://news.ycombinator.com/item?id=50975131",
-      "domain": "news.ycombinator.com",
-      "by": "johndamaia",
-      "score": 473,
-      "comments": 209,
-      "time": 1797760206
-    },
-    {
-      "id": 50993488,
-      "title": "Show HN: Chmig – migrate Postgres without WAL access",
-      "url": "https://github.com/ClickHouse/chmig",
-      "hn_url": "https://news.ycombinator.com/item?id=50993488",
-      "domain": "github.com",
-      "by": "saisrirampur",
-      "score": 2,
-      "comments": 0,
-      "time": 1797873190
-    },
-    {
       "id": 50952125,
       "title": "Show HN: Which way should your coffee lid hole point?",
       "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
@@ -257,7 +268,7 @@
       "domain": "suvakov.github.io",
       "by": "msuvakov",
       "score": 81,
-      "comments": 56,
+      "comments": 57,
       "time": 1797604905
     },
     {
@@ -281,17 +292,6 @@
       "score": 156,
       "comments": 52,
       "time": 1797734583
-    },
-    {
-      "id": 50989640,
-      "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-      "url": "https://github.com/NoyceDev/noyce",
-      "hn_url": "https://news.ycombinator.com/item?id=50989640",
-      "domain": "github.com",
-      "by": "mwahaj36",
-      "score": 7,
-      "comments": 1,
-      "time": 1797855982
     }
   ],
   "ask": [
@@ -302,8 +302,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977627",
       "domain": "news.ycombinator.com",
       "by": "csomar",
-      "score": 731,
-      "comments": 1545,
+      "score": 734,
+      "comments": 1558,
       "time": 1797779161
     },
     {
@@ -313,8 +313,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50993690",
       "domain": "news.ycombinator.com",
       "by": "d--b",
-      "score": 6,
-      "comments": 3,
+      "score": 9,
+      "comments": 7,
       "time": 1797874046
     },
     {
@@ -340,13 +340,24 @@
       "time": 1797704970
     },
     {
+      "id": 50992851,
+      "title": "Ask HN: What is your new year's resolution?",
+      "url": "https://news.ycombinator.com/item?id=50992851",
+      "hn_url": "https://news.ycombinator.com/item?id=50992851",
+      "domain": "news.ycombinator.com",
+      "by": "burrish",
+      "score": 2,
+      "comments": 2,
+      "time": 1797870503
+    },
+    {
       "id": 50991552,
       "title": "Olivares AI, a Linux server for all your AI",
       "url": "https://news.ycombinator.com/item?id=50991552",
       "hn_url": "https://news.ycombinator.com/item?id=50991552",
       "domain": "news.ycombinator.com",
       "by": "olivaresai",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "time": 1797865198
     },
@@ -358,7 +369,7 @@
       "domain": "news.ycombinator.com",
       "by": "Mahdiii",
       "score": 181,
-      "comments": 409,
+      "comments": 410,
       "time": 1797775958
     },
     {
@@ -368,7 +379,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50950472",
       "domain": "news.ycombinator.com",
       "by": "sirobg",
-      "score": 384,
+      "score": 385,
       "comments": 173,
       "time": 1797596718
     },
@@ -393,17 +404,6 @@
       "score": 857,
       "comments": 143,
       "time": 1797707901
-    },
-    {
-      "id": 50962809,
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "hn_url": "https://news.ycombinator.com/item?id=50962809",
-      "domain": "news.ycombinator.com",
-      "by": "0-day",
-      "score": 1184,
-      "comments": 394,
-      "time": 1797667499
     }
   ]
 }
