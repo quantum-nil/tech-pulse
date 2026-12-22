@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-21 18:00 UTC` · **Days Tracked:** `1` · **Total Snapshots:** `6`
+> **Last Refreshed:** `2026-12-22 00:00 UTC` · **Days Tracked:** `2` · **Total Snapshots:** `6`
 
 ## Live Trend Dashboard
 
@@ -22,7 +22,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 | [arXiv Research](feeds/arxiv.md) | `2026-12-21 18:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-21 18:00 UTC` | `1861` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-21](digests/2026-12-21.md)
+**Recent Daily Digests:** [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
 
 ## Current Highlights
 
