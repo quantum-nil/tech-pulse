@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-22 00:00 UTC` · **Days Tracked:** `2` · **Total Snapshots:** `6`
+> **Last Refreshed:** `2026-12-22 14:00 UTC` · **Days Tracked:** `2` · **Total Snapshots:** `10`
 
 ## Live Trend Dashboard
 
@@ -17,9 +17,9 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-21 18:00 UTC` | Avg score `270.3` · `1607` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-21 18:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
-| [arXiv Research](feeds/arxiv.md) | `2026-12-21 18:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-22 08:00 UTC` | Avg score `480.5` · `2957` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-22 08:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [arXiv Research](feeds/arxiv.md) | `2026-12-22 08:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-21 18:00 UTC` | `1861` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
 **Recent Daily Digests:** [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
@@ -28,26 +28,26 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Pi Roam](https://pi.dev/roam) — **202 pts**, 68 comments ([HN](https://news.ycombinator.com/item?id=50993391))
-- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — **134 pts**, 45 comments ([HN](https://news.ycombinator.com/item?id=50992330))
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) — **240 pts**, 67 comments ([HN](https://news.ycombinator.com/item?id=50990663))
-- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) — **146 pts**, 66 comments ([HN](https://news.ycombinator.com/item?id=50991498))
-- [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/) — **157 pts**, 45 comments ([HN](https://news.ycombinator.com/item?id=50991037))
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) — **394 pts**, 112 comments ([HN](https://news.ycombinator.com/item?id=51002442))
+- ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) — **1879 pts**, 550 comments ([HN](https://news.ycombinator.com/item?id=50999227))
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) — **576 pts**, 221 comments ([HN](https://news.ycombinator.com/item?id=51000839))
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) — **138 pts**, 64 comments ([HN](https://news.ycombinator.com/item?id=51002896))
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) — **528 pts**, 108 comments ([HN](https://news.ycombinator.com/item?id=51000756))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) (2435★, `Rust`) — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj…
+- **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (936★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
 - **Developer Tools:** [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (8334★, `Python`) — Your own uncensored AI on your computer or phone. One command checks your device, picks t…
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (28870★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
-- `cs.LG` [CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1) ([PDF](https://arxiv.org/pdf/2612.31361v1.pdf)) — 2026-12-18
-- `cs.CV` [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1) ([PDF](https://arxiv.org/pdf/2612.31360v1.pdf)) — 2026-12-18
-- `cs.CR` [4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)](http://arxiv.org/abs/2612.31358v1) ([PDF](https://arxiv.org/pdf/2612.31358v1.pdf)) — 2026-12-18
-- `cs.LG` [Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1) ([PDF](https://arxiv.org/pdf/2612.31356v1.pdf)) — 2026-12-18
-- `cs.LG` [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of…](http://arxiv.org/abs/2612.31348v1) ([PDF](https://arxiv.org/pdf/2612.31348v1.pdf)) — 2026-12-18
+- `cs.LG` [Anticipating Domain Shifts via Geometry-Guided Functional Probing](http://arxiv.org/abs/2612.35338v1) ([PDF](https://arxiv.org/pdf/2612.35338v1.pdf)) — 2026-12-21
+- `cs.AI` [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Th…](http://arxiv.org/abs/2612.35337v1) ([PDF](https://arxiv.org/pdf/2612.35337v1.pdf)) — 2026-12-21
+- `cs.CL` [Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres](http://arxiv.org/abs/2612.35336v1) ([PDF](https://arxiv.org/pdf/2612.35336v1.pdf)) — 2026-12-21
+- `cs.LG` [Language-Reasoning JEPA: A Latent World Model for Planning over Language](http://arxiv.org/abs/2612.35332v1) ([PDF](https://arxiv.org/pdf/2612.35332v1.pdf)) — 2026-12-21
+- `cs.AI` [When Does the Prediction Goal Change the Next Intervention?](http://arxiv.org/abs/2612.35324v1) ([PDF](https://arxiv.org/pdf/2612.35324v1.pdf)) — 2026-12-21
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
