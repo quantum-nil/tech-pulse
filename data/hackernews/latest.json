@@ -1,21 +1,67 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-21T18:21:04Z",
-  "updated_label": "2026-12-21 18:00 UTC",
-  "content_hash": "729f09c96af1f66e",
+  "updated_at": "2026-12-22T01:16:25Z",
+  "updated_label": "2026-12-22 01:00 UTC",
+  "content_hash": "2495e1f6c039e572",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 270.3,
-    "max_top_score": 1189,
-    "total_comments": 1607
+    "avg_top_score": 321.7,
+    "max_top_score": 953,
+    "total_comments": 2492
   },
   "keywords": {
-    "AI": 4,
-    "agent": 1
+    "AI": 3,
+    "agent": 2,
+    "compiler": 1,
+    "LLM": 1
   },
   "top": [
+    {
+      "id": 50999227,
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "hn_url": "https://news.ycombinator.com/item?id=50999227",
+      "domain": "claude.ai",
+      "by": "ubutler",
+      "score": 578,
+      "comments": 176,
+      "time": 1797896060
+    },
+    {
+      "id": 50995718,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn_url": "https://news.ycombinator.com/item?id=50995718",
+      "domain": "anthropic.com",
+      "by": "_hmj",
+      "score": 953,
+      "comments": 1121,
+      "time": 1797881762
+    },
+    {
+      "id": 50997088,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn_url": "https://news.ycombinator.com/item?id=50997088",
+      "domain": "jonat.li",
+      "by": "davidyli",
+      "score": 586,
+      "comments": 133,
+      "time": 1797885925
+    },
+    {
+      "id": 50996047,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "domain": "commontraces.org",
+      "by": "MonLiH",
+      "score": 400,
+      "comments": 45,
+      "time": 1797882757
+    },
     {
       "id": 50993391,
       "title": "Pi Roam",
@@ -23,141 +69,86 @@
       "hn_url": "https://news.ycombinator.com/item?id=50993391",
       "domain": "pi.dev",
       "by": "warthog",
-      "score": 202,
-      "comments": 68,
+      "score": 686,
+      "comments": 198,
       "time": 1797872756
     },
     {
-      "id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "hn_url": "https://news.ycombinator.com/item?id=50992330",
-      "domain": "research.jfrog.com",
+      "id": 50999318,
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "hn_url": "https://news.ycombinator.com/item?id=50999318",
+      "domain": "github.com",
+      "by": "based2",
+      "score": 56,
+      "comments": 16,
+      "time": 1797896562
+    },
+    {
+      "id": 50994007,
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994007",
+      "domain": "antigravity.google",
+      "by": "xnx",
+      "score": 366,
+      "comments": 122,
+      "time": 1797875294
+    },
+    {
+      "id": 50999149,
+      "title": "An Update from the GameMaker Team",
+      "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+      "hn_url": "https://news.ycombinator.com/item?id=50999149",
+      "domain": "gamemaker.io",
+      "by": "ajdude",
+      "score": 42,
+      "comments": 33,
+      "time": 1797895611
+    },
+    {
+      "id": 50997263,
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
+      "hn_url": "https://news.ycombinator.com/item?id=50997263",
+      "domain": "support.apple.com",
+      "by": "screenact-app",
+      "score": 94,
+      "comments": 52,
+      "time": 1797886606
+    },
+    {
+      "id": 50999634,
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "hn_url": "https://news.ycombinator.com/item?id=50999634",
+      "domain": "simonwillison.net",
       "by": "acossta",
-      "score": 134,
-      "comments": 45,
-      "time": 1797868202
+      "score": 20,
+      "comments": 2,
+      "time": 1797898179
     },
     {
-      "id": 50990663,
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "hn_url": "https://news.ycombinator.com/item?id=50990663",
-      "domain": "openai.com",
-      "by": "chaos_emergent",
-      "score": 240,
-      "comments": 67,
-      "time": 1797861381
+      "id": 50998800,
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50998800",
+      "domain": "iacr.org",
+      "by": "aburan28",
+      "score": 37,
+      "comments": 8,
+      "time": 1797893771
     },
     {
-      "id": 50991498,
-      "title": "The Anti-Singularity",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "hn_url": "https://news.ycombinator.com/item?id=50991498",
-      "domain": "math.columbia.edu",
-      "by": "jjgreen",
-      "score": 146,
-      "comments": 66,
-      "time": 1797865005
-    },
-    {
-      "id": 50991037,
-      "title": "Darktable 5.8.0",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "hn_url": "https://news.ycombinator.com/item?id=50991037",
-      "domain": "darktable.org",
-      "by": "xiaoyu2006",
-      "score": 157,
-      "comments": 45,
-      "time": 1797863154
-    },
-    {
-      "id": 50991112,
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "hn_url": "https://news.ycombinator.com/item?id=50991112",
-      "domain": "quantamagazine.org",
-      "by": "ourmandave",
-      "score": 145,
-      "comments": 73,
-      "time": 1797863494
-    },
-    {
-      "id": 50989948,
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "hn_url": "https://news.ycombinator.com/item?id=50989948",
-      "domain": "cam.ac.uk",
-      "by": "frostbyte7",
-      "score": 236,
-      "comments": 77,
-      "time": 1797857686
-    },
-    {
-      "id": 50993159,
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "hn_url": "https://news.ycombinator.com/item?id=50993159",
-      "domain": "cardiff.ac.uk",
-      "by": "giuliomagnifico",
-      "score": 42,
-      "comments": 26,
-      "time": 1797871761
-    },
-    {
-      "id": 50988234,
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "hn_url": "https://news.ycombinator.com/item?id=50988234",
-      "domain": "blogs.igalia.com",
-      "by": "robin_reala",
-      "score": 353,
-      "comments": 112,
-      "time": 1797846448
-    },
-    {
-      "id": 50959836,
-      "title": "A shallow dive into formal verification",
-      "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50959836",
-      "domain": "vitalik.eth.link",
-      "by": "gurjeet",
-      "score": 42,
-      "comments": 0,
-      "time": 1797641148
-    },
-    {
-      "id": 50988103,
-      "title": "Not a great way for paying back what you learned from others",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "hn_url": "https://news.ycombinator.com/item?id=50988103",
-      "domain": "twitter.com",
-      "by": "matthieu_bl",
-      "score": 1189,
-      "comments": 482,
-      "time": 1797845554
-    },
-    {
-      "id": 50952351,
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "hn_url": "https://news.ycombinator.com/item?id=50952351",
-      "domain": "buttondown.com",
-      "by": "jgrodziski",
-      "score": 319,
-      "comments": 119,
-      "time": 1797605897
-    },
-    {
-      "id": 50989370,
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "url": "https://actionmeshv2.rsabathier.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50989370",
-      "domain": "actionmeshv2.rsabathier.com",
-      "by": "lnyan",
-      "score": 116,
-      "comments": 20,
-      "time": 1797854504
+      "id": 50995231,
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "hn_url": "https://news.ycombinator.com/item?id=50995231",
+      "domain": "frontiermodelforum.org",
+      "by": "antimora",
+      "score": 107,
+      "comments": 70,
+      "time": 1797880216
     },
     {
       "id": 50990681,
@@ -166,44 +157,110 @@
       "hn_url": "https://news.ycombinator.com/item?id=50990681",
       "domain": "openai.com",
       "by": "thm",
-      "score": 393,
-      "comments": 292,
+      "score": 529,
+      "comments": 390,
       "time": 1797861481
     },
     {
-      "id": 50989599,
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50989599",
-      "domain": "schneier.com",
-      "by": "ndr",
-      "score": 340,
-      "comments": 115,
-      "time": 1797855781
+      "id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50992330",
+      "domain": "research.jfrog.com",
+      "by": "acossta",
+      "score": 271,
+      "comments": 86,
+      "time": 1797868202
+    },
+    {
+      "id": 50994499,
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "hn_url": "https://news.ycombinator.com/item?id=50994499",
+      "domain": "theguardian.com",
+      "by": "benbreen",
+      "score": 100,
+      "comments": 40,
+      "time": 1797877407
     }
   ],
   "show": [
     {
-      "id": 50957728,
-      "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
-      "url": "https://tryrumio.com/assets",
-      "hn_url": "https://news.ycombinator.com/item?id=50957728",
-      "domain": "tryrumio.com",
-      "by": "leoliuuu",
-      "score": 5,
-      "comments": 2,
-      "time": 1797630094
+      "id": 50983680,
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "hn_url": "https://news.ycombinator.com/item?id=50983680",
+      "domain": "abixb.github.io",
+      "by": "abixb",
+      "score": 26,
+      "comments": 17,
+      "time": 1797813836
     },
     {
-      "id": 50994158,
-      "title": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
-      "url": "https://describebrowser.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50994158",
-      "domain": "describebrowser.com",
-      "by": "wheatmap",
-      "score": 3,
+      "id": 51000025,
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "hn_url": "https://news.ycombinator.com/item?id=51000025",
+      "domain": "mesmer.tools",
+      "by": "mesmertech",
+      "score": 2,
+      "comments": 1,
+      "time": 1797900533
+    },
+    {
+      "id": 50999548,
+      "title": "Show HN: A Pokemon Gameplay Simulator",
+      "url": "https://eskibars.github.io/visualizations/retro/pokemon.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50999548",
+      "domain": "eskibars.github.io",
+      "by": "eskibars",
+      "score": 2,
       "comments": 0,
-      "time": 1797875854
+      "time": 1797897766
+    },
+    {
+      "id": 50999395,
+      "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "url": "https://github.com/lordamdal/davinci3d",
+      "hn_url": "https://news.ycombinator.com/item?id=50999395",
+      "domain": "github.com",
+      "by": "lordamdal",
+      "score": 2,
+      "comments": 0,
+      "time": 1797896994
+    },
+    {
+      "id": 50957838,
+      "title": "Show HN: Assert – A new way to review software",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "hn_url": "https://news.ycombinator.com/item?id=50957838",
+      "domain": "news.ycombinator.com",
+      "by": "devinplumb",
+      "score": 57,
+      "comments": 42,
+      "time": 1797630681
+    },
+    {
+      "id": 50998181,
+      "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
+      "url": "https://github.com/reshaped/kodachi",
+      "hn_url": "https://news.ycombinator.com/item?id=50998181",
+      "domain": "github.com",
+      "by": "krmayer",
+      "score": 2,
+      "comments": 0,
+      "time": 1797890614
+    },
+    {
+      "id": 50998092,
+      "title": "Show HN: Dxclock – A terminal world clock for radio hams",
+      "url": "https://github.com/float64co/dxclock",
+      "hn_url": "https://news.ycombinator.com/item?id=50998092",
+      "domain": "github.com",
+      "by": "LukeB42",
+      "score": 2,
+      "comments": 0,
+      "time": 1797890266
     },
     {
       "id": 50956987,
@@ -212,31 +269,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50956987",
       "domain": "forkscript.com",
       "by": "sbking",
-      "score": 28,
-      "comments": 7,
+      "score": 30,
+      "comments": 15,
       "time": 1797626217
-    },
-    {
-      "id": 50992747,
-      "title": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
-      "url": "https://github.com/n8n-io/werk",
-      "hn_url": "https://news.ycombinator.com/item?id=50992747",
-      "domain": "github.com",
-      "by": "janober",
-      "score": 2,
-      "comments": 1,
-      "time": 1797870060
-    },
-    {
-      "id": 50993488,
-      "title": "Show HN: Chmig – migrate Postgres without WAL access",
-      "url": "https://github.com/ClickHouse/chmig",
-      "hn_url": "https://news.ycombinator.com/item?id=50993488",
-      "domain": "github.com",
-      "by": "saisrirampur",
-      "score": 3,
-      "comments": 0,
-      "time": 1797873190
     },
     {
       "id": 50975131,
@@ -245,56 +280,34 @@
       "hn_url": "https://news.ycombinator.com/item?id=50975131",
       "domain": "news.ycombinator.com",
       "by": "johndamaia",
-      "score": 474,
-      "comments": 209,
+      "score": 479,
+      "comments": 210,
       "time": 1797760206
     },
     {
-      "id": 50993102,
-      "title": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
-      "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
-      "hn_url": "https://news.ycombinator.com/item?id=50993102",
-      "domain": "github.com",
-      "by": "novateg",
-      "score": 6,
-      "comments": 0,
-      "time": 1797871501
-    },
-    {
-      "id": 50952125,
-      "title": "Show HN: Which way should your coffee lid hole point?",
-      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50952125",
-      "domain": "suvakov.github.io",
-      "by": "msuvakov",
-      "score": 81,
-      "comments": 57,
-      "time": 1797604905
-    },
-    {
-      "id": 50950997,
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "url": "https://github.com/jordanful/supergif",
-      "hn_url": "https://news.ycombinator.com/item?id=50950997",
-      "domain": "github.com",
-      "by": "jordanf",
-      "score": 176,
-      "comments": 47,
-      "time": 1797599620
-    },
-    {
-      "id": 50972864,
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "hn_url": "https://news.ycombinator.com/item?id=50972864",
-      "domain": "github.com",
-      "by": "coderion",
-      "score": 156,
-      "comments": 52,
-      "time": 1797734583
+      "id": 50957728,
+      "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
+      "url": "https://tryrumio.com/assets",
+      "hn_url": "https://news.ycombinator.com/item?id=50957728",
+      "domain": "tryrumio.com",
+      "by": "leoliuuu",
+      "score": 11,
+      "comments": 3,
+      "time": 1797630094
     }
   ],
   "ask": [
+    {
+      "id": 50997356,
+      "title": "Tell HN: Google Search syndication hearing is on live now",
+      "url": "https://news.ycombinator.com/item?id=50997356",
+      "hn_url": "https://news.ycombinator.com/item?id=50997356",
+      "domain": "news.ycombinator.com",
+      "by": "chris_f",
+      "score": 34,
+      "comments": 5,
+      "time": 1797887026
+    },
     {
       "id": 50977627,
       "title": "Ask HN: What are your predictions for 2027?",
@@ -302,8 +315,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977627",
       "domain": "news.ycombinator.com",
       "by": "csomar",
-      "score": 734,
-      "comments": 1558,
+      "score": 760,
+      "comments": 1624,
       "time": 1797779161
     },
     {
@@ -313,9 +326,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=50993690",
       "domain": "news.ycombinator.com",
       "by": "d--b",
-      "score": 9,
-      "comments": 7,
+      "score": 288,
+      "comments": 361,
       "time": 1797874046
+    },
+    {
+      "id": 50999055,
+      "title": "HN Discuss: It seems that Claude's main export is guardrails",
+      "url": "https://news.ycombinator.com/item?id=50999055",
+      "hn_url": "https://news.ycombinator.com/item?id=50999055",
+      "domain": "news.ycombinator.com",
+      "by": "p0w3n3d",
+      "score": 4,
+      "comments": 0,
+      "time": 1797895177
     },
     {
       "id": 50983558,
@@ -324,8 +348,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50983558",
       "domain": "news.ycombinator.com",
       "by": "bienestre",
-      "score": 117,
-      "comments": 42,
+      "score": 119,
+      "comments": 45,
       "time": 1797813004
     },
     {
@@ -335,42 +359,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
       "by": "f6v",
-      "score": 1874,
+      "score": 1882,
       "comments": 559,
       "time": 1797704970
     },
     {
-      "id": 50992851,
-      "title": "Ask HN: What is your new year's resolution?",
-      "url": "https://news.ycombinator.com/item?id=50992851",
-      "hn_url": "https://news.ycombinator.com/item?id=50992851",
+      "id": 50994778,
+      "title": "Ask HN: What Companies Are Explicitly Anti-Vibe-Coding?",
+      "url": "https://news.ycombinator.com/item?id=50994778",
+      "hn_url": "https://news.ycombinator.com/item?id=50994778",
       "domain": "news.ycombinator.com",
-      "by": "burrish",
-      "score": 2,
+      "by": "noaithrow",
+      "score": 7,
       "comments": 2,
-      "time": 1797870503
+      "time": 1797878606
     },
     {
-      "id": 50991552,
-      "title": "Olivares AI, a Linux server for all your AI",
-      "url": "https://news.ycombinator.com/item?id=50991552",
-      "hn_url": "https://news.ycombinator.com/item?id=50991552",
+      "id": 50998615,
+      "title": "Ask HN: Do you support guardrails on models helping do dangerous things?",
+      "url": "https://news.ycombinator.com/item?id=50998615",
+      "hn_url": "https://news.ycombinator.com/item?id=50998615",
       "domain": "news.ycombinator.com",
-      "by": "olivaresai",
-      "score": 4,
-      "comments": 0,
-      "time": 1797865198
-    },
-    {
-      "id": 50977135,
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "hn_url": "https://news.ycombinator.com/item?id=50977135",
-      "domain": "news.ycombinator.com",
-      "by": "Mahdiii",
-      "score": 181,
-      "comments": 410,
-      "time": 1797775958
+      "by": "scoofy",
+      "score": 2,
+      "comments": 1,
+      "time": 1797892692
     },
     {
       "id": 50950472,
@@ -379,31 +392,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=50950472",
       "domain": "news.ycombinator.com",
       "by": "sirobg",
-      "score": 385,
-      "comments": 173,
+      "score": 386,
+      "comments": 175,
       "time": 1797596718
     },
     {
-      "id": 50929628,
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "hn_url": "https://news.ycombinator.com/item?id=50929628",
+      "id": 50998191,
+      "title": "Ask HN: What are criminals using for AI hacking?",
+      "url": "https://news.ycombinator.com/item?id=50998191",
+      "hn_url": "https://news.ycombinator.com/item?id=50998191",
       "domain": "news.ycombinator.com",
-      "by": "Rochus",
-      "score": 168,
-      "comments": 23,
-      "time": 1797473752
-    },
-    {
-      "id": 50968901,
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "hn_url": "https://news.ycombinator.com/item?id=50968901",
-      "domain": "news.ycombinator.com",
-      "by": "neya",
-      "score": 857,
-      "comments": 143,
-      "time": 1797707901
+      "by": "otherayden",
+      "score": 2,
+      "comments": 3,
+      "time": 1797890699
     }
   ]
 }

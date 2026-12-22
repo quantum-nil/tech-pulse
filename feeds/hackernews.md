@@ -1,59 +1,59 @@
 # Hacker News Pulse
 
-> Last updated: **2026-12-21 18:00 UTC** (`2026-12-21T18:21:04Z`)
+> Last updated: **2026-12-22 01:00 UTC** (`2026-12-22T01:16:25Z`)
 
-- **Top Stories:** 15 | **Avg Score:** 270.3 | **Max Score:** 1189 | **Total Comments:** 1607
-- **Trending Keywords:** `AI` (4), `agent` (1)
+- **Top Stories:** 15 | **Avg Score:** 321.7 | **Max Score:** 953 | **Total Comments:** 2492
+- **Trending Keywords:** `AI` (3), `agent` (2), `compiler` (1), `LLM` (1)
 
 ## Top Stories
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Pi Roam](https://pi.dev/roam) ([HN](https://news.ycombinator.com/item?id=50993391)) | `pi.dev` | 202 | 68 |
-| 2 | [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) ([HN](https://news.ycombinator.com/item?id=50992330)) | `research.jfrog.com` | 134 | 45 |
-| 3 | [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) ([HN](https://news.ycombinator.com/item?id=50990663)) | `openai.com` | 240 | 67 |
-| 4 | [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) ([HN](https://news.ycombinator.com/item?id=50991498)) | `math.columbia.edu` | 146 | 66 |
-| 5 | [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/) ([HN](https://news.ycombinator.com/item?id=50991037)) | `darktable.org` | 157 | 45 |
-| 6 | [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) ([HN](https://news.ycombinator.com/item?id=50991112)) | `quantamagazine.org` | 145 | 73 |
-| 7 | [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) ([HN](https://news.ycombinator.com/item?id=50989948)) | `cam.ac.uk` | 236 | 77 |
-| 8 | [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds) ([HN](https://news.ycombinator.com/item?id=50993159)) | `cardiff.ac.uk` | 42 | 26 |
-| 9 | [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) ([HN](https://news.ycombinator.com/item?id=50988234)) | `blogs.igalia.com` | 353 | 112 |
-| 10 | [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html) ([HN](https://news.ycombinator.com/item?id=50959836)) | `vitalik.eth.link` | 42 | 0 |
-| 11 | [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739) ([HN](https://news.ycombinator.com/item?id=50988103)) | `twitter.com` | 1189 | 482 |
-| 12 | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) ([HN](https://news.ycombinator.com/item?id=50952351)) | `buttondown.com` | 319 | 119 |
-| 13 | [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/) ([HN](https://news.ycombinator.com/item?id=50989370)) | `actionmeshv2.rsabathier.com` | 116 | 20 |
-| 14 | [OpenAI Voyager](https://openai.com/index/voyager/) ([HN](https://news.ycombinator.com/item?id=50990681)) | `openai.com` | 393 | 292 |
-| 15 | [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) ([HN](https://news.ycombinator.com/item?id=50989599)) | `schneier.com` | 340 | 115 |
+| 1 | [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) ([HN](https://news.ycombinator.com/item?id=50999227)) | `claude.ai` | 578 | 176 |
+| 2 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) ([HN](https://news.ycombinator.com/item?id=50995718)) | `anthropic.com` | 953 | 1121 |
+| 3 | [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) ([HN](https://news.ycombinator.com/item?id=50997088)) | `jonat.li` | 586 | 133 |
+| 4 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) ([HN](https://news.ycombinator.com/item?id=50996047)) | `commontraces.org` | 400 | 45 |
+| 5 | [Pi Roam](https://pi.dev/roam) ([HN](https://news.ycombinator.com/item?id=50993391)) | `pi.dev` | 686 | 198 |
+| 6 | [Apple Container](https://github.com/apple/container) ([HN](https://news.ycombinator.com/item?id=50999318)) | `github.com` | 56 | 16 |
+| 7 | [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) ([HN](https://news.ycombinator.com/item?id=50994007)) | `antigravity.google` | 366 | 122 |
+| 8 | [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update) ([HN](https://news.ycombinator.com/item?id=50999149)) | `gamemaker.io` | 42 | 33 |
+| 9 | [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285) ([HN](https://news.ycombinator.com/item?id=50997263)) | `support.apple.com` | 94 | 52 |
+| 10 | [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) ([HN](https://news.ycombinator.com/item?id=50999634)) | `simonwillison.net` | 20 | 2 |
+| 11 | [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html) ([HN](https://news.ycombinator.com/item?id=50998800)) | `iacr.org` | 37 | 8 |
+| 12 | [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) ([HN](https://news.ycombinator.com/item?id=50995231)) | `frontiermodelforum.org` | 107 | 70 |
+| 13 | [OpenAI Voyager](https://openai.com/index/voyager/) ([HN](https://news.ycombinator.com/item?id=50990681)) | `openai.com` | 529 | 390 |
+| 14 | [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) ([HN](https://news.ycombinator.com/item?id=50992330)) | `research.jfrog.com` | 271 | 86 |
+| 15 | [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford) ([HN](https://news.ycombinator.com/item?id=50994499)) | `theguardian.com` | 100 | 40 |
 
 ## Show HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets) ([HN](https://news.ycombinator.com/item?id=50957728)) | `tryrumio.com` | 5 | 2 |
-| 2 | [Show HN: A Herdr-inspired browser where everything is a customisable mod](https://describebrowser.com/) ([HN](https://news.ycombinator.com/item?id=50994158)) | `describebrowser.com` | 3 | 0 |
-| 3 | [Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM](https://forkscript.com/) ([HN](https://news.ycombinator.com/item?id=50956987)) | `forkscript.com` | 28 | 7 |
-| 4 | [Show HN: Werk by n8n – Open-source desktop app for running coding agents](https://github.com/n8n-io/werk) ([HN](https://news.ycombinator.com/item?id=50992747)) | `github.com` | 2 | 1 |
-| 5 | [Show HN: Chmig – migrate Postgres without WAL access](https://github.com/ClickHouse/chmig) ([HN](https://news.ycombinator.com/item?id=50993488)) | `github.com` | 3 | 0 |
-| 6 | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) ([HN](https://news.ycombinator.com/item?id=50975131)) | `news.ycombinator.com` | 474 | 209 |
-| 7 | [Show HN: macOS WiFi connectivity sucks, I build an app to fix that](https://github.com/samarkandiy/MacOS-WiFi-optimizer) ([HN](https://news.ycombinator.com/item?id=50993102)) | `github.com` | 6 | 0 |
-| 8 | [Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html) ([HN](https://news.ycombinator.com/item?id=50952125)) | `suvakov.github.io` | 81 | 57 |
-| 9 | [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif) ([HN](https://news.ycombinator.com/item?id=50950997)) | `github.com` | 176 | 47 |
-| 10 | [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect) ([HN](https://news.ycombinator.com/item?id=50972864)) | `github.com` | 156 | 52 |
+| 1 | [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/) ([HN](https://news.ycombinator.com/item?id=50983680)) | `abixb.github.io` | 26 | 17 |
+| 2 | [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator) ([HN](https://news.ycombinator.com/item?id=51000025)) | `mesmer.tools` | 2 | 1 |
+| 3 | [Show HN: A Pokemon Gameplay Simulator](https://eskibars.github.io/visualizations/retro/pokemon.html) ([HN](https://news.ycombinator.com/item?id=50999548)) | `eskibars.github.io` | 2 | 0 |
+| 4 | [Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm](https://github.com/lordamdal/davinci3d) ([HN](https://news.ycombinator.com/item?id=50999395)) | `github.com` | 2 | 0 |
+| 5 | [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838) ([HN](https://news.ycombinator.com/item?id=50957838)) | `news.ycombinator.com` | 57 | 42 |
+| 6 | [Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool](https://github.com/reshaped/kodachi) ([HN](https://news.ycombinator.com/item?id=50998181)) | `github.com` | 2 | 0 |
+| 7 | [Show HN: Dxclock – A terminal world clock for radio hams](https://github.com/float64co/dxclock) ([HN](https://news.ycombinator.com/item?id=50998092)) | `github.com` | 2 | 0 |
+| 8 | [Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM](https://forkscript.com/) ([HN](https://news.ycombinator.com/item?id=50956987)) | `forkscript.com` | 30 | 15 |
+| 9 | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) ([HN](https://news.ycombinator.com/item?id=50975131)) | `news.ycombinator.com` | 479 | 210 |
+| 10 | [Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets) ([HN](https://news.ycombinator.com/item?id=50957728)) | `tryrumio.com` | 11 | 3 |
 
 ## Ask HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) ([HN](https://news.ycombinator.com/item?id=50977627)) | `news.ycombinator.com` | 734 | 1558 |
-| 2 | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) ([HN](https://news.ycombinator.com/item?id=50993690)) | `news.ycombinator.com` | 9 | 7 |
-| 3 | [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558) ([HN](https://news.ycombinator.com/item?id=50983558)) | `news.ycombinator.com` | 117 | 42 |
-| 4 | [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) ([HN](https://news.ycombinator.com/item?id=50968353)) | `news.ycombinator.com` | 1874 | 559 |
-| 5 | [Ask HN: What is your new year's resolution?](https://news.ycombinator.com/item?id=50992851) ([HN](https://news.ycombinator.com/item?id=50992851)) | `news.ycombinator.com` | 2 | 2 |
-| 6 | [Olivares AI, a Linux server for all your AI](https://news.ycombinator.com/item?id=50991552) ([HN](https://news.ycombinator.com/item?id=50991552)) | `news.ycombinator.com` | 4 | 0 |
-| 7 | [Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135) ([HN](https://news.ycombinator.com/item?id=50977135)) | `news.ycombinator.com` | 181 | 410 |
-| 8 | [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) ([HN](https://news.ycombinator.com/item?id=50950472)) | `news.ycombinator.com` | 385 | 173 |
-| 9 | [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628) ([HN](https://news.ycombinator.com/item?id=50929628)) | `news.ycombinator.com` | 168 | 23 |
-| 10 | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) ([HN](https://news.ycombinator.com/item?id=50968901)) | `news.ycombinator.com` | 857 | 143 |
+| 1 | [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356) ([HN](https://news.ycombinator.com/item?id=50997356)) | `news.ycombinator.com` | 34 | 5 |
+| 2 | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) ([HN](https://news.ycombinator.com/item?id=50977627)) | `news.ycombinator.com` | 760 | 1624 |
+| 3 | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) ([HN](https://news.ycombinator.com/item?id=50993690)) | `news.ycombinator.com` | 288 | 361 |
+| 4 | [HN Discuss: It seems that Claude's main export is guardrails](https://news.ycombinator.com/item?id=50999055) ([HN](https://news.ycombinator.com/item?id=50999055)) | `news.ycombinator.com` | 4 | 0 |
+| 5 | [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558) ([HN](https://news.ycombinator.com/item?id=50983558)) | `news.ycombinator.com` | 119 | 45 |
+| 6 | [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) ([HN](https://news.ycombinator.com/item?id=50968353)) | `news.ycombinator.com` | 1882 | 559 |
+| 7 | [Ask HN: What Companies Are Explicitly Anti-Vibe-Coding?](https://news.ycombinator.com/item?id=50994778) ([HN](https://news.ycombinator.com/item?id=50994778)) | `news.ycombinator.com` | 7 | 2 |
+| 8 | [Ask HN: Do you support guardrails on models helping do dangerous things?](https://news.ycombinator.com/item?id=50998615) ([HN](https://news.ycombinator.com/item?id=50998615)) | `news.ycombinator.com` | 2 | 1 |
+| 9 | [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) ([HN](https://news.ycombinator.com/item?id=50950472)) | `news.ycombinator.com` | 386 | 175 |
+| 10 | [Ask HN: What are criminals using for AI hacking?](https://news.ycombinator.com/item?id=50998191) ([HN](https://news.ycombinator.com/item?id=50998191)) | `news.ycombinator.com` | 2 | 3 |
 
 ---
 *Data source: Official [Hacker News API](https://github.com/HackerNews/API).*
