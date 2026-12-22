@@ -3,3 +3,4 @@ timestamp,content_hash,top_count,avg_top_score,max_top_score,total_comments,top_
 2026-12-21T18:21:04Z,729f09c96af1f66e,15,270.3,1189,1607,50993391,Pi Roam,AI
 2026-12-22T01:16:25Z,2495e1f6c039e572,15,321.7,953,2492,50999227,Opus 5.6 can't write a tokenizer,AI
 2026-12-22T08:40:49Z,046141bfd57f032f,15,480.5,1879,2957,51002442,Claude won't finish an XSS audit on my own website without “Defense Access”,Rust
+2026-12-22T16:35:58Z,e5233c1b4ce8a9da,15,744.1,2622,4757,51006486,Linux on Apple Silicon M1-M6,AI

@@ -1,23 +1,44 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-22T08:40:49Z",
-  "updated_label": "2026-12-22 08:00 UTC",
-  "content_hash": "046141bfd57f032f",
+  "updated_at": "2026-12-22T16:35:58Z",
+  "updated_label": "2026-12-22 16:00 UTC",
+  "content_hash": "e5233c1b4ce8a9da",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 480.5,
-    "max_top_score": 1879,
-    "total_comments": 2957
+    "avg_top_score": 744.1,
+    "max_top_score": 2622,
+    "total_comments": 4757
   },
   "keywords": {
-    "Rust": 3,
-    "agent": 2,
-    "database": 1,
-    "LLM": 1
+    "AI": 4,
+    "Rust": 1,
+    "vulnerability": 1
   },
   "top": [
+    {
+      "id": 51006486,
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51006486",
+      "domain": "aurorasilicon.org",
+      "by": "jgoyvaerts",
+      "score": 385,
+      "comments": 258,
+      "time": 1797946706
+    },
+    {
+      "id": 51006911,
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "hn_url": "https://news.ycombinator.com/item?id=51006911",
+      "domain": "intechopen.com",
+      "by": "Topfi",
+      "score": 236,
+      "comments": 59,
+      "time": 1797948505
+    },
     {
       "id": 51002442,
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
@@ -25,9 +46,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51002442",
       "domain": "comentr.com",
       "by": "hoodied",
-      "score": 394,
-      "comments": 112,
+      "score": 1353,
+      "comments": 401,
       "time": 1797919514
+    },
+    {
+      "id": 51005157,
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51005157",
+      "domain": "developer.bosch-homecomfortgroup.com",
+      "by": "n03dic0de3",
+      "score": 263,
+      "comments": 134,
+      "time": 1797939366
+    },
+    {
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "domain": "mistral.ai",
+      "by": "notfried",
+      "score": 33,
+      "comments": 3,
+      "time": 1797955089
     },
     {
       "id": 50999227,
@@ -36,9 +79,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "domain": "claude.ai",
       "by": "ubutler",
-      "score": 1879,
-      "comments": 550,
+      "score": 2622,
+      "comments": 717,
       "time": 1797896060
+    },
+    {
+      "id": 50975459,
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "hn_url": "https://news.ycombinator.com/item?id=50975459",
+      "domain": "railsatscale.com",
+      "by": "ksec",
+      "score": 70,
+      "comments": 25,
+      "time": 1797763470
+    },
+    {
+      "id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "by": "pif",
+      "score": 976,
+      "comments": 428,
+      "time": 1797932174
     },
     {
       "id": 51000839,
@@ -47,20 +112,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51000839",
       "domain": "mutable.cc",
       "by": "0xbadcafebee",
-      "score": 576,
-      "comments": 221,
+      "score": 1033,
+      "comments": 514,
       "time": 1797905896
     },
     {
-      "id": 51002896,
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "id": 51002983,
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "hn_url": "https://news.ycombinator.com/item?id=51002983",
       "domain": "news.ycombinator.com",
-      "by": "fnoef",
-      "score": 138,
-      "comments": 64,
-      "time": 1797924088
+      "by": "Can_K",
+      "score": 1056,
+      "comments": 283,
+      "time": 1797924878
     },
     {
       "id": 51000756,
@@ -69,9 +134,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51000756",
       "domain": "kimi.ai",
       "by": "tocariimaa",
-      "score": 528,
-      "comments": 108,
+      "score": 823,
+      "comments": 153,
       "time": 1797905443
+    },
+    {
+      "id": 51006467,
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/",
+      "hn_url": "https://news.ycombinator.com/item?id=51006467",
+      "domain": "lwn.net",
+      "by": "trelane",
+      "score": 52,
+      "comments": 19,
+      "time": 1797946625
+    },
+    {
+      "id": 51002896,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "by": "fnoef",
+      "score": 852,
+      "comments": 379,
+      "time": 1797924088
     },
     {
       "id": 50995718,
@@ -80,132 +167,44 @@
       "hn_url": "https://news.ycombinator.com/item?id=50995718",
       "domain": "anthropic.com",
       "by": "_hmj",
-      "score": 1158,
-      "comments": 1265,
+      "score": 1265,
+      "comments": 1350,
       "time": 1797881762
     },
     {
-      "id": 50999634,
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "hn_url": "https://news.ycombinator.com/item?id=50999634",
-      "domain": "simonwillison.net",
-      "by": "acossta",
-      "score": 396,
-      "comments": 65,
-      "time": 1797898179
-    },
-    {
-      "id": 51002999,
-      "title": "ASML Statement on Match Act",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "hn_url": "https://news.ycombinator.com/item?id=51002999",
-      "domain": "investor.asml.com",
-      "by": "felipevb",
-      "score": 23,
-      "comments": 12,
-      "time": 1797925001
-    },
-    {
-      "id": 50996047,
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "hn_url": "https://news.ycombinator.com/item?id=50996047",
-      "domain": "commontraces.org",
-      "by": "MonLiH",
-      "score": 693,
-      "comments": 246,
-      "time": 1797882757
-    },
-    {
-      "id": 51000903,
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "hn_url": "https://news.ycombinator.com/item?id=51000903",
-      "domain": "news.ycombinator.com",
-      "by": "epsteingpt",
-      "score": 352,
-      "comments": 56,
-      "time": 1797906342
-    },
-    {
-      "id": 51001011,
-      "title": "A map of almost 40k places in the US that have been renamed",
-      "url": "https://www.beautifulpublicdata.com/places-renamed/",
-      "hn_url": "https://news.ycombinator.com/item?id=51001011",
-      "domain": "beautifulpublicdata.com",
-      "by": "jonathanmkeegan",
-      "score": 11,
-      "comments": 1,
-      "time": 1797907185
-    },
-    {
-      "id": 50987780,
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "hn_url": "https://news.ycombinator.com/item?id=50987780",
-      "domain": "sparcero.com",
-      "by": "janmo",
-      "score": 132,
-      "comments": 15,
-      "time": 1797843301
-    },
-    {
-      "id": 51002983,
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "hn_url": "https://news.ycombinator.com/item?id=51002983",
-      "domain": "news.ycombinator.com",
-      "by": "Can_K",
-      "score": 88,
-      "comments": 14,
-      "time": 1797924878
-    },
-    {
-      "id": 51002321,
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "hn_url": "https://news.ycombinator.com/item?id=51002321",
-      "domain": "colorado.edu",
-      "by": "thelastgallon",
-      "score": 32,
-      "comments": 1,
-      "time": 1797918515
-    },
-    {
-      "id": 50993391,
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "hn_url": "https://news.ycombinator.com/item?id=50993391",
-      "domain": "pi.dev",
-      "by": "warthog",
-      "score": 807,
-      "comments": 227,
-      "time": 1797872756
+      "id": 50988579,
+      "title": "Simulated Violin",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "hn_url": "https://news.ycombinator.com/item?id=50988579",
+      "domain": "virtu.is",
+      "by": "chaosprint",
+      "score": 143,
+      "comments": 34,
+      "time": 1797849180
     }
   ],
   "show": [
     {
+      "id": 51006898,
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "url": "https://apollo.rokas.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51006898",
+      "domain": "apollo.rokas.dev",
+      "by": "prototo3",
+      "score": 19,
+      "comments": 12,
+      "time": 1797948454
+    },
+    {
       "id": 50987780,
       "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
       "url": "https://sparcero.com/apis/eu-uk-exchanges/",
       "hn_url": "https://news.ycombinator.com/item?id=50987780",
       "domain": "sparcero.com",
       "by": "janmo",
-      "score": 132,
-      "comments": 15,
+      "score": 287,
+      "comments": 49,
       "time": 1797843301
-    },
-    {
-      "id": 51001491,
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "hn_url": "https://news.ycombinator.com/item?id=51001491",
-      "domain": "github.com",
-      "by": "kristopolous",
-      "score": 61,
-      "comments": 7,
-      "time": 1797910765
     },
     {
       "id": 51000025,
@@ -214,9 +213,75 @@
       "hn_url": "https://news.ycombinator.com/item?id=51000025",
       "domain": "mesmer.tools",
       "by": "mesmertech",
-      "score": 147,
-      "comments": 29,
+      "score": 219,
+      "comments": 46,
       "time": 1797900533
+    },
+    {
+      "id": 51001491,
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "hn_url": "https://news.ycombinator.com/item?id=51001491",
+      "domain": "github.com",
+      "by": "kristopolous",
+      "score": 121,
+      "comments": 21,
+      "time": 1797910765
+    },
+    {
+      "id": 51008514,
+      "title": "Show HN: Native macOS Immich App",
+      "url": "https://semblense.ricobeck.de",
+      "hn_url": "https://news.ycombinator.com/item?id=51008514",
+      "domain": "semblense.ricobeck.de",
+      "by": "ricobecks",
+      "score": 2,
+      "comments": 0,
+      "time": 1797954788
+    },
+    {
+      "id": 51008047,
+      "title": "Show HN: A working Seiko 7009 mechanical watch in Elm and CAD",
+      "url": "https://arkham.github.io/seiko-7009/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008047",
+      "domain": "arkham.github.io",
+      "by": "Arkh4m",
+      "score": 5,
+      "comments": 1,
+      "time": 1797953172
+    },
+    {
+      "id": 51007829,
+      "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+      "url": "https://github.com/microsoft/tui-test",
+      "hn_url": "https://news.ycombinator.com/item?id=51007829",
+      "domain": "github.com",
+      "by": "cpendery",
+      "score": 3,
+      "comments": 0,
+      "time": 1797952358
+    },
+    {
+      "id": 51007067,
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/",
+      "hn_url": "https://news.ycombinator.com/item?id=51007067",
+      "domain": "bento.threedots.tech",
+      "by": "roblaszczak",
+      "score": 5,
+      "comments": 3,
+      "time": 1797949114
+    },
+    {
+      "id": 51006252,
+      "title": "Show HN: Nginr – A web server, reverse proxy and load balancer in Rust",
+      "url": "https://github.com/svviitzerland/nginr",
+      "hn_url": "https://news.ycombinator.com/item?id=51006252",
+      "domain": "github.com",
+      "by": "lianstemp",
+      "score": 2,
+      "comments": 1,
+      "time": 1797945708
     },
     {
       "id": 50983680,
@@ -225,99 +290,22 @@
       "hn_url": "https://news.ycombinator.com/item?id=50983680",
       "domain": "abixb.github.io",
       "by": "abixb",
-      "score": 34,
+      "score": 39,
       "comments": 29,
       "time": 1797813836
-    },
-    {
-      "id": 51002312,
-      "title": "Show HN: Spindle – A turntable wallpaper for macOS, written in Rust",
-      "url": "https://github.com/svviitzerland/spindle",
-      "hn_url": "https://news.ycombinator.com/item?id=51002312",
-      "domain": "github.com",
-      "by": "lianstemp",
-      "score": 4,
-      "comments": 3,
-      "time": 1797918457
-    },
-    {
-      "id": 51001953,
-      "title": "Show HN: I checked 500 US brand websites for a way to reach a human",
-      "url": "https://github.com/inoion/Human-Reach-500",
-      "hn_url": "https://news.ycombinator.com/item?id=51001953",
-      "domain": "github.com",
-      "by": "inoion",
-      "score": 5,
-      "comments": 1,
-      "time": 1797915181
-    },
-    {
-      "id": 51001764,
-      "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
-      "url": "https://confound-it.com/ursa",
-      "hn_url": "https://news.ycombinator.com/item?id=51001764",
-      "domain": "confound-it.com",
-      "by": "dwak",
-      "score": 2,
-      "comments": 0,
-      "time": 1797913225
-    },
-    {
-      "id": 50957838,
-      "title": "Show HN: Assert – A new way to review software",
-      "url": "https://news.ycombinator.com/item?id=50957838",
-      "hn_url": "https://news.ycombinator.com/item?id=50957838",
-      "domain": "news.ycombinator.com",
-      "by": "devinplumb",
-      "score": 59,
-      "comments": 43,
-      "time": 1797630681
-    },
-    {
-      "id": 51001478,
-      "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
-      "url": "https://github.com/dzmitrys-dev/sqlx-admin",
-      "hn_url": "https://news.ycombinator.com/item?id=51001478",
-      "domain": "github.com",
-      "by": "softskillzai",
-      "score": 2,
-      "comments": 0,
-      "time": 1797910693
-    },
-    {
-      "id": 51001405,
-      "title": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
-      "url": "https://github.com/yzsind/wodenbase",
-      "hn_url": "https://news.ycombinator.com/item?id=51001405",
-      "domain": "github.com",
-      "by": "yzsind",
-      "score": 2,
-      "comments": 4,
-      "time": 1797910113
     }
   ],
   "ask": [
     {
-      "id": 51002896,
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "by": "fnoef",
-      "score": 138,
-      "comments": 64,
-      "time": 1797924088
-    },
-    {
-      "id": 51000903,
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "hn_url": "https://news.ycombinator.com/item?id=51000903",
-      "domain": "news.ycombinator.com",
-      "by": "epsteingpt",
-      "score": 352,
-      "comments": 56,
-      "time": 1797906342
+      "by": "pif",
+      "score": 976,
+      "comments": 428,
+      "time": 1797932174
     },
     {
       "id": 51002983,
@@ -326,9 +314,86 @@
       "hn_url": "https://news.ycombinator.com/item?id=51002983",
       "domain": "news.ycombinator.com",
       "by": "Can_K",
-      "score": 88,
-      "comments": 14,
+      "score": 1056,
+      "comments": 283,
       "time": 1797924878
+    },
+    {
+      "id": 51002896,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "by": "fnoef",
+      "score": 852,
+      "comments": 379,
+      "time": 1797924088
+    },
+    {
+      "id": 51004152,
+      "title": "Astra Refuses to Write Code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "hn_url": "https://news.ycombinator.com/item?id=51004152",
+      "domain": "news.ycombinator.com",
+      "by": "8lamaster8",
+      "score": 244,
+      "comments": 103,
+      "time": 1797932786
+    },
+    {
+      "id": 51000903,
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "hn_url": "https://news.ycombinator.com/item?id=51000903",
+      "domain": "news.ycombinator.com",
+      "by": "epsteingpt",
+      "score": 730,
+      "comments": 114,
+      "time": 1797906342
+    },
+    {
+      "id": 51008888,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "hn_url": "https://news.ycombinator.com/item?id=51008888",
+      "domain": "news.ycombinator.com",
+      "by": "surprisetalk",
+      "score": 7,
+      "comments": 0,
+      "time": 1797956161
+    },
+    {
+      "id": 51008667,
+      "title": "Tell HN: Box.com Support Breach",
+      "url": "https://news.ycombinator.com/item?id=51008667",
+      "hn_url": "https://news.ycombinator.com/item?id=51008667",
+      "domain": "news.ycombinator.com",
+      "by": "coderintherye",
+      "score": 4,
+      "comments": 0,
+      "time": 1797955476
+    },
+    {
+      "id": 51005825,
+      "title": "Ask HN: Is 2027 end of software engineering?",
+      "url": "https://news.ycombinator.com/item?id=51005825",
+      "hn_url": "https://news.ycombinator.com/item?id=51005825",
+      "domain": "news.ycombinator.com",
+      "by": "throwaw12",
+      "score": 8,
+      "comments": 13,
+      "time": 1797943381
+    },
+    {
+      "id": 51008021,
+      "title": "Ask HN: Best Book Read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "hn_url": "https://news.ycombinator.com/item?id=51008021",
+      "domain": "news.ycombinator.com",
+      "by": "Insanity",
+      "score": 4,
+      "comments": 3,
+      "time": 1797953093
     },
     {
       "id": 50977627,
@@ -337,75 +402,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977627",
       "domain": "news.ycombinator.com",
       "by": "csomar",
-      "score": 771,
-      "comments": 1634,
+      "score": 787,
+      "comments": 1668,
       "time": 1797779161
-    },
-    {
-      "id": 51002971,
-      "title": "Ask HN: What will you use going forward for agentic coding?",
-      "url": "https://news.ycombinator.com/item?id=51002971",
-      "hn_url": "https://news.ycombinator.com/item?id=51002971",
-      "domain": "news.ycombinator.com",
-      "by": "VoidWhisperer",
-      "score": 5,
-      "comments": 1,
-      "time": 1797924780
-    },
-    {
-      "id": 51002942,
-      "title": "Ask HN: Has anyone found a decent way of immortalising 'chats' alongside code?",
-      "url": "https://news.ycombinator.com/item?id=51002942",
-      "hn_url": "https://news.ycombinator.com/item?id=51002942",
-      "domain": "news.ycombinator.com",
-      "by": "nomilk",
-      "score": 4,
-      "comments": 5,
-      "time": 1797924448
-    },
-    {
-      "id": 50997356,
-      "title": "Tell HN: Google Search syndication hearing is on live now",
-      "url": "https://news.ycombinator.com/item?id=50997356",
-      "hn_url": "https://news.ycombinator.com/item?id=50997356",
-      "domain": "news.ycombinator.com",
-      "by": "chris_f",
-      "score": 38,
-      "comments": 5,
-      "time": 1797887026
-    },
-    {
-      "id": 51002839,
-      "title": "My Instagram tech blog with over 60k followers was taken down by Meta",
-      "url": "https://news.ycombinator.com/item?id=51002839",
-      "hn_url": "https://news.ycombinator.com/item?id=51002839",
-      "domain": "news.ycombinator.com",
-      "by": "vladasanadev",
-      "score": 3,
-      "comments": 0,
-      "time": 1797923569
-    },
-    {
-      "id": 51002170,
-      "title": "Ask HN: Does Levent Alpoge not have un-guardrailed Claude?",
-      "url": "https://news.ycombinator.com/item?id=51002170",
-      "hn_url": "https://news.ycombinator.com/item?id=51002170",
-      "domain": "news.ycombinator.com",
-      "by": "simpleintheory",
-      "score": 4,
-      "comments": 1,
-      "time": 1797917152
-    },
-    {
-      "id": 50968353,
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "domain": "news.ycombinator.com",
-      "by": "f6v",
-      "score": 1886,
-      "comments": 560,
-      "time": 1797704970
     }
   ]
 }
