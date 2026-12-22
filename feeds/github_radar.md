@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-21 18:00 UTC** (`2026-12-21T18:21:08Z`)
+> Last updated: **2026-12-22 08:00 UTC** (`2026-12-22T08:40:49Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -8,16 +8,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. | `Rust` | 2435 | 226 | 2026-12-08 |
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 877 | 103 | 2026-12-16 |
-| [getcheap-dev/get-cheap-ai](https://github.com/getcheap-dev/get-cheap-ai) | AI中转站推荐｜API中转站测评排行榜 | `Astro` | 657 | 38 | 2026-12-14 |
-| [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit) | WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and rob… | `Python` | 473 | 18 | 2026-12-08 |
-| [vunokfertoas/ai-stocks](https://github.com/vunokfertoas/ai-stocks) | ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuatio… | `Python` | 392 | 10 | 2026-12-18 |
-| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave. | `Shell` | 367 | 48 | 2026-12-17 |
-| [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) | Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install… | `CMake` | 226 | 51 | 2026-12-11 |
-| [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | `Rust` | 201 | 4 | 2026-12-17 |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 936 | 113 | 2026-12-16 |
+| [getcheap-dev/get-cheap-ai](https://github.com/getcheap-dev/get-cheap-ai) | AI中转站推荐｜API中转站排行榜｜GPT中转站、Claude中转站、Gemini中转站、DeepSeek中转站实测榜 | `Astro` | 899 | 54 | 2026-12-14 |
+| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave. | `Shell` | 412 | 54 | 2026-12-17 |
+| [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) | Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install… | `CMake` | 212 | 46 | 2026-12-11 |
+| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 205 | 5 | 2026-12-18 |
+| [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | `Rust` | 205 | 4 | 2026-12-17 |
 | [bharinosha/best-ai-stocks](https://github.com/bharinosha/best-ai-stocks) | Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key. | `Python` | 198 | 6 | 2026-12-17 |
-| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 188 | 5 | 2026-12-18 |
+| [kyegomez/Open-Neon](https://github.com/kyegomez/Open-Neon) | A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper… | `Python` | 133 | 19 | 2026-12-15 |
+| [Sasha-xdd/llm-jailbreak-hub](https://github.com/Sasha-xdd/llm-jailbreak-hub) | Probe prompt injection and social engineering, then compare model responses by technique. | `HTML` | 120 | 2 | 2026-12-09 |
+| [STARMEXXX/rip-gpt-6.3-astra](https://github.com/STARMEXXX/rip-gpt-6.3-astra) | openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals. | `Python` | 102 | 15 | 2026-12-12 |
 
 ## Developer Tools
 

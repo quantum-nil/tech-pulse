@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-21T18:21:08Z",
-  "updated_label": "2026-12-21 18:00 UTC",
+  "updated_at": "2026-12-22T08:40:49Z",
+  "updated_label": "2026-12-22 08:00 UTC",
   "lookback_days": 14,
-  "content_hash": "4b91cc02ab1e953a",
+  "content_hash": "5e27285d15474ed5",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -13,30 +13,13 @@
   "categories": {
     "AI & ML": [
       {
-        "full_name": "erkamyaman/sleepytoken",
-        "url": "https://github.com/erkamyaman/sleepytoken",
-        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "language": "Rust",
-        "stars": 2435,
-        "forks": 226,
-        "open_issues": 14,
-        "created_at": "2026-12-08",
-        "topics": [
-          "ai",
-          "ai-agents",
-          "automation",
-          "claude-code",
-          "cli"
-        ]
-      },
-      {
         "full_name": "xuliang2024/lowb",
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 877,
-        "forks": 103,
-        "open_issues": 0,
+        "stars": 936,
+        "forks": 113,
+        "open_issues": 1,
         "created_at": "2026-12-16",
         "topics": [
           "ai",
@@ -49,11 +32,11 @@
       {
         "full_name": "getcheap-dev/get-cheap-ai",
         "url": "https://github.com/getcheap-dev/get-cheap-ai",
-        "description": "AI中转站推荐｜API中转站测评排行榜",
+        "description": "AI中转站推荐｜API中转站排行榜｜GPT中转站、Claude中转站、Gemini中转站、DeepSeek中转站实测榜",
         "language": "Astro",
-        "stars": 657,
-        "forks": 38,
-        "open_issues": 1,
+        "stars": 899,
+        "forks": 54,
+        "open_issues": 2,
         "created_at": "2026-12-14",
         "topics": [
           "ai",
@@ -64,46 +47,12 @@
         ]
       },
       {
-        "full_name": "MassLab-SII/WorldAAKit",
-        "url": "https://github.com/MassLab-SII/WorldAAKit",
-        "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and rob…",
-        "language": "Python",
-        "stars": 473,
-        "forks": 18,
-        "open_issues": 0,
-        "created_at": "2026-12-08",
-        "topics": [
-          "ai",
-          "benchmark",
-          "embodied-ai",
-          "evaluation",
-          "evaluation-framework"
-        ]
-      },
-      {
-        "full_name": "vunokfertoas/ai-stocks",
-        "url": "https://github.com/vunokfertoas/ai-stocks",
-        "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuatio…",
-        "language": "Python",
-        "stars": 392,
-        "forks": 10,
-        "open_issues": 1,
-        "created_at": "2026-12-18",
-        "topics": [
-          "ai",
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech"
-        ]
-      },
-      {
         "full_name": "gmidave/ai-motion-studio",
         "url": "https://github.com/gmidave/ai-motion-studio",
         "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
         "language": "Shell",
-        "stars": 367,
-        "forks": 48,
+        "stars": 412,
+        "forks": 54,
         "open_issues": 0,
         "created_at": "2026-12-17",
         "topics": [
@@ -119,8 +68,8 @@
         "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
         "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install…",
         "language": "CMake",
-        "stars": 226,
-        "forks": 51,
+        "stars": 212,
+        "forks": 46,
         "open_issues": 0,
         "created_at": "2026-12-11",
         "topics": [
@@ -132,13 +81,30 @@
         ]
       },
       {
+        "full_name": "OskarGroth/ZeroKit",
+        "url": "https://github.com/OskarGroth/ZeroKit",
+        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+        "language": "Swift",
+        "stars": 205,
+        "forks": 5,
+        "open_issues": 0,
+        "created_at": "2026-12-18",
+        "topics": [
+          "accessibility",
+          "ai",
+          "appkit",
+          "ios",
+          "macos"
+        ]
+      },
+      {
         "full_name": "ftooling/fcode",
         "url": "https://github.com/ftooling/fcode",
         "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
         "language": "Rust",
-        "stars": 201,
+        "stars": 205,
         "forks": 4,
-        "open_issues": 15,
+        "open_issues": 7,
         "created_at": "2026-12-17",
         "topics": [
           "acp",
@@ -166,20 +132,54 @@
         ]
       },
       {
-        "full_name": "OskarGroth/ZeroKit",
-        "url": "https://github.com/OskarGroth/ZeroKit",
-        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-        "language": "Swift",
-        "stars": 188,
-        "forks": 5,
-        "open_issues": 0,
-        "created_at": "2026-12-18",
+        "full_name": "kyegomez/Open-Neon",
+        "url": "https://github.com/kyegomez/Open-Neon",
+        "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper…",
+        "language": "Python",
+        "stars": 133,
+        "forks": 19,
+        "open_issues": 1,
+        "created_at": "2026-12-15",
         "topics": [
-          "accessibility",
           "ai",
-          "appkit",
-          "ios",
-          "macos"
+          "attention",
+          "gemma",
+          "google",
+          "googleai"
+        ]
+      },
+      {
+        "full_name": "Sasha-xdd/llm-jailbreak-hub",
+        "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+        "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
+        "language": "HTML",
+        "stars": 120,
+        "forks": 2,
+        "open_issues": 1,
+        "created_at": "2026-12-09",
+        "topics": [
+          "adversarial-attacks",
+          "ai",
+          "ai-agent",
+          "ai-jailbreak",
+          "ai-jailbreak-2026"
+        ]
+      },
+      {
+        "full_name": "STARMEXXX/rip-gpt-6.3-astra",
+        "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+        "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
+        "language": "Python",
+        "stars": 102,
+        "forks": 15,
+        "open_issues": 0,
+        "created_at": "2026-12-12",
+        "topics": [
+          "ai",
+          "astra",
+          "chatgpt-alternative",
+          "gpt-6",
+          "llm"
         ]
       }
     ],
