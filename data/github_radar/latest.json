@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-22T08:40:49Z",
-  "updated_label": "2026-12-22 08:00 UTC",
+  "updated_at": "2026-12-22T16:35:59Z",
+  "updated_label": "2026-12-22 16:00 UTC",
   "lookback_days": 14,
-  "content_hash": "5e27285d15474ed5",
+  "content_hash": "5c378adaed6e3980",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -17,8 +17,8 @@
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 936,
-        "forks": 113,
+        "stars": 1007,
+        "forks": 120,
         "open_issues": 1,
         "created_at": "2026-12-16",
         "topics": [
@@ -30,29 +30,12 @@
         ]
       },
       {
-        "full_name": "getcheap-dev/get-cheap-ai",
-        "url": "https://github.com/getcheap-dev/get-cheap-ai",
-        "description": "AI中转站推荐｜API中转站排行榜｜GPT中转站、Claude中转站、Gemini中转站、DeepSeek中转站实测榜",
-        "language": "Astro",
-        "stars": 899,
-        "forks": 54,
-        "open_issues": 2,
-        "created_at": "2026-12-14",
-        "topics": [
-          "ai",
-          "ai-gateway",
-          "ai-relay",
-          "api-price-comparison",
-          "api-pricing"
-        ]
-      },
-      {
         "full_name": "gmidave/ai-motion-studio",
         "url": "https://github.com/gmidave/ai-motion-studio",
         "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
         "language": "Shell",
-        "stars": 412,
-        "forks": 54,
+        "stars": 430,
+        "forks": 59,
         "open_issues": 0,
         "created_at": "2026-12-17",
         "topics": [
@@ -61,6 +44,23 @@
           "manim",
           "motion-graphics",
           "remotion"
+        ]
+      },
+      {
+        "full_name": "ftooling/fcode",
+        "url": "https://github.com/ftooling/fcode",
+        "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+        "language": "Rust",
+        "stars": 348,
+        "forks": 4,
+        "open_issues": 7,
+        "created_at": "2026-12-17",
+        "topics": [
+          "acp",
+          "agentic",
+          "ai",
+          "ai-agent",
+          "cli"
         ]
       },
       {
@@ -85,7 +85,7 @@
         "url": "https://github.com/OskarGroth/ZeroKit",
         "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
         "language": "Swift",
-        "stars": 205,
+        "stars": 211,
         "forks": 5,
         "open_issues": 0,
         "created_at": "2026-12-18",
@@ -98,30 +98,13 @@
         ]
       },
       {
-        "full_name": "ftooling/fcode",
-        "url": "https://github.com/ftooling/fcode",
-        "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-        "language": "Rust",
-        "stars": 205,
-        "forks": 4,
-        "open_issues": 7,
-        "created_at": "2026-12-17",
-        "topics": [
-          "acp",
-          "agentic",
-          "ai",
-          "ai-agent",
-          "cli"
-        ]
-      },
-      {
         "full_name": "bharinosha/best-ai-stocks",
         "url": "https://github.com/bharinosha/best-ai-stocks",
         "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
         "language": "Python",
         "stars": 198,
-        "forks": 6,
-        "open_issues": 0,
+        "forks": 7,
+        "open_issues": 1,
         "created_at": "2026-12-17",
         "topics": [
           "ai",
@@ -136,7 +119,7 @@
         "url": "https://github.com/kyegomez/Open-Neon",
         "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper…",
         "language": "Python",
-        "stars": 133,
+        "stars": 134,
         "forks": 19,
         "open_issues": 1,
         "created_at": "2026-12-15",
@@ -153,7 +136,7 @@
         "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
         "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
         "language": "HTML",
-        "stars": 120,
+        "stars": 122,
         "forks": 2,
         "open_issues": 1,
         "created_at": "2026-12-09",
@@ -170,7 +153,7 @@
         "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
         "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
         "language": "Python",
-        "stars": 102,
+        "stars": 106,
         "forks": 15,
         "open_issues": 0,
         "created_at": "2026-12-12",
@@ -180,6 +163,23 @@
           "chatgpt-alternative",
           "gpt-6",
           "llm"
+        ]
+      },
+      {
+        "full_name": "bimproxy/bimproxy-mcp",
+        "url": "https://github.com/bimproxy/bimproxy-mcp",
+        "description": "BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymiza…",
+        "language": "C#",
+        "stars": 98,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-12-10",
+        "topics": [
+          "aec",
+          "ai",
+          "ai-agents",
+          "autodesk-revit",
+          "bim"
         ]
       }
     ],
