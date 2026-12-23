@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-23 06:00 UTC` · **Days Tracked:** `3` · **Total Snapshots:** `17`
+> **Last Refreshed:** `2026-12-23 14:00 UTC` · **Days Tracked:** `3` · **Total Snapshots:** `20`
 
 ## Live Trend Dashboard
 
@@ -17,9 +17,9 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-23 02:00 UTC` | Avg score `353.6` · `2125` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-23 02:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
-| [arXiv Research](feeds/arxiv.md) | `2026-12-22 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-23 08:00 UTC` | Avg score `319.7` · `1621` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-23 08:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [arXiv Research](feeds/arxiv.md) | `2026-12-23 08:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-23 02:00 UTC` | `1863` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
 **Recent Daily Digests:** [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
@@ -28,26 +28,26 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) — **1028 pts**, 573 comments ([HN](https://news.ycombinator.com/item?id=51012156))
-- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) — **487 pts**, 56 comments ([HN](https://news.ycombinator.com/item?id=51008888))
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — **1304 pts**, 262 comments ([HN](https://news.ycombinator.com/item?id=51008586))
-- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — **342 pts**, 156 comments ([HN](https://news.ycombinator.com/item?id=51012951))
-- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) — **114 pts**, 10 comments ([HN](https://news.ycombinator.com/item?id=51016411))
+- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) — **1432 pts**, 753 comments ([HN](https://news.ycombinator.com/item?id=51012156))
+- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8) — **154 pts**, 8 comments ([HN](https://news.ycombinator.com/item?id=51018472))
+- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) — **100 pts**, 58 comments ([HN](https://news.ycombinator.com/item?id=51019266))
+- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) — **777 pts**, 86 comments ([HN](https://news.ycombinator.com/item?id=51008888))
+- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) — **41 pts**, 4 comments ([HN](https://news.ycombinator.com/item?id=51019176))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1007★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
+- **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1044★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
 - **Developer Tools:** [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (8424★, `Python`) — Your own uncensored AI on your computer or phone. One command checks your device, picks t…
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (28870★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
-- `cs.CV` [Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1) ([PDF](https://arxiv.org/pdf/2612.35528v1.pdf)) — 2026-12-21
-- `cs.CL` [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1) ([PDF](https://arxiv.org/pdf/2612.35527v1.pdf)) — 2026-12-21
-- `cs.LG` [OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1) ([PDF](https://arxiv.org/pdf/2612.35519v1.pdf)) — 2026-12-21
-- `cs.CL` [Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1) ([PDF](https://arxiv.org/pdf/2612.35509v1.pdf)) — 2026-12-21
-- `cs.LG` [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1) ([PDF](https://arxiv.org/pdf/2612.35501v1.pdf)) — 2026-12-21
+- `cs.LG` [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1) ([PDF](https://arxiv.org/pdf/2612.37744v1.pdf)) — 2026-12-22
+- `quant-ph` [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](http://arxiv.org/abs/2612.37740v1) ([PDF](https://arxiv.org/pdf/2612.37740v1.pdf)) — 2026-12-22
+- `cs.CV` [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereot…](http://arxiv.org/abs/2612.37735v1) ([PDF](https://arxiv.org/pdf/2612.37735v1.pdf)) — 2026-12-22
+- `cs.PL` [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) ([PDF](https://arxiv.org/pdf/2612.37731v1.pdf)) — 2026-12-22
+- `cs.AI` [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1) ([PDF](https://arxiv.org/pdf/2612.37726v1.pdf)) — 2026-12-22
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
