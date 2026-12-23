@@ -1,19 +1,18 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-22T21:51:29Z",
-  "updated_label": "2026-12-22 21:00 UTC",
-  "content_hash": "e34745b825316f7d",
+  "updated_at": "2026-12-23T02:03:43Z",
+  "updated_label": "2026-12-23 02:00 UTC",
+  "content_hash": "c02c89291dcf129e",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 319.3,
-    "max_top_score": 1192,
-    "total_comments": 1893
+    "avg_top_score": 353.6,
+    "max_top_score": 1304,
+    "total_comments": 2125
   },
   "keywords": {
-    "AI": 5,
-    "Rust": 1
+    "AI": 4
   },
   "top": [
     {
@@ -23,31 +22,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51012156",
       "domain": "space.com",
       "by": "iamronaldo",
-      "score": 533,
-      "comments": 265,
+      "score": 1028,
+      "comments": 573,
       "time": 1797968786
-    },
-    {
-      "id": 51012951,
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "hn_url": "https://news.ycombinator.com/item?id=51012951",
-      "domain": "openrouter.ai",
-      "by": "Seattle3503",
-      "score": 141,
-      "comments": 49,
-      "time": 1797971611
-    },
-    {
-      "id": 51008586,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "hn_url": "https://news.ycombinator.com/item?id=51008586",
-      "domain": "mistral.ai",
-      "by": "notfried",
-      "score": 1075,
-      "comments": 220,
-      "time": 1797955089
     },
     {
       "id": 51008888,
@@ -56,31 +33,64 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 175,
-      "comments": 20,
+      "score": 487,
+      "comments": 56,
       "time": 1797956161
     },
     {
-      "id": 51013474,
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51013474",
-      "domain": "skepticalscience.com",
-      "by": "lurtbancaster",
-      "score": 87,
-      "comments": 34,
-      "time": 1797973353
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "domain": "mistral.ai",
+      "by": "notfried",
+      "score": 1304,
+      "comments": 262,
+      "time": 1797955089
     },
     {
-      "id": 51013015,
-      "title": "Blood – Programming Language",
-      "url": "https://github.com/anomalyco/blood",
-      "hn_url": "https://news.ycombinator.com/item?id=51013015",
-      "domain": "github.com",
-      "by": "closetheloopdev",
-      "score": 138,
-      "comments": 47,
-      "time": 1797971855
+      "id": 51012951,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012951",
+      "domain": "openrouter.ai",
+      "by": "Seattle3503",
+      "score": 342,
+      "comments": 156,
+      "time": 1797971611
+    },
+    {
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn_url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "by": "brushfoot",
+      "score": 114,
+      "comments": 10,
+      "time": 1797985683
+    },
+    {
+      "id": 51014479,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "hn_url": "https://news.ycombinator.com/item?id=51014479",
+      "domain": "mistral.ai",
+      "by": "perks_12",
+      "score": 153,
+      "comments": 39,
+      "time": 1797976953
+    },
+    {
+      "id": 51016173,
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "hn_url": "https://news.ycombinator.com/item?id=51016173",
+      "domain": "themarginalian.org",
+      "by": "unpredict",
+      "score": 47,
+      "comments": 3,
+      "time": 1797984486
     },
     {
       "id": 50998293,
@@ -89,8 +99,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50998293",
       "domain": "eff.org",
       "by": "hn_acker",
-      "score": 140,
-      "comments": 20,
+      "score": 297,
+      "comments": 74,
       "time": 1797891096
     },
     {
@@ -100,9 +110,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51012173",
       "domain": "blog.google",
       "by": "xnx",
-      "score": 77,
-      "comments": 21,
+      "score": 253,
+      "comments": 98,
       "time": 1797968855
+    },
+    {
+      "id": 51015197,
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51015197",
+      "domain": "tellviolet.com",
+      "by": "ENadyr",
+      "score": 75,
+      "comments": 32,
+      "time": 1797979704
+    },
+    {
+      "id": 51013015,
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "hn_url": "https://news.ycombinator.com/item?id=51013015",
+      "domain": "github.com",
+      "by": "closetheloopdev",
+      "score": 326,
+      "comments": 169,
+      "time": 1797971855
     },
     {
       "id": 51006486,
@@ -111,88 +143,88 @@
       "hn_url": "https://news.ycombinator.com/item?id=51006486",
       "domain": "aurorasilicon.org",
       "by": "jgoyvaerts",
-      "score": 654,
-      "comments": 555,
+      "score": 761,
+      "comments": 635,
       "time": 1797946706
     },
     {
-      "id": 51012335,
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "hn_url": "https://news.ycombinator.com/item?id=51012335",
-      "domain": "github.com",
-      "by": "madars",
-      "score": 75,
-      "comments": 34,
-      "time": 1797969389
+      "id": 51016158,
+      "title": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "hn_url": "https://news.ycombinator.com/item?id=51016158",
+      "domain": "deadlanguagesociety.com",
+      "by": "flimp",
+      "score": 25,
+      "comments": 2,
+      "time": 1797984412
     },
     {
-      "id": 51012902,
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "hn_url": "https://news.ycombinator.com/item?id=51012902",
-      "domain": "buttondown.com",
-      "by": "angry_octet",
-      "score": 36,
-      "comments": 3,
-      "time": 1797971435
+      "id": 51017091,
+      "title": "Clint Eastwood Dead at 96",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51017091",
+      "domain": "nytimes.com",
+      "by": "iamronaldo",
+      "score": 42,
+      "comments": 5,
+      "time": 1797990163
     },
     {
-      "id": 51013783,
-      "title": "Making AI represent knowledge more accurately using less space",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "hn_url": "https://news.ycombinator.com/item?id=51013783",
-      "domain": "arxiv.org",
-      "by": "velmu",
-      "score": 11,
-      "comments": 0,
-      "time": 1797974414
-    },
-    {
-      "id": 51006911,
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "hn_url": "https://news.ycombinator.com/item?id=51006911",
-      "domain": "intechopen.com",
-      "by": "Topfi",
-      "score": 447,
-      "comments": 136,
-      "time": 1797948505
-    },
-    {
-      "id": 51014014,
-      "title": "The NSF wants to fast-track PhDs",
-      "url": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
-      "hn_url": "https://news.ycombinator.com/item?id=51014014",
-      "domain": "cen.acs.org",
-      "by": "mooreds",
-      "score": 9,
-      "comments": 0,
-      "time": 1797975275
-    },
-    {
-      "id": 51002896,
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "hn_url": "https://news.ycombinator.com/item?id=51002896",
-      "domain": "news.ycombinator.com",
-      "by": "fnoef",
-      "score": 1192,
-      "comments": 489,
-      "time": 1797924088
+      "id": 51015090,
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "hn_url": "https://news.ycombinator.com/item?id=51015090",
+      "domain": "openai.com",
+      "by": "Philpax",
+      "score": 50,
+      "comments": 11,
+      "time": 1797979246
     }
   ],
   "show": [
     {
-      "id": 51013633,
-      "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge",
-      "url": "https://github.com/germondai/trawl",
-      "hn_url": "https://news.ycombinator.com/item?id=51013633",
-      "domain": "github.com",
-      "by": "germondai",
-      "score": 9,
+      "id": 51016998,
+      "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+      "url": "https://tools.imuxuan.com/agent-leak-scan/",
+      "hn_url": "https://news.ycombinator.com/item?id=51016998",
+      "domain": "tools.imuxuan.com",
+      "by": "leotyndale",
+      "score": 5,
       "comments": 0,
-      "time": 1797973854
+      "time": 1797989446
+    },
+    {
+      "id": 50991571,
+      "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+      "url": "https://github.com/Eginn-33/DuoInput",
+      "hn_url": "https://news.ycombinator.com/item?id=50991571",
+      "domain": "github.com",
+      "by": "Eginn-33",
+      "score": 12,
+      "comments": 1,
+      "time": 1797865292
+    },
+    {
+      "id": 51016073,
+      "title": "Show HN: Libraries.ink – a home for the books you own",
+      "url": "https://libraries.ink",
+      "hn_url": "https://news.ycombinator.com/item?id=51016073",
+      "domain": "libraries.ink",
+      "by": "samcgraw",
+      "score": 7,
+      "comments": 1,
+      "time": 1797984014
+    },
+    {
+      "id": 50995450,
+      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+      "url": "https://github.com/Prestical/BreadPilot",
+      "hn_url": "https://news.ycombinator.com/item?id=50995450",
+      "domain": "github.com",
+      "by": "prest",
+      "score": 12,
+      "comments": 0,
+      "time": 1797880901
     },
     {
       "id": 51011417,
@@ -201,8 +233,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011417",
       "domain": "github.com",
       "by": "matheusmoreira",
-      "score": 31,
-      "comments": 8,
+      "score": 41,
+      "comments": 11,
       "time": 1797965927
     },
     {
@@ -212,8 +244,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51010356",
       "domain": "designshippers.com",
       "by": "krm01",
-      "score": 44,
-      "comments": 5,
+      "score": 50,
+      "comments": 7,
       "time": 1797961637
     },
     {
@@ -223,9 +255,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51010129",
       "domain": "github.com",
       "by": "mr-karan",
-      "score": 51,
-      "comments": 7,
+      "score": 59,
+      "comments": 9,
       "time": 1797960803
+    },
+    {
+      "id": 51015424,
+      "title": "Show HN: Dead-simple tech support for your parents",
+      "url": "https://github.com/cyranohelp/cyrano",
+      "hn_url": "https://news.ycombinator.com/item?id=51015424",
+      "domain": "github.com",
+      "by": "pscanf",
+      "score": 11,
+      "comments": 0,
+      "time": 1797980903
     },
     {
       "id": 51008514,
@@ -234,8 +277,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008514",
       "domain": "semblense.ricobeck.de",
       "by": "ricobecks",
-      "score": 78,
-      "comments": 22,
+      "score": 86,
+      "comments": 23,
       "time": 1797954788
     },
     {
@@ -245,53 +288,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51006898",
       "domain": "apollo.rokas.dev",
       "by": "prototo3",
-      "score": 60,
-      "comments": 33,
+      "score": 67,
+      "comments": 35,
       "time": 1797948454
-    },
-    {
-      "id": 51013566,
-      "title": "Show HN: Simdlz a SIMD-first compression for small blocks, in Rust",
-      "url": "https://github.com/maxpert/simdlz",
-      "hn_url": "https://news.ycombinator.com/item?id=51013566",
-      "domain": "github.com",
-      "by": "maxpert",
-      "score": 2,
-      "comments": 0,
-      "time": 1797973670
-    },
-    {
-      "id": 51013386,
-      "title": "Show HN: Frontpage Science- scientific journal articles posted on HN",
-      "url": "https://frontpagescience.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51013386",
-      "domain": "frontpagescience.com",
-      "by": "stuartbman",
-      "score": 2,
-      "comments": 0,
-      "time": 1797973093
-    },
-    {
-      "id": 51000025,
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "hn_url": "https://news.ycombinator.com/item?id=51000025",
-      "domain": "mesmer.tools",
-      "by": "mesmertech",
-      "score": 229,
-      "comments": 52,
-      "time": 1797900533
-    },
-    {
-      "id": 51001491,
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "hn_url": "https://news.ycombinator.com/item?id=51001491",
-      "domain": "github.com",
-      "by": "kristopolous",
-      "score": 135,
-      "comments": 24,
-      "time": 1797910765
     }
   ],
   "ask": [
@@ -302,20 +301,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 175,
-      "comments": 20,
+      "score": 487,
+      "comments": 56,
       "time": 1797956161
     },
     {
-      "id": 51002896,
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
-      "by": "fnoef",
-      "score": 1192,
-      "comments": 489,
-      "time": 1797924088
+      "by": "brushfoot",
+      "score": 114,
+      "comments": 10,
+      "time": 1797985683
     },
     {
       "id": 51008021,
@@ -324,8 +323,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008021",
       "domain": "news.ycombinator.com",
       "by": "Insanity",
-      "score": 84,
-      "comments": 124,
+      "score": 219,
+      "comments": 345,
       "time": 1797953093
     },
     {
@@ -335,9 +334,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51010557",
       "domain": "news.ycombinator.com",
       "by": "bennydog224",
-      "score": 186,
-      "comments": 90,
+      "score": 291,
+      "comments": 159,
       "time": 1797962400
+    },
+    {
+      "id": 51002896,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "by": "fnoef",
+      "score": 1276,
+      "comments": 524,
+      "time": 1797924088
     },
     {
       "id": 51010756,
@@ -346,8 +356,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51010756",
       "domain": "news.ycombinator.com",
       "by": "iamdamian",
-      "score": 436,
-      "comments": 445,
+      "score": 483,
+      "comments": 485,
       "time": 1797963238
     },
     {
@@ -357,20 +367,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "by": "pif",
-      "score": 1224,
-      "comments": 537,
+      "score": 1256,
+      "comments": 553,
       "time": 1797932174
-    },
-    {
-      "id": 51014101,
-      "title": "Tell HN: I'm done with AI Providers",
-      "url": "https://news.ycombinator.com/item?id=51014101",
-      "hn_url": "https://news.ycombinator.com/item?id=51014101",
-      "domain": "news.ycombinator.com",
-      "by": "iaw",
-      "score": 3,
-      "comments": 0,
-      "time": 1797975515
     },
     {
       "id": 51005488,
@@ -379,20 +378,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51005488",
       "domain": "news.ycombinator.com",
       "by": "erlich",
-      "score": 32,
-      "comments": 55,
+      "score": 40,
+      "comments": 63,
       "time": 1797941226
-    },
-    {
-      "id": 51012388,
-      "title": "Ask HN: Codeberg Unreachable?",
-      "url": "https://news.ycombinator.com/item?id=51012388",
-      "hn_url": "https://news.ycombinator.com/item?id=51012388",
-      "domain": "news.ycombinator.com",
-      "by": "amusingimpala75",
-      "score": 6,
-      "comments": 2,
-      "time": 1797969597
     },
     {
       "id": 51000903,
@@ -401,9 +389,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51000903",
       "domain": "news.ycombinator.com",
       "by": "epsteingpt",
-      "score": 830,
-      "comments": 127,
+      "score": 838,
+      "comments": 132,
       "time": 1797906342
+    },
+    {
+      "id": 51016198,
+      "title": "Tell HN: Claude ends support for DSA and DH on January 4",
+      "url": "https://news.ycombinator.com/item?id=51016198",
+      "hn_url": "https://news.ycombinator.com/item?id=51016198",
+      "domain": "news.ycombinator.com",
+      "by": "Shank",
+      "score": 5,
+      "comments": 0,
+      "time": 1797984644
     }
   ]
 }
