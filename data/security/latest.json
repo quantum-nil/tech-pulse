@@ -1,15 +1,35 @@
 {
   "source": "security",
-  "updated_at": "2026-12-21T18:02:27Z",
-  "updated_label": "2026-12-21 18:00 UTC",
-  "content_hash": "bf1fc2faa1b17824",
+  "updated_at": "2026-12-23T02:03:44Z",
+  "updated_label": "2026-12-23 02:00 UTC",
+  "content_hash": "bf99129b89015d27",
   "stats": {
-    "kev_total_catalog": 1861,
+    "kev_total_catalog": 1863,
     "gh_advisories_count": 15,
-    "latest_kev_cve": "CVE-2026-152070",
-    "latest_ghsa_id": "GHSA-22pj-m7g6-rh43"
+    "latest_kev_cve": "CVE-2026-138442",
+    "latest_ghsa_id": "GHSA-4pqj-3c56-5fqq"
   },
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-138442",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-145459",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-152070",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
@@ -139,148 +159,128 @@
       "date_added": "2026-12-17",
       "due_date": "2026-12-20",
       "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2022-32793",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2022-26771",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
     }
   ],
   "gh_advisories": [
     {
-      "ghsa_id": "GHSA-22pj-m7g6-rh43",
-      "cve_id": "CVE-2026-59182",
-      "severity": "MEDIUM",
-      "summary": "ShellHub passes untrusted environment variables into SSH sessions",
-      "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
-      "published_at": "2026-12-21"
-    },
-    {
-      "ghsa_id": "GHSA-v4w4-w6jm-frqw",
-      "cve_id": "CVE-2024-52808",
-      "severity": "MEDIUM",
-      "summary": "Minder emails have HTML injection through organization names",
-      "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
-      "published_at": "2026-12-21"
-    },
-    {
-      "ghsa_id": "GHSA-4j9p-q6f9-vmwg",
-      "cve_id": "CVE-2026-136173",
-      "severity": "LOW",
-      "summary": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
-      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
-      "published_at": "2026-12-18"
-    },
-    {
-      "ghsa_id": "GHSA-25pm-c39m-65gr",
-      "cve_id": "CVE-2026-120350",
-      "severity": "MEDIUM",
-      "summary": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
-      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
-      "published_at": "2026-12-18"
-    },
-    {
-      "ghsa_id": "GHSA-gw7g-m6j7-48mw",
-      "cve_id": "CVE-2026-110737",
-      "severity": "LOW",
-      "summary": "Vaadin Flow push endpoint permits cross-origin reads",
-      "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw",
-      "published_at": "2026-12-18"
-    },
-    {
-      "ghsa_id": "GHSA-r86g-382c-jjp2",
-      "cve_id": "CVE-2026-34583",
+      "ghsa_id": "GHSA-4pqj-3c56-5fqq",
+      "cve_id": "CVE-2026-59261",
       "severity": "HIGH",
-      "summary": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
-      "published_at": "2026-12-18"
+      "summary": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-gwfx-7pfc-xg68",
-      "cve_id": "CVE-2026-91860",
+      "ghsa_id": "GHSA-crg9-c62w-j2p5",
+      "cve_id": "CVE-2026-100597",
+      "severity": "HIGH",
+      "summary": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-q9j5-4xr6-xqqw",
+      "cve_id": "CVE-2026-100593",
       "severity": "MEDIUM",
-      "summary": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
-      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
-      "published_at": "2026-12-18"
+      "summary": "OpenClaw: Group activation changes could omit owner authorization",
+      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-7574-87vg-px7c",
-      "cve_id": "CVE-2026-93547",
+      "ghsa_id": "GHSA-8xxh-v4vc-qvm4",
+      "cve_id": "CVE-2026-100580",
+      "severity": "HIGH",
+      "summary": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-4wvr-f35r-f8w4",
+      "cve_id": "CVE-2026-100579",
+      "severity": "HIGH",
+      "summary": "OpenClaw : message.action could trust spoofed requester provenance",
+      "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-72p2-79fg-pvph",
+      "cve_id": "CVE-2026-100574",
       "severity": "MEDIUM",
-      "summary": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
-      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
-      "published_at": "2026-12-18"
+      "summary": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-m257-f4fp-gr9f",
-      "cve_id": "CVE-2026-61657",
+      "ghsa_id": "GHSA-5mrc-77hj-xjxv",
+      "cve_id": "CVE-2026-100570",
       "severity": "HIGH",
-      "summary": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-      "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
-      "published_at": "2026-12-18"
+      "summary": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-w2xj-4v44-6rqr",
-      "cve_id": "",
+      "ghsa_id": "GHSA-26xg-pprf-xrpv",
+      "cve_id": "CVE-2026-150361",
       "severity": "HIGH",
-      "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-      "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
-      "published_at": "2026-12-18"
+      "summary": "zeep: XML Signature Wrapping in WS-Security signature verification",
+      "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-fv8q-rwj8-2c55",
-      "cve_id": "",
+      "ghsa_id": "GHSA-67qx-9g9r-35qr",
+      "cve_id": "CVE-2026-145164",
+      "severity": "HIGH",
+      "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+      "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-5hp9-7522-fv96",
+      "cve_id": "CVE-2026-129313",
       "severity": "MEDIUM",
-      "summary": "OpenRemote: Cross-Realm Syslog Information Disclosure",
-      "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
-      "published_at": "2026-12-18"
+      "summary": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-5948-5q78-cvg6",
-      "cve_id": "",
+      "ghsa_id": "GHSA-8g6g-w2rq-xcmc",
+      "cve_id": "CVE-2026-145156",
+      "severity": "MEDIUM",
+      "summary": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (…",
+      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-97x5-8pm7-xfp7",
+      "cve_id": "CVE-2026-102648",
+      "severity": "MEDIUM",
+      "summary": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+      "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-xq25-2x9w-94w9",
+      "cve_id": "CVE-2026-102689",
+      "severity": "MEDIUM",
+      "summary": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
+      "published_at": "2026-12-22"
+    },
+    {
+      "ghsa_id": "GHSA-qcqm-7432-wg7r",
+      "cve_id": "CVE-2026-104878",
       "severity": "HIGH",
-      "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-      "published_at": "2026-12-18"
+      "summary": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
+      "published_at": "2026-12-22"
     },
     {
-      "ghsa_id": "GHSA-w8m6-r35w-9xrq",
-      "cve_id": "CVE-2026-59872",
-      "severity": "HIGH",
-      "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
-      "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
-      "published_at": "2026-12-17"
-    },
-    {
-      "ghsa_id": "GHSA-x786-6gw9-p85p",
-      "cve_id": "CVE-2026-143945",
-      "severity": "CRITICAL",
-      "summary": "Node.js: V8's JSON parser has a use-after-free",
-      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
-      "published_at": "2026-12-17"
-    },
-    {
-      "ghsa_id": "GHSA-v8x5-rchq-jr47",
-      "cve_id": "CVE-2026-68540",
-      "severity": "HIGH",
-      "summary": "fulgur denial of service via quadratic style processing",
-      "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
-      "published_at": "2026-12-17"
+      "ghsa_id": "GHSA-6jpj-522x-53vv",
+      "cve_id": "CVE-2026-104197",
+      "severity": "MEDIUM",
+      "summary": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
+      "published_at": "2026-12-22"
     }
   ]
 }

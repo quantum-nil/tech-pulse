@@ -1,14 +1,16 @@
 # Security Advisories & KEV Pulse
 
-> Last updated: **2026-12-21 18:00 UTC** (`2026-12-21T18:02:27Z`)
+> Last updated: **2026-12-23 02:00 UTC** (`2026-12-23T02:03:44Z`)
 
-- **CISA KEV Catalog Size:** 1861 known exploited CVEs
+- **CISA KEV Catalog Size:** 1863 known exploited CVEs
 - **Latest GitHub Advisories Tracked:** 15
 
 ## Recent CISA Known Exploited Vulnerabilities (KEV)
 
 | Date Added | CVE | Vendor / Product | Summary | Ransomware? |
 |---|---|---|---|---|
+| 2026-12-22 | [CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | ServiceNow ServiceNow AI Platform | ServiceNow AI Platform Unsafe Reflection Vulnerability | Unknown |
+| 2026-12-22 | [CVE-2026-145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | Apple iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerability | Unknown |
 | 2026-12-18 | [CVE-2026-152070](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | Acronis Acronis Backup | Acronis Backup Improper Authorization Vulnerability | Unknown |
 | 2026-12-18 | [CVE-2026-152079](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | Acronis Acronis Backup | Acronis Backup OS Command Injection Vulnerability | Unknown |
 | 2026-12-18 | [CVE-2026-146888](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | Unknown |
@@ -22,28 +24,26 @@
 | 2026-12-17 | [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) | Barracuda Email Security Gateway OS Command Injection Vulnerability | Unknown |
 | 2026-12-17 | [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Drupal Core | Drupal Core Missing Authorization Vulnerability | Unknown |
 | 2026-12-17 | [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity PingAM | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Unknown |
-| 2026-12-16 | [CVE-2022-32793](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | Unknown |
-| 2026-12-16 | [CVE-2022-26771](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | Unknown |
 
 ## Recent GitHub Security Advisories
 
 | Published | GHSA | Severity | Summary |
 |---|---|---|---|
-| 2026-12-21 | [GHSA-22pj-m7g6-rh43](https://github.com/advisories/GHSA-22pj-m7g6-rh43) | `MEDIUM` | ShellHub passes untrusted environment variables into SSH sessions |
-| 2026-12-21 | [GHSA-v4w4-w6jm-frqw](https://github.com/advisories/GHSA-v4w4-w6jm-frqw) | `MEDIUM` | Minder emails have HTML injection through organization names |
-| 2026-12-18 | [GHSA-4j9p-q6f9-vmwg](https://github.com/advisories/GHSA-4j9p-q6f9-vmwg) | `LOW` | Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property |
-| 2026-12-18 | [GHSA-25pm-c39m-65gr](https://github.com/advisories/GHSA-25pm-c39m-65gr) | `MEDIUM` | Vaadin Rich Text Editor video embeds enable stored cross-site scripting |
-| 2026-12-18 | [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) | `LOW` | Vaadin Flow push endpoint permits cross-origin reads |
-| 2026-12-18 | [GHSA-r86g-382c-jjp2](https://github.com/advisories/GHSA-r86g-382c-jjp2) | `HIGH` | TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering |
-| 2026-12-18 | [GHSA-gwfx-7pfc-xg68](https://github.com/advisories/GHSA-gwfx-7pfc-xg68) | `MEDIUM` | Prototype pollution in Vaadin Charts and Component Base deep merge helpers |
-| 2026-12-18 | [GHSA-7574-87vg-px7c](https://github.com/advisories/GHSA-7574-87vg-px7c) | `MEDIUM` | Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets |
-| 2026-12-18 | [GHSA-m257-f4fp-gr9f](https://github.com/advisories/GHSA-m257-f4fp-gr9f) | `HIGH` | zserio-runtime: Denial of service via unchecked variable-size array preallocation |
-| 2026-12-18 | [GHSA-w2xj-4v44-6rqr](https://github.com/advisories/GHSA-w2xj-4v44-6rqr) | `HIGH` | plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories |
-| 2026-12-18 | [GHSA-fv8q-rwj8-2c55](https://github.com/advisories/GHSA-fv8q-rwj8-2c55) | `MEDIUM` | OpenRemote: Cross-Realm Syslog Information Disclosure |
-| 2026-12-18 | [GHSA-5948-5q78-cvg6](https://github.com/advisories/GHSA-5948-5q78-cvg6) | `HIGH` | pretalx: Stored Cross-Site Scripting in Organiser Backend |
-| 2026-12-17 | [GHSA-w8m6-r35w-9xrq](https://github.com/advisories/GHSA-w8m6-r35w-9xrq) | `HIGH` | baserCMS Admin API SQL injection via unvalidated query conditions |
-| 2026-12-17 | [GHSA-x786-6gw9-p85p](https://github.com/advisories/GHSA-x786-6gw9-p85p) | `CRITICAL` | Node.js: V8's JSON parser has a use-after-free |
-| 2026-12-17 | [GHSA-v8x5-rchq-jr47](https://github.com/advisories/GHSA-v8x5-rchq-jr47) | `HIGH` | fulgur denial of service via quadratic style processing |
+| 2026-12-22 | [GHSA-4pqj-3c56-5fqq](https://github.com/advisories/GHSA-4pqj-3c56-5fqq) | `HIGH` | OpenClaw : Workspace dotenv files could override provider credentials |
+| 2026-12-22 | [GHSA-crg9-c62w-j2p5](https://github.com/advisories/GHSA-crg9-c62w-j2p5) | `HIGH` | OpenClaw : OpenShell filesystem mutations could race path validation |
+| 2026-12-22 | [GHSA-q9j5-4xr6-xqqw](https://github.com/advisories/GHSA-q9j5-4xr6-xqqw) | `MEDIUM` | OpenClaw: Group activation changes could omit owner authorization |
+| 2026-12-22 | [GHSA-8xxh-v4vc-qvm4](https://github.com/advisories/GHSA-8xxh-v4vc-qvm4) | `HIGH` | OpenClaw : Cron tool could accept mixed-case command payloads |
+| 2026-12-22 | [GHSA-4wvr-f35r-f8w4](https://github.com/advisories/GHSA-4wvr-f35r-f8w4) | `HIGH` | OpenClaw : message.action could trust spoofed requester provenance |
+| 2026-12-22 | [GHSA-72p2-79fg-pvph](https://github.com/advisories/GHSA-72p2-79fg-pvph) | `MEDIUM` | OpenClaw: Trusted-host DNS checks could admit unspecified addresses |
+| 2026-12-22 | [GHSA-5mrc-77hj-xjxv](https://github.com/advisories/GHSA-5mrc-77hj-xjxv) | `HIGH` | OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup |
+| 2026-12-22 | [GHSA-26xg-pprf-xrpv](https://github.com/advisories/GHSA-26xg-pprf-xrpv) | `HIGH` | zeep: XML Signature Wrapping in WS-Security signature verification |
+| 2026-12-22 | [GHSA-67qx-9g9r-35qr](https://github.com/advisories/GHSA-67qx-9g9r-35qr) | `HIGH` | domutils: Nested feed items multiply media objects in getFeed() |
+| 2026-12-22 | [GHSA-5hp9-7522-fv96](https://github.com/advisories/GHSA-5hp9-7522-fv96) | `MEDIUM` | @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed |
+| 2026-12-22 | [GHSA-8g6g-w2rq-xcmc](https://github.com/advisories/GHSA-8g6g-w2rq-xcmc) | `MEDIUM` | sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (… |
+| 2026-12-22 | [GHSA-97x5-8pm7-xfp7](https://github.com/advisories/GHSA-97x5-8pm7-xfp7) | `MEDIUM` | OpenDJ isInternalAddress IPv6 Transition Address Bypass |
+| 2026-12-22 | [GHSA-xq25-2x9w-94w9](https://github.com/advisories/GHSA-xq25-2x9w-94w9) | `MEDIUM` | OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo) |
+| 2026-12-22 | [GHSA-qcqm-7432-wg7r](https://github.com/advisories/GHSA-qcqm-7432-wg7r) | `HIGH` | OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints |
+| 2026-12-22 | [GHSA-6jpj-522x-53vv](https://github.com/advisories/GHSA-6jpj-522x-53vv) | `MEDIUM` | OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint |
 
 ---
 *Data sources: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [GitHub Advisory Database](https://github.com/advisories).*
