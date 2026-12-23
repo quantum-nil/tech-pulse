@@ -1,59 +1,59 @@
 # Hacker News Pulse
 
-> Last updated: **2026-12-23 02:00 UTC** (`2026-12-23T02:03:43Z`)
+> Last updated: **2026-12-23 08:00 UTC** (`2026-12-23T08:40:08Z`)
 
-- **Top Stories:** 15 | **Avg Score:** 353.6 | **Max Score:** 1304 | **Total Comments:** 2125
-- **Trending Keywords:** `AI` (4)
+- **Top Stories:** 15 | **Avg Score:** 319.7 | **Max Score:** 1432 | **Total Comments:** 1621
+- **Trending Keywords:** `AI` (6), `agent` (1)
 
 ## Top Stories
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) ([HN](https://news.ycombinator.com/item?id=51012156)) | `space.com` | 1028 | 573 |
-| 2 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 487 | 56 |
-| 3 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) ([HN](https://news.ycombinator.com/item?id=51008586)) | `mistral.ai` | 1304 | 262 |
-| 4 | [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) ([HN](https://news.ycombinator.com/item?id=51012951)) | `openrouter.ai` | 342 | 156 |
-| 5 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) ([HN](https://news.ycombinator.com/item?id=51016411)) | `news.ycombinator.com` | 114 | 10 |
-| 6 | [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) ([HN](https://news.ycombinator.com/item?id=51014479)) | `mistral.ai` | 153 | 39 |
-| 7 | [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/) ([HN](https://news.ycombinator.com/item?id=51016173)) | `themarginalian.org` | 47 | 3 |
-| 8 | [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) ([HN](https://news.ycombinator.com/item?id=50998293)) | `eff.org` | 297 | 74 |
-| 9 | [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) ([HN](https://news.ycombinator.com/item?id=51012173)) | `blog.google` | 253 | 98 |
-| 10 | [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/) ([HN](https://news.ycombinator.com/item?id=51015197)) | `tellviolet.com` | 75 | 32 |
-| 11 | [The Blood programming language](https://github.com/anomalyco/blood) ([HN](https://news.ycombinator.com/item?id=51013015)) | `github.com` | 326 | 169 |
-| 12 | [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) ([HN](https://news.ycombinator.com/item?id=51006486)) | `aurorasilicon.org` | 761 | 635 |
-| 13 | [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris) ([HN](https://news.ycombinator.com/item?id=51016158)) | `deadlanguagesociety.com` | 25 | 2 |
-| 14 | [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) ([HN](https://news.ycombinator.com/item?id=51017091)) | `nytimes.com` | 42 | 5 |
-| 15 | [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) ([HN](https://news.ycombinator.com/item?id=51015090)) | `openai.com` | 50 | 11 |
+| 1 | [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) ([HN](https://news.ycombinator.com/item?id=51012156)) | `space.com` | 1432 | 753 |
+| 2 | [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8) ([HN](https://news.ycombinator.com/item?id=51018472)) | `github.com` | 154 | 8 |
+| 3 | [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) ([HN](https://news.ycombinator.com/item?id=51019266)) | `metr.org` | 100 | 58 |
+| 4 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 777 | 86 |
+| 5 | [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) ([HN](https://news.ycombinator.com/item?id=51019176)) | `platform.kimi.ai` | 41 | 4 |
+| 6 | [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/) ([HN](https://news.ycombinator.com/item?id=51019482)) | `filfre.net` | 25 | 6 |
+| 7 | [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html) ([HN](https://news.ycombinator.com/item?id=51019777)) | `tech.marksblogg.com` | 15 | 2 |
+| 8 | [Verified ZDR](https://openrouter.ai/blog/announcements/verified-zdr/) ([HN](https://news.ycombinator.com/item?id=51012951)) | `openrouter.ai` | 467 | 211 |
+| 9 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) ([HN](https://news.ycombinator.com/item?id=51016411)) | `news.ycombinator.com` | 467 | 52 |
+| 10 | [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/) ([HN](https://news.ycombinator.com/item?id=51017768)) | `plicara.ai` | 139 | 71 |
+| 11 | [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention) ([HN](https://news.ycombinator.com/item?id=51019239)) | `doubleai.com` | 23 | 3 |
+| 12 | [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) ([HN](https://news.ycombinator.com/item?id=51014479)) | `mistral.ai` | 300 | 71 |
+| 13 | [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) ([HN](https://news.ycombinator.com/item?id=51012173)) | `blog.google` | 402 | 184 |
+| 14 | [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) ([HN](https://news.ycombinator.com/item?id=50998293)) | `eff.org` | 431 | 106 |
+| 15 | [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/) ([HN](https://news.ycombinator.com/item?id=51019417)) | `bitblueten.de` | 23 | 6 |
 
 ## Show HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/) ([HN](https://news.ycombinator.com/item?id=51016998)) | `tools.imuxuan.com` | 5 | 0 |
-| 2 | [Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput) ([HN](https://news.ycombinator.com/item?id=50991571)) | `github.com` | 12 | 1 |
-| 3 | [Show HN: Libraries.ink – a home for the books you own](https://libraries.ink) ([HN](https://news.ycombinator.com/item?id=51016073)) | `libraries.ink` | 7 | 1 |
-| 4 | [Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno](https://github.com/Prestical/BreadPilot) ([HN](https://news.ycombinator.com/item?id=50995450)) | `github.com` | 12 | 0 |
-| 5 | [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone) ([HN](https://news.ycombinator.com/item?id=51011417)) | `github.com` | 41 | 11 |
-| 6 | [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk) ([HN](https://news.ycombinator.com/item?id=51010356)) | `designshippers.com` | 50 | 7 |
-| 7 | [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph) ([HN](https://news.ycombinator.com/item?id=51010129)) | `github.com` | 59 | 9 |
-| 8 | [Show HN: Dead-simple tech support for your parents](https://github.com/cyranohelp/cyrano) ([HN](https://news.ycombinator.com/item?id=51015424)) | `github.com` | 11 | 0 |
-| 9 | [Show HN: Native macOS Immich App](https://semblense.ricobeck.de) ([HN](https://news.ycombinator.com/item?id=51008514)) | `semblense.ricobeck.de` | 86 | 23 |
-| 10 | [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/) ([HN](https://news.ycombinator.com/item?id=51006898)) | `apollo.rokas.dev` | 67 | 35 |
+| 1 | [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda) ([HN](https://news.ycombinator.com/item?id=51019509)) | `github.com` | 9 | 0 |
+| 2 | [Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera](https://github.com/walterjansma/umi-101) ([HN](https://news.ycombinator.com/item?id=50935411)) | `github.com` | 5 | 1 |
+| 3 | [Show HN: SaaSHub – Software Alternatives and Reviews](https://www.adomnia-dev.com/) ([HN](https://news.ycombinator.com/item?id=51019822)) | `adomnia-dev.com` | 5 | 0 |
+| 4 | [Show HN: Free speech-to-text that runs Whisper locally in your browser](https://github.com/web-free-site/free-speech-to-text) ([HN](https://news.ycombinator.com/item?id=51020030)) | `github.com` | 2 | 0 |
+| 5 | [Show HN: Kitbash-UI, UI component library for your software dev factories](https://github.com/plattegruber/kitbash-ui) ([HN](https://news.ycombinator.com/item?id=51017713)) | `github.com` | 21 | 3 |
+| 6 | [Show HN: Colleo – run a full AI team on your Mac that uses your real apps](https://colleo.ideastone.tech/) ([HN](https://news.ycombinator.com/item?id=51018984)) | `colleo.ideastone.tech` | 6 | 0 |
+| 7 | [Show HN: Xsporty – A social network app for all type of recreational players](https://news.ycombinator.com/item?id=51019523) ([HN](https://news.ycombinator.com/item?id=51019523)) | `news.ycombinator.com` | 3 | 0 |
+| 8 | [Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput) ([HN](https://news.ycombinator.com/item?id=50991571)) | `github.com` | 20 | 5 |
+| 9 | [Show HN: The_vission – AI News for Engineers](https://jayaragul.github.io/THE_VISSION/) ([HN](https://news.ycombinator.com/item?id=51019306)) | `jayaragul.github.io` | 6 | 1 |
+| 10 | [Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom](https://github.com/Cevanos/CeDesk) ([HN](https://news.ycombinator.com/item?id=51019279)) | `github.com` | 17 | 19 |
 
 ## Ask HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 487 | 56 |
-| 2 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) ([HN](https://news.ycombinator.com/item?id=51016411)) | `news.ycombinator.com` | 114 | 10 |
-| 3 | [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021) ([HN](https://news.ycombinator.com/item?id=51008021)) | `news.ycombinator.com` | 219 | 345 |
-| 4 | [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557) ([HN](https://news.ycombinator.com/item?id=51010557)) | `news.ycombinator.com` | 291 | 159 |
-| 5 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) ([HN](https://news.ycombinator.com/item?id=51002896)) | `news.ycombinator.com` | 1276 | 524 |
-| 6 | [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) ([HN](https://news.ycombinator.com/item?id=51010756)) | `news.ycombinator.com` | 483 | 485 |
-| 7 | [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) ([HN](https://news.ycombinator.com/item?id=51004044)) | `news.ycombinator.com` | 1256 | 553 |
-| 8 | [Ask HN: Who is still coding and why?](https://news.ycombinator.com/item?id=51005488) ([HN](https://news.ycombinator.com/item?id=51005488)) | `news.ycombinator.com` | 40 | 63 |
-| 9 | [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) ([HN](https://news.ycombinator.com/item?id=51000903)) | `news.ycombinator.com` | 838 | 132 |
-| 10 | [Tell HN: Claude ends support for DSA and DH on January 4](https://news.ycombinator.com/item?id=51016198) ([HN](https://news.ycombinator.com/item?id=51016198)) | `news.ycombinator.com` | 5 | 0 |
+| 1 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 777 | 86 |
+| 2 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) ([HN](https://news.ycombinator.com/item?id=51016411)) | `news.ycombinator.com` | 467 | 52 |
+| 3 | [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021) ([HN](https://news.ycombinator.com/item?id=51008021)) | `news.ycombinator.com` | 371 | 532 |
+| 4 | [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) ([HN](https://news.ycombinator.com/item?id=51019938)) | `news.ycombinator.com` | 9 | 0 |
+| 5 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) ([HN](https://news.ycombinator.com/item?id=51002896)) | `news.ycombinator.com` | 1322 | 529 |
+| 6 | [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557) ([HN](https://news.ycombinator.com/item?id=51010557)) | `news.ycombinator.com` | 323 | 169 |
+| 7 | [Ask HN: What would happen if AI was blocked in your environment?](https://news.ycombinator.com/item?id=51019564) ([HN](https://news.ycombinator.com/item?id=51019564)) | `news.ycombinator.com` | 5 | 5 |
+| 8 | [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) ([HN](https://news.ycombinator.com/item?id=51010756)) | `news.ycombinator.com` | 506 | 507 |
+| 9 | [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) ([HN](https://news.ycombinator.com/item?id=51004044)) | `news.ycombinator.com` | 1274 | 568 |
+| 10 | [Ask HN: Who is still coding and why?](https://news.ycombinator.com/item?id=51005488) ([HN](https://news.ycombinator.com/item?id=51005488)) | `news.ycombinator.com` | 44 | 65 |
 
 ---
 *Data source: Official [Hacker News API](https://github.com/HackerNews/API).*

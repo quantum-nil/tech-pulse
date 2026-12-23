@@ -1,18 +1,19 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-23T02:03:43Z",
-  "updated_label": "2026-12-23 02:00 UTC",
-  "content_hash": "c02c89291dcf129e",
+  "updated_at": "2026-12-23T08:40:08Z",
+  "updated_label": "2026-12-23 08:00 UTC",
+  "content_hash": "11fef4ca7e396c59",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 353.6,
-    "max_top_score": 1304,
-    "total_comments": 2125
+    "avg_top_score": 319.7,
+    "max_top_score": 1432,
+    "total_comments": 1621
   },
   "keywords": {
-    "AI": 4
+    "AI": 6,
+    "agent": 1
   },
   "top": [
     {
@@ -22,9 +23,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51012156",
       "domain": "space.com",
       "by": "iamronaldo",
-      "score": 1028,
-      "comments": 573,
+      "score": 1432,
+      "comments": 753,
       "time": 1797968786
+    },
+    {
+      "id": 51018472,
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "hn_url": "https://news.ycombinator.com/item?id=51018472",
+      "domain": "github.com",
+      "by": "BOOSTERHIDROGEN",
+      "score": 154,
+      "comments": 8,
+      "time": 1798001061
+    },
+    {
+      "id": 51019266,
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019266",
+      "domain": "metr.org",
+      "by": "myhandleisbest",
+      "score": 100,
+      "comments": 58,
+      "time": 1798008037
     },
     {
       "id": 51008888,
@@ -33,30 +56,52 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 487,
-      "comments": 56,
+      "score": 777,
+      "comments": 86,
       "time": 1797956161
     },
     {
-      "id": 51008586,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "hn_url": "https://news.ycombinator.com/item?id=51008586",
-      "domain": "mistral.ai",
-      "by": "notfried",
-      "score": 1304,
-      "comments": 262,
-      "time": 1797955089
+      "id": 51019176,
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "hn_url": "https://news.ycombinator.com/item?id=51019176",
+      "domain": "platform.kimi.ai",
+      "by": "ma2kx",
+      "score": 41,
+      "comments": 4,
+      "time": 1798007254
+    },
+    {
+      "id": 51019482,
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019482",
+      "domain": "filfre.net",
+      "by": "doppp",
+      "score": 25,
+      "comments": 6,
+      "time": 1798009824
+    },
+    {
+      "id": 51019777,
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51019777",
+      "domain": "tech.marksblogg.com",
+      "by": "marklit",
+      "score": 15,
+      "comments": 2,
+      "time": 1798011841
     },
     {
       "id": 51012951,
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "title": "Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "hn_url": "https://news.ycombinator.com/item?id=51012951",
       "domain": "openrouter.ai",
       "by": "Seattle3503",
-      "score": 342,
-      "comments": 156,
+      "score": 467,
+      "comments": 211,
       "time": 1797971611
     },
     {
@@ -66,9 +111,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "by": "brushfoot",
-      "score": 114,
-      "comments": 10,
+      "score": 467,
+      "comments": 52,
       "time": 1797985683
+    },
+    {
+      "id": 51017768,
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "hn_url": "https://news.ycombinator.com/item?id=51017768",
+      "domain": "plicara.ai",
+      "by": "gmays",
+      "score": 139,
+      "comments": 71,
+      "time": 1797994749
+    },
+    {
+      "id": 51019239,
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "hn_url": "https://news.ycombinator.com/item?id=51019239",
+      "domain": "doubleai.com",
+      "by": "ifiamyourllm",
+      "score": 23,
+      "comments": 3,
+      "time": 1798007788
     },
     {
       "id": 51014479,
@@ -77,31 +144,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51014479",
       "domain": "mistral.ai",
       "by": "perks_12",
-      "score": 153,
-      "comments": 39,
+      "score": 300,
+      "comments": 71,
       "time": 1797976953
-    },
-    {
-      "id": 51016173,
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "hn_url": "https://news.ycombinator.com/item?id=51016173",
-      "domain": "themarginalian.org",
-      "by": "unpredict",
-      "score": 47,
-      "comments": 3,
-      "time": 1797984486
-    },
-    {
-      "id": 50998293,
-      "title": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "hn_url": "https://news.ycombinator.com/item?id=50998293",
-      "domain": "eff.org",
-      "by": "hn_acker",
-      "score": 297,
-      "comments": 74,
-      "time": 1797891096
     },
     {
       "id": 51012173,
@@ -110,88 +155,110 @@
       "hn_url": "https://news.ycombinator.com/item?id=51012173",
       "domain": "blog.google",
       "by": "xnx",
-      "score": 253,
-      "comments": 98,
+      "score": 402,
+      "comments": 184,
       "time": 1797968855
     },
     {
-      "id": 51015197,
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "url": "https://tellviolet.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51015197",
-      "domain": "tellviolet.com",
-      "by": "ENadyr",
-      "score": 75,
-      "comments": 32,
-      "time": 1797979704
+      "id": 50998293,
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "hn_url": "https://news.ycombinator.com/item?id=50998293",
+      "domain": "eff.org",
+      "by": "hn_acker",
+      "score": 431,
+      "comments": 106,
+      "time": 1797891096
     },
     {
-      "id": 51013015,
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "hn_url": "https://news.ycombinator.com/item?id=51013015",
-      "domain": "github.com",
-      "by": "closetheloopdev",
-      "score": 326,
-      "comments": 169,
-      "time": 1797971855
-    },
-    {
-      "id": 51006486,
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "hn_url": "https://news.ycombinator.com/item?id=51006486",
-      "domain": "aurorasilicon.org",
-      "by": "jgoyvaerts",
-      "score": 761,
-      "comments": 635,
-      "time": 1797946706
-    },
-    {
-      "id": 51016158,
-      "title": "I love you, William Morris",
-      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "hn_url": "https://news.ycombinator.com/item?id=51016158",
-      "domain": "deadlanguagesociety.com",
-      "by": "flimp",
-      "score": 25,
-      "comments": 2,
-      "time": 1797984412
-    },
-    {
-      "id": 51017091,
-      "title": "Clint Eastwood Dead at 96",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51017091",
-      "domain": "nytimes.com",
-      "by": "iamronaldo",
-      "score": 42,
-      "comments": 5,
-      "time": 1797990163
-    },
-    {
-      "id": 51015090,
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "hn_url": "https://news.ycombinator.com/item?id=51015090",
-      "domain": "openai.com",
-      "by": "Philpax",
-      "score": 50,
-      "comments": 11,
-      "time": 1797979246
+      "id": 51019417,
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019417",
+      "domain": "bitblueten.de",
+      "by": "mohaera",
+      "score": 23,
+      "comments": 6,
+      "time": 1798009320
     }
   ],
   "show": [
     {
-      "id": 51016998,
-      "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
-      "url": "https://tools.imuxuan.com/agent-leak-scan/",
-      "hn_url": "https://news.ycombinator.com/item?id=51016998",
-      "domain": "tools.imuxuan.com",
-      "by": "leotyndale",
+      "id": 51019509,
+      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+      "url": "https://github.com/otthe/elda",
+      "hn_url": "https://news.ycombinator.com/item?id=51019509",
+      "domain": "github.com",
+      "by": "makes",
+      "score": 9,
+      "comments": 0,
+      "time": 1798009993
+    },
+    {
+      "id": 50935411,
+      "title": "Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera",
+      "url": "https://github.com/walterjansma/umi-101",
+      "hn_url": "https://news.ycombinator.com/item?id=50935411",
+      "domain": "github.com",
+      "by": "crtd",
+      "score": 5,
+      "comments": 1,
+      "time": 1797513789
+    },
+    {
+      "id": 51019822,
+      "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
+      "url": "https://www.adomnia-dev.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019822",
+      "domain": "adomnia-dev.com",
+      "by": "2wes",
       "score": 5,
       "comments": 0,
-      "time": 1797989446
+      "time": 1798012283
+    },
+    {
+      "id": 51020030,
+      "title": "Show HN: Free speech-to-text that runs Whisper locally in your browser",
+      "url": "https://github.com/web-free-site/free-speech-to-text",
+      "hn_url": "https://news.ycombinator.com/item?id=51020030",
+      "domain": "github.com",
+      "by": "gentil_m",
+      "score": 2,
+      "comments": 0,
+      "time": 1798013900
+    },
+    {
+      "id": 51017713,
+      "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+      "url": "https://github.com/plattegruber/kitbash-ui",
+      "hn_url": "https://news.ycombinator.com/item?id=51017713",
+      "domain": "github.com",
+      "by": "pgruber",
+      "score": 21,
+      "comments": 3,
+      "time": 1797994350
+    },
+    {
+      "id": 51018984,
+      "title": "Show HN: Colleo – run a full AI team on your Mac that uses your real apps",
+      "url": "https://colleo.ideastone.tech/",
+      "hn_url": "https://news.ycombinator.com/item?id=51018984",
+      "domain": "colleo.ideastone.tech",
+      "by": "pinyen_cheng",
+      "score": 6,
+      "comments": 0,
+      "time": 1798005677
+    },
+    {
+      "id": 51019523,
+      "title": "Show HN: Xsporty – A social network app for all type of recreational players",
+      "url": "https://news.ycombinator.com/item?id=51019523",
+      "hn_url": "https://news.ycombinator.com/item?id=51019523",
+      "domain": "news.ycombinator.com",
+      "by": "guerrajorge",
+      "score": 3,
+      "comments": 0,
+      "time": 1798010063
     },
     {
       "id": 50991571,
@@ -200,97 +267,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=50991571",
       "domain": "github.com",
       "by": "Eginn-33",
-      "score": 12,
-      "comments": 1,
+      "score": 20,
+      "comments": 5,
       "time": 1797865292
     },
     {
-      "id": 51016073,
-      "title": "Show HN: Libraries.ink – a home for the books you own",
-      "url": "https://libraries.ink",
-      "hn_url": "https://news.ycombinator.com/item?id=51016073",
-      "domain": "libraries.ink",
-      "by": "samcgraw",
-      "score": 7,
+      "id": 51019306,
+      "title": "Show HN: The_vission – AI News for Engineers",
+      "url": "https://jayaragul.github.io/THE_VISSION/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019306",
+      "domain": "jayaragul.github.io",
+      "by": "jayaragul001",
+      "score": 6,
       "comments": 1,
-      "time": 1797984014
+      "time": 1798008339
     },
     {
-      "id": 50995450,
-      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
-      "url": "https://github.com/Prestical/BreadPilot",
-      "hn_url": "https://news.ycombinator.com/item?id=50995450",
+      "id": 51019279,
+      "title": "Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom",
+      "url": "https://github.com/Cevanos/CeDesk",
+      "hn_url": "https://news.ycombinator.com/item?id=51019279",
       "domain": "github.com",
-      "by": "prest",
-      "score": 12,
-      "comments": 0,
-      "time": 1797880901
-    },
-    {
-      "id": 51011417,
-      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-      "url": "https://github.com/lone-lang/lone",
-      "hn_url": "https://news.ycombinator.com/item?id=51011417",
-      "domain": "github.com",
-      "by": "matheusmoreira",
-      "score": 41,
-      "comments": 11,
-      "time": 1797965927
-    },
-    {
-      "id": 51010356,
-      "title": "Show HN: Walk through Apple's first office",
-      "url": "https://www.designshippers.com/apple/#walk",
-      "hn_url": "https://news.ycombinator.com/item?id=51010356",
-      "domain": "designshippers.com",
-      "by": "krm01",
-      "score": 50,
-      "comments": 7,
-      "time": 1797961637
-    },
-    {
-      "id": 51010129,
-      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-      "url": "https://github.com/mr-karan/paraph",
-      "hn_url": "https://news.ycombinator.com/item?id=51010129",
-      "domain": "github.com",
-      "by": "mr-karan",
-      "score": 59,
-      "comments": 9,
-      "time": 1797960803
-    },
-    {
-      "id": 51015424,
-      "title": "Show HN: Dead-simple tech support for your parents",
-      "url": "https://github.com/cyranohelp/cyrano",
-      "hn_url": "https://news.ycombinator.com/item?id=51015424",
-      "domain": "github.com",
-      "by": "pscanf",
-      "score": 11,
-      "comments": 0,
-      "time": 1797980903
-    },
-    {
-      "id": 51008514,
-      "title": "Show HN: Native macOS Immich App",
-      "url": "https://semblense.ricobeck.de",
-      "hn_url": "https://news.ycombinator.com/item?id=51008514",
-      "domain": "semblense.ricobeck.de",
-      "by": "ricobecks",
-      "score": 86,
-      "comments": 23,
-      "time": 1797954788
-    },
-    {
-      "id": 51006898,
-      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-      "url": "https://apollo.rokas.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=51006898",
-      "domain": "apollo.rokas.dev",
-      "by": "prototo3",
-      "score": 67,
-      "comments": 35,
-      "time": 1797948454
+      "by": "amoldwalunj",
+      "score": 17,
+      "comments": 19,
+      "time": 1798008115
     }
   ],
   "ask": [
@@ -301,8 +302,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 487,
-      "comments": 56,
+      "score": 777,
+      "comments": 86,
       "time": 1797956161
     },
     {
@@ -312,8 +313,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "by": "brushfoot",
-      "score": 114,
-      "comments": 10,
+      "score": 467,
+      "comments": 52,
       "time": 1797985683
     },
     {
@@ -323,20 +324,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008021",
       "domain": "news.ycombinator.com",
       "by": "Insanity",
-      "score": 219,
-      "comments": 345,
+      "score": 371,
+      "comments": 532,
       "time": 1797953093
     },
     {
-      "id": 51010557,
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "hn_url": "https://news.ycombinator.com/item?id=51010557",
+      "id": 51019938,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "hn_url": "https://news.ycombinator.com/item?id=51019938",
       "domain": "news.ycombinator.com",
-      "by": "bennydog224",
-      "score": 291,
-      "comments": 159,
-      "time": 1797962400
+      "by": "cik",
+      "score": 9,
+      "comments": 0,
+      "time": 1798013228
     },
     {
       "id": 51002896,
@@ -345,9 +346,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51002896",
       "domain": "news.ycombinator.com",
       "by": "fnoef",
-      "score": 1276,
-      "comments": 524,
+      "score": 1322,
+      "comments": 529,
       "time": 1797924088
+    },
+    {
+      "id": 51010557,
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "hn_url": "https://news.ycombinator.com/item?id=51010557",
+      "domain": "news.ycombinator.com",
+      "by": "bennydog224",
+      "score": 323,
+      "comments": 169,
+      "time": 1797962400
+    },
+    {
+      "id": 51019564,
+      "title": "Ask HN: What would happen if AI was blocked in your environment?",
+      "url": "https://news.ycombinator.com/item?id=51019564",
+      "hn_url": "https://news.ycombinator.com/item?id=51019564",
+      "domain": "news.ycombinator.com",
+      "by": "mroche",
+      "score": 5,
+      "comments": 5,
+      "time": 1798010354
     },
     {
       "id": 51010756,
@@ -356,8 +379,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51010756",
       "domain": "news.ycombinator.com",
       "by": "iamdamian",
-      "score": 483,
-      "comments": 485,
+      "score": 506,
+      "comments": 507,
       "time": 1797963238
     },
     {
@@ -367,8 +390,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "by": "pif",
-      "score": 1256,
-      "comments": 553,
+      "score": 1274,
+      "comments": 568,
       "time": 1797932174
     },
     {
@@ -378,31 +401,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51005488",
       "domain": "news.ycombinator.com",
       "by": "erlich",
-      "score": 40,
-      "comments": 63,
+      "score": 44,
+      "comments": 65,
       "time": 1797941226
-    },
-    {
-      "id": 51000903,
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "hn_url": "https://news.ycombinator.com/item?id=51000903",
-      "domain": "news.ycombinator.com",
-      "by": "epsteingpt",
-      "score": 838,
-      "comments": 132,
-      "time": 1797906342
-    },
-    {
-      "id": 51016198,
-      "title": "Tell HN: Claude ends support for DSA and DH on January 4",
-      "url": "https://news.ycombinator.com/item?id=51016198",
-      "hn_url": "https://news.ycombinator.com/item?id=51016198",
-      "domain": "news.ycombinator.com",
-      "by": "Shank",
-      "score": 5,
-      "comments": 0,
-      "time": 1797984644
     }
   ]
 }
