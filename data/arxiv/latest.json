@@ -1,8 +1,8 @@
 {
   "source": "arxiv",
-  "updated_at": "2026-12-22T16:35:59Z",
-  "updated_label": "2026-12-22 16:00 UTC",
-  "content_hash": "4ffc733c5af50012",
+  "updated_at": "2026-12-23T08:40:10Z",
+  "updated_label": "2026-12-23 08:00 UTC",
+  "content_hash": "48cc90213fa4e66b",
   "tracked_categories": [
     "cs.AI",
     "cs.LG",
@@ -12,312 +12,317 @@
   ],
   "stats": {
     "paper_count": 20,
-    "latest_date": "2026-12-21",
-    "latest_paper_id": "2612.35528v1"
+    "latest_date": "2026-12-22",
+    "latest_paper_id": "2612.37744v1"
   },
   "papers": [
     {
-      "id": "2612.35528v1",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "url": "http://arxiv.org/abs/2612.35528v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35528v1.pdf",
-      "authors": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr et al.",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observ…"
-    },
-    {
-      "id": "2612.35527v1",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "url": "http://arxiv.org/abs/2612.35527v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35527v1.pdf",
-      "authors": "Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian et al.",
-      "primary_category": "cs.CL",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We…"
-    },
-    {
-      "id": "2612.35519v1",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "url": "http://arxiv.org/abs/2612.35519v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35519v1.pdf",
-      "authors": "Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv et al.",
+      "id": "2612.37744v1",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "http://arxiv.org/abs/2612.37744v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37744v1.pdf",
+      "authors": "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong et al.",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
-        "cs.AI"
+        "cs.CV"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Contr…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained project…"
     },
     {
-      "id": "2612.35509v1",
-      "title": "Signals and Limits of Black-Box Text Watermark Detection",
-      "url": "http://arxiv.org/abs/2612.35509v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35509v1.pdf",
-      "authors": "Haonan Huang",
-      "primary_category": "cs.CL",
-      "categories": [
-        "cs.CL",
-        "cs.CR"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box t…"
-    },
-    {
-      "id": "2612.35501v1",
-      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
-      "url": "http://arxiv.org/abs/2612.35501v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35501v1.pdf",
-      "authors": "Homaira Huda Shomee, Dong Cao, Sourav Medya",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether…"
-    },
-    {
-      "id": "2612.35488v1",
-      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-      "url": "http://arxiv.org/abs/2612.35488v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35488v1.pdf",
-      "authors": "Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie et al.",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CE",
-        "cs.SE"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithm…"
-    },
-    {
-      "id": "2612.35479v1",
-      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "url": "http://arxiv.org/abs/2612.35479v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35479v1.pdf",
-      "authors": "Shenxi Wu, Zihe Ji, Xuansheng Wu, Guanting Dong et al.",
-      "primary_category": "cs.AI",
-      "categories": [
-        "cs.AI"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We int…"
-    },
-    {
-      "id": "2612.35477v1",
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "url": "http://arxiv.org/abs/2612.35477v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35477v1.pdf",
-      "authors": "Edward Bartrum, Wonbong Jang, Iasonas Kokkinos, Jong Chul Ye",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation…"
-    },
-    {
-      "id": "2612.35476v1",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "url": "http://arxiv.org/abs/2612.35476v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35476v1.pdf",
-      "authors": "Baiyang Dai, Yuanda Xu",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside…"
-    },
-    {
-      "id": "2612.35475v1",
-      "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
-      "url": "http://arxiv.org/abs/2612.35475v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35475v1.pdf",
-      "authors": "Pablo Torrijos, Óscar Alcarria, José A. Gámez, José M. Puerta",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.MS"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on suitably relabelled data, so that continuous attributes can…"
-    },
-    {
-      "id": "2612.35473v1",
-      "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
-      "url": "http://arxiv.org/abs/2612.35473v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35473v1.pdf",
-      "authors": "Yanru Jiang, Jay Patel",
-      "primary_category": "cs.MA",
-      "categories": [
-        "cs.MA",
-        "cs.CL"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi…"
-    },
-    {
-      "id": "2612.35469v1",
-      "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
-      "url": "http://arxiv.org/abs/2612.35469v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35469v1.pdf",
-      "authors": "Nebiyou Yismaw, M. Salman Asif",
-      "primary_category": "eess.IV",
-      "categories": [
-        "eess.IV",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is cri…"
-    },
-    {
-      "id": "2612.35465v1",
-      "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
-      "url": "http://arxiv.org/abs/2612.35465v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35465v1.pdf",
-      "authors": "Markus Jakobsson, Chanathip Namprempre, Keir Finlow-Bates",
-      "primary_category": "cs.CR",
-      "categories": [
-        "cs.CR",
-        "cs.CY",
-        "cs.ET"
-      ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice…"
-    },
-    {
-      "id": "2612.35464v1",
-      "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
-      "url": "http://arxiv.org/abs/2612.35464v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35464v1.pdf",
-      "authors": "Oriol Balló-Gimbernat, Marcelo Sánchez, Fernando Vilariño",
+      "id": "2612.37740v1",
+      "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+      "url": "http://arxiv.org/abs/2612.37740v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37740v1.pdf",
+      "authors": "Matthew Ding, Fangqi Dong, Qipeng Liu, Kewen Wu et al.",
       "primary_category": "quant-ph",
       "categories": [
         "quant-ph",
-        "cs.LG"
+        "cs.CC",
+        "cs.CR"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing reference samples for cir…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound o…"
     },
     {
-      "id": "2612.35462v1",
-      "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
-      "url": "http://arxiv.org/abs/2612.35462v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35462v1.pdf",
-      "authors": "Roy Abel, Shimon Ullman",
+      "id": "2612.37735v1",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "url": "http://arxiv.org/abs/2612.37735v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37735v1.pdf",
+      "authors": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.CY"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-resolution view of the whole image ($T/2$…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced repr…"
     },
     {
-      "id": "2612.35459v1",
-      "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
-      "url": "http://arxiv.org/abs/2612.35459v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35459v1.pdf",
-      "authors": "Max Prior, Felix Fricke, Niklas Wais, Julius Vernie et al.",
-      "primary_category": "cs.CL",
+      "id": "2612.37731v1",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37731v1.pdf",
+      "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
+      "primary_category": "cs.PL",
       "categories": [
+        "cs.PL",
+        "cs.AI",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises…"
+    },
+    {
+      "id": "2612.37726v1",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "url": "http://arxiv.org/abs/2612.37726v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37726v1.pdf",
+      "authors": "Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick et al.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
         "cs.CL"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgese…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (probl…"
     },
     {
-      "id": "2612.35455v1",
-      "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
-      "url": "http://arxiv.org/abs/2612.35455v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35455v1.pdf",
-      "authors": "Jinsong Chen, Yifan Deng, Xingyu Chen",
+      "id": "2612.37718v1",
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "url": "http://arxiv.org/abs/2612.37718v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37718v1.pdf",
+      "authors": "Mehrdad Mohammadi, Douglas G. Simpson",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.AP",
+        "stat.ME"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age…"
+    },
+    {
+      "id": "2612.37709v1",
+      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+      "url": "http://arxiv.org/abs/2612.37709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37709v1.pdf",
+      "authors": "Marianne Arriola, Yonggan Fu, Nicolai Oswald, Jindong Jiang et al.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-r…"
+    },
+    {
+      "id": "2612.37697v1",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "http://arxiv.org/abs/2612.37697v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37697v1.pdf",
+      "authors": "Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie et al.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxW…"
+    },
+    {
+      "id": "2612.37681v1",
+      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+      "url": "http://arxiv.org/abs/2612.37681v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37681v1.pdf",
+      "authors": "Çağkan Yapar",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.NI",
+        "eess.SP"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map,…"
+    },
+    {
+      "id": "2612.37678v1",
+      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+      "url": "http://arxiv.org/abs/2612.37678v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37678v1.pdf",
+      "authors": "Junheng Gao, Qi Xie, Jiangjun Peng",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the s…"
+    },
+    {
+      "id": "2612.37674v1",
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+      "url": "http://arxiv.org/abs/2612.37674v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37674v1.pdf",
+      "authors": "Chunyan Mu, Muhammad Najib, Nir Oren",
       "primary_category": "cs.AI",
       "categories": [
         "cs.AI"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can now be supplied for almost any school…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochast…"
     },
     {
-      "id": "2612.35454v1",
-      "title": "Martel: A Persistent 3D World Generator",
-      "url": "http://arxiv.org/abs/2612.35454v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35454v1.pdf",
-      "authors": "Martel Team, Zixuan Huang, Shreya Sharma, Mandy Xia et al.",
-      "primary_category": "cs.CV",
+      "id": "2612.37670v1",
+      "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+      "url": "http://arxiv.org/abs/2612.37670v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37670v1.pdf",
+      "authors": "Lorenzo Benedetti, Simone Magistri, Aniello Panariello, Filippo Rinaldi et al.",
+      "primary_category": "cs.LG",
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.LG"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer corres…"
     },
     {
-      "id": "2612.35451v1",
-      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
-      "url": "http://arxiv.org/abs/2612.35451v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35451v1.pdf",
-      "authors": "Eric Qu, Tobias Kreiman, Kelvin Lee, Atul Thakur et al.",
+      "id": "2612.37660v1",
+      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+      "url": "http://arxiv.org/abs/2612.37660v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37660v1.pdf",
+      "authors": "Ahmed Mujtaba, Gleb Radchenko, March Masana, Radu Prodan",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
-        "cond-mat.mtrl-sci",
-        "physics.chem-ph",
-        "physics.comp-ph"
+        "cs.AI",
+        "cs.DC"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samp…"
     },
     {
-      "id": "2612.35449v1",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-      "url": "http://arxiv.org/abs/2612.35449v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35449v1.pdf",
-      "authors": "Sharpa, :, Shuai Chen, Yiming Chen et al.",
-      "primary_category": "cs.RO",
+      "id": "2612.37656v1",
+      "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+      "url": "http://arxiv.org/abs/2612.37656v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37656v1.pdf",
+      "authors": "Dylan Bouchard, Huiwen Hu",
+      "primary_category": "cs.GT",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.GT",
+        "cs.CL"
       ],
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly proble…"
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals…"
+    },
+    {
+      "id": "2612.37651v1",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "url": "http://arxiv.org/abs/2612.37651v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37651v1.pdf",
+      "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li et al.",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited e…"
+    },
+    {
+      "id": "2612.37647v1",
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "url": "http://arxiv.org/abs/2612.37647v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37647v1.pdf",
+      "authors": "Dimitri Staufer, Meira Gilbert, Mareike Lisker, Hadi Asghari et al.",
+      "primary_category": "cs.CY",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CR",
+        "cs.HC"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why…"
+    },
+    {
+      "id": "2612.37644v1",
+      "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+      "url": "http://arxiv.org/abs/2612.37644v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37644v1.pdf",
+      "authors": "Ramy E. Ali",
+      "primary_category": "cs.IT",
+      "categories": [
+        "cs.IT",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$…"
+    },
+    {
+      "id": "2612.37641v1",
+      "title": "Unified Adversarial Discovery of Discrete and Continuous Symmetries",
+      "url": "http://arxiv.org/abs/2612.37641v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37641v1.pdf",
+      "authors": "Nikhil Khatri, Jules Desai, Vincent Wang-Maścianica, Stefan Zohren",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Knowing the symmetries of data enables the creation of machine learning models with stronger inductive biases, better sample efficiency, and improved generalisation. But often, little is known about them a priori (their group structure and whether they are continuous or discrete…"
+    },
+    {
+      "id": "2612.37633v1",
+      "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+      "url": "http://arxiv.org/abs/2612.37633v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37633v1.pdf",
+      "authors": "Yaroslav Rogoza",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After a two-to-one split, we replayed the dissenter's decision eight times with the v…"
+    },
+    {
+      "id": "2612.37620v1",
+      "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+      "url": "http://arxiv.org/abs/2612.37620v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37620v1.pdf",
+      "authors": "Duong Minh Le, Wei Xu, Alan Ritter",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "summary": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indica…"
     }
   ]
 }
