@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-22 23:00 UTC` · **Days Tracked:** `2` · **Total Snapshots:** `14`
+> **Last Refreshed:** `2026-12-23 06:00 UTC` · **Days Tracked:** `3` · **Total Snapshots:** `17`
 
 ## Live Trend Dashboard
 
@@ -17,27 +17,27 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-22 21:00 UTC` | Avg score `319.3` · `1893` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-22 16:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-23 02:00 UTC` | Avg score `353.6` · `2125` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-23 02:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-22 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
-| [Security Alerts](feeds/security.md) | `2026-12-21 18:00 UTC` | `1861` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
+| [Security Alerts](feeds/security.md) | `2026-12-23 02:00 UTC` | `1863` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
+**Recent Daily Digests:** [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) — **533 pts**, 265 comments ([HN](https://news.ycombinator.com/item?id=51012156))
-- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — **141 pts**, 49 comments ([HN](https://news.ycombinator.com/item?id=51012951))
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — **1075 pts**, 220 comments ([HN](https://news.ycombinator.com/item?id=51008586))
-- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) — **175 pts**, 20 comments ([HN](https://news.ycombinator.com/item?id=51008888))
-- [AI is worse for the climate than previously known](https://skepticalscience.com/ai-worse-for-climate.html) — **87 pts**, 34 comments ([HN](https://news.ycombinator.com/item?id=51013474))
+- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) — **1028 pts**, 573 comments ([HN](https://news.ycombinator.com/item?id=51012156))
+- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) — **487 pts**, 56 comments ([HN](https://news.ycombinator.com/item?id=51008888))
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — **1304 pts**, 262 comments ([HN](https://news.ycombinator.com/item?id=51008586))
+- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — **342 pts**, 156 comments ([HN](https://news.ycombinator.com/item?id=51012951))
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) — **114 pts**, 10 comments ([HN](https://news.ycombinator.com/item?id=51016411))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1007★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
-- **Developer Tools:** [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (8334★, `Python`) — Your own uncensored AI on your computer or phone. One command checks your device, picks t…
+- **Developer Tools:** [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (8424★, `Python`) — Your own uncensored AI on your computer or phone. One command checks your device, picks t…
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (28870★, `Rust`) — No description provided.
 
@@ -51,11 +51,11 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
+- **[CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)** (2026-12-22) — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability
+- **[CVE-2026-145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)** (2026-12-22) — Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability
 - **[CVE-2026-152070](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)** (2026-12-18) — Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability
 - **[CVE-2026-152079](https://nvd.nist.gov/vuln/detail/CVE-2026-152079)** (2026-12-18) — Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability
 - **[CVE-2026-146888](https://nvd.nist.gov/vuln/detail/CVE-2026-146888)** (2026-12-18) — Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability
-- **[CVE-2026-146879](https://nvd.nist.gov/vuln/detail/CVE-2026-146879)** (2026-12-18) — Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability
-- **[CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868)** (2026-12-18) — Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerabi…
 
 ---
 
