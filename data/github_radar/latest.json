@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-23T02:03:43Z",
-  "updated_label": "2026-12-23 02:00 UTC",
+  "updated_at": "2026-12-23T08:40:09Z",
+  "updated_label": "2026-12-23 08:00 UTC",
   "lookback_days": 14,
-  "content_hash": "8d177ed481763f1c",
+  "content_hash": "1c196bfbb4cb0a4e",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -17,9 +17,9 @@
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 1007,
-        "forks": 120,
-        "open_issues": 1,
+        "stars": 1044,
+        "forks": 121,
+        "open_issues": 2,
         "created_at": "2026-12-16",
         "topics": [
           "ai",
@@ -34,8 +34,8 @@
         "url": "https://github.com/gmidave/ai-motion-studio",
         "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
         "language": "Shell",
-        "stars": 430,
-        "forks": 59,
+        "stars": 463,
+        "forks": 63,
         "open_issues": 0,
         "created_at": "2026-12-17",
         "topics": [
@@ -51,9 +51,9 @@
         "url": "https://github.com/ftooling/fcode",
         "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
         "language": "Rust",
-        "stars": 348,
+        "stars": 349,
         "forks": 4,
-        "open_issues": 7,
+        "open_issues": 5,
         "created_at": "2026-12-17",
         "topics": [
           "acp",
@@ -61,6 +61,23 @@
           "ai",
           "ai-agent",
           "cli"
+        ]
+      },
+      {
+        "full_name": "OskarGroth/ZeroKit",
+        "url": "https://github.com/OskarGroth/ZeroKit",
+        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+        "language": "Swift",
+        "stars": 216,
+        "forks": 6,
+        "open_issues": 0,
+        "created_at": "2026-12-18",
+        "topics": [
+          "accessibility",
+          "ai",
+          "appkit",
+          "ios",
+          "macos"
         ]
       },
       {
@@ -81,37 +98,20 @@
         ]
       },
       {
-        "full_name": "OskarGroth/ZeroKit",
-        "url": "https://github.com/OskarGroth/ZeroKit",
-        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-        "language": "Swift",
-        "stars": 211,
-        "forks": 5,
-        "open_issues": 0,
-        "created_at": "2026-12-18",
-        "topics": [
-          "accessibility",
-          "ai",
-          "appkit",
-          "ios",
-          "macos"
-        ]
-      },
-      {
-        "full_name": "bharinosha/best-ai-stocks",
-        "url": "https://github.com/bharinosha/best-ai-stocks",
-        "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
+        "full_name": "hawerjamon/ai-character",
+        "url": "https://github.com/hawerjamon/ai-character",
+        "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card previe…",
         "language": "Python",
-        "stars": 198,
+        "stars": 175,
         "forks": 7,
         "open_issues": 1,
-        "created_at": "2026-12-17",
+        "created_at": "2026-12-20",
         "topics": [
           "ai",
-          "ai-stocks",
-          "best-ai-stocks",
-          "cli",
-          "dow-jones"
+          "ai-tools",
+          "automation",
+          "character",
+          "cli"
         ]
       },
       {
@@ -132,28 +132,11 @@
         ]
       },
       {
-        "full_name": "Sasha-xdd/llm-jailbreak-hub",
-        "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-        "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
-        "language": "HTML",
-        "stars": 122,
-        "forks": 2,
-        "open_issues": 1,
-        "created_at": "2026-12-09",
-        "topics": [
-          "adversarial-attacks",
-          "ai",
-          "ai-agent",
-          "ai-jailbreak",
-          "ai-jailbreak-2026"
-        ]
-      },
-      {
         "full_name": "STARMEXXX/rip-gpt-6.3-astra",
         "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
         "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
         "language": "Python",
-        "stars": 106,
+        "stars": 111,
         "forks": 15,
         "open_issues": 0,
         "created_at": "2026-12-12",
@@ -180,6 +163,23 @@
           "ai-agents",
           "autodesk-revit",
           "bim"
+        ]
+      },
+      {
+        "full_name": "chuongmep/bim-skills",
+        "url": "https://github.com/chuongmep/bim-skills",
+        "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+        "language": "Python",
+        "stars": 96,
+        "forks": 37,
+        "open_issues": 0,
+        "created_at": "2026-12-16",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "bim",
+          "bim-agent",
+          "bim-skills"
         ]
       }
     ],

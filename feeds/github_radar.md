@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-23 02:00 UTC** (`2026-12-23T02:03:43Z`)
+> Last updated: **2026-12-23 08:00 UTC** (`2026-12-23T08:40:09Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -8,16 +8,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1007 | 120 | 2026-12-16 |
-| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave. | `Shell` | 430 | 59 | 2026-12-17 |
-| [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | `Rust` | 348 | 4 | 2026-12-17 |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1044 | 121 | 2026-12-16 |
+| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave. | `Shell` | 463 | 63 | 2026-12-17 |
+| [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | `Rust` | 349 | 4 | 2026-12-17 |
+| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 216 | 6 | 2026-12-18 |
 | [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) | Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install… | `CMake` | 212 | 46 | 2026-12-11 |
-| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 211 | 5 | 2026-12-18 |
-| [bharinosha/best-ai-stocks](https://github.com/bharinosha/best-ai-stocks) | Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key. | `Python` | 198 | 7 | 2026-12-17 |
+| [hawerjamon/ai-character](https://github.com/hawerjamon/ai-character) | Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card previe… | `Python` | 175 | 7 | 2026-12-20 |
 | [kyegomez/Open-Neon](https://github.com/kyegomez/Open-Neon) | A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper… | `Python` | 134 | 19 | 2026-12-15 |
-| [Sasha-xdd/llm-jailbreak-hub](https://github.com/Sasha-xdd/llm-jailbreak-hub) | Probe prompt injection and social engineering, then compare model responses by technique. | `HTML` | 122 | 2 | 2026-12-09 |
-| [STARMEXXX/rip-gpt-6.3-astra](https://github.com/STARMEXXX/rip-gpt-6.3-astra) | openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals. | `Python` | 106 | 15 | 2026-12-12 |
+| [STARMEXXX/rip-gpt-6.3-astra](https://github.com/STARMEXXX/rip-gpt-6.3-astra) | openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals. | `Python` | 111 | 15 | 2026-12-12 |
 | [bimproxy/bimproxy-mcp](https://github.com/bimproxy/bimproxy-mcp) | BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymiza… | `C#` | 98 | 0 | 2026-12-10 |
+| [chuongmep/bim-skills](https://github.com/chuongmep/bim-skills) | Turned a whole BIM team's know-how into skills for AI agents. Free and open source. | `Python` | 96 | 37 | 2026-12-16 |
 
 ## Developer Tools
 
