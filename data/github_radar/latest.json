@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-23T16:26:51Z",
-  "updated_label": "2026-12-23 16:00 UTC",
+  "updated_at": "2026-12-24T02:21:07Z",
+  "updated_label": "2026-12-24 02:00 UTC",
   "lookback_days": 14,
-  "content_hash": "c900625b23c25a48",
+  "content_hash": "97cd8ac4f3932d65",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -185,37 +185,20 @@
     ],
     "Developer Tools": [
       {
-        "full_name": "51bodila/all-uncensored-ai",
-        "url": "https://github.com/51bodila/all-uncensored-ai",
-        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Oll…",
-        "language": "Python",
-        "stars": 8424,
-        "forks": 927,
-        "open_issues": 73,
-        "created_at": "2026-12-10",
-        "topics": [
-          "abliterated",
-          "cli",
-          "gguf",
-          "llm",
-          "local-ai"
-        ]
-      },
-      {
         "full_name": "anomalyco/blood",
         "url": "https://github.com/anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
         "language": "C",
-        "stars": 4069,
-        "forks": 78,
-        "open_issues": 536,
+        "stars": 7555,
+        "forks": 235,
+        "open_issues": 1476,
         "created_at": "2026-12-12",
         "topics": [
-          "algebraic-effects",
           "blood",
           "cli",
           "compiler",
-          "programming-language"
+          "programming-language",
+          "refinement-types"
         ]
       },
       {
@@ -223,9 +206,9 @@
         "url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stars": 1211,
-        "forks": 109,
-        "open_issues": 12,
+        "stars": 1389,
+        "forks": 126,
+        "open_issues": 25,
         "created_at": "2026-12-14",
         "topics": [
           "ai-agents",
@@ -240,9 +223,9 @@
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 1021,
-        "forks": 120,
-        "open_issues": 1,
+        "stars": 1079,
+        "forks": 122,
+        "open_issues": 3,
         "created_at": "2026-12-16",
         "topics": [
           "ai",
@@ -253,12 +236,29 @@
         ]
       },
       {
+        "full_name": "qybaihe/skyphone",
+        "url": "https://github.com/qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
+        "language": "Rust",
+        "stars": 987,
+        "forks": 149,
+        "open_issues": 5,
+        "created_at": "2026-12-20",
+        "topics": [
+          "adb",
+          "ai-agent",
+          "android",
+          "chatgpt",
+          "cli"
+        ]
+      },
+      {
         "full_name": "xsser/agx",
         "url": "https://github.com/xsser/agx",
         "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex…",
         "language": "Python",
-        "stars": 804,
-        "forks": 89,
+        "stars": 808,
+        "forks": 88,
         "open_issues": 4,
         "created_at": "2026-12-12",
         "topics": [
@@ -270,29 +270,12 @@
         ]
       },
       {
-        "full_name": "qybaihe/skyphone",
-        "url": "https://github.com/qybaihe/skyphone",
-        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
-        "language": "Rust",
-        "stars": 800,
-        "forks": 131,
-        "open_issues": 7,
-        "created_at": "2026-12-20",
-        "topics": [
-          "adb",
-          "ai-agent",
-          "android",
-          "chatgpt",
-          "cli"
-        ]
-      },
-      {
         "full_name": "crispens/fanqiecli",
         "url": "https://github.com/crispens/fanqiecli",
         "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
         "language": "PowerShell",
-        "stars": 688,
-        "forks": 73,
+        "stars": 802,
+        "forks": 87,
         "open_issues": 0,
         "created_at": "2026-12-13",
         "topics": [
@@ -304,29 +287,12 @@
         ]
       },
       {
-        "full_name": "Jonnyhlkw/muse-xkit",
-        "url": "https://github.com/Jonnyhlkw/muse-xkit",
-        "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies…",
-        "language": "Python",
-        "stars": 628,
-        "forks": 71,
-        "open_issues": 2,
-        "created_at": "2026-12-10",
-        "topics": [
-          "agent-skills",
-          "ai-agent",
-          "claude",
-          "cli",
-          "mit"
-        ]
-      },
-      {
         "full_name": "binkljinokef/rea",
         "url": "https://github.com/binkljinokef/rea",
         "description": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Wi…",
         "language": "Python",
-        "stars": 500,
-        "forks": 11,
+        "stars": 502,
+        "forks": 12,
         "open_issues": 0,
         "created_at": "2026-12-18",
         "topics": [
@@ -344,13 +310,47 @@
         "language": "Rust",
         "stars": 349,
         "forks": 4,
-        "open_issues": 4,
+        "open_issues": 0,
         "created_at": "2026-12-17",
         "topics": [
           "acp",
           "agentic",
           "ai",
           "ai-agent",
+          "cli"
+        ]
+      },
+      {
+        "full_name": "agentrail-co/agentrail",
+        "url": "https://github.com/agentrail-co/agentrail",
+        "description": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
+        "language": "TypeScript",
+        "stars": 331,
+        "forks": 36,
+        "open_issues": 36,
+        "created_at": "2026-12-13",
+        "topics": [
+          "a2a",
+          "agent-analytics",
+          "agent-evals",
+          "agent-readiness",
+          "ai-agents"
+        ]
+      },
+      {
+        "full_name": "Audrey-cn/agent-dispatch",
+        "url": "https://github.com/Audrey-cn/agent-dispatch",
+        "description": "Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls…",
+        "language": "TypeScript",
+        "stars": 328,
+        "forks": 3,
+        "open_issues": 4,
+        "created_at": "2026-12-12",
+        "topics": [
+          "agent-orchestration",
+          "ai-agent",
+          "ai-agents",
+          "claude-code",
           "cli"
         ]
       }

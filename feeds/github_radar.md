@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-23 16:00 UTC** (`2026-12-23T16:26:51Z`)
+> Last updated: **2026-12-24 02:00 UTC** (`2026-12-24T02:21:07Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -23,16 +23,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Oll… | `Python` | 8424 | 927 | 2026-12-10 |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | `C` | 4069 | 78 | 2026-12-12 |
-| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1211 | 109 | 2026-12-14 |
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1021 | 120 | 2026-12-16 |
-| [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex… | `Python` | 804 | 89 | 2026-12-12 |
-| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 800 | 131 | 2026-12-20 |
-| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader | `PowerShell` | 688 | 73 | 2026-12-13 |
-| [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies… | `Python` | 628 | 71 | 2026-12-10 |
-| [binkljinokef/rea](https://github.com/binkljinokef/rea) | rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Wi… | `Python` | 500 | 11 | 2026-12-18 |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | `C` | 7555 | 235 | 2026-12-12 |
+| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1389 | 126 | 2026-12-14 |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1079 | 122 | 2026-12-16 |
+| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 987 | 149 | 2026-12-20 |
+| [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex… | `Python` | 808 | 88 | 2026-12-12 |
+| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader | `PowerShell` | 802 | 87 | 2026-12-13 |
+| [binkljinokef/rea](https://github.com/binkljinokef/rea) | rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Wi… | `Python` | 502 | 12 | 2026-12-18 |
 | [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | `Rust` | 349 | 4 | 2026-12-17 |
+| [agentrail-co/agentrail](https://github.com/agentrail-co/agentrail) | Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck. | `TypeScript` | 331 | 36 | 2026-12-13 |
+| [Audrey-cn/agent-dispatch](https://github.com/Audrey-cn/agent-dispatch) | Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls… | `TypeScript` | 328 | 3 | 2026-12-12 |
 
 ## Security & Privacy
 
