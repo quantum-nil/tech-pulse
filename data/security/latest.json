@@ -1,15 +1,55 @@
 {
   "source": "security",
-  "updated_at": "2026-12-23T02:03:44Z",
-  "updated_label": "2026-12-23 02:00 UTC",
-  "content_hash": "bf99129b89015d27",
+  "updated_at": "2026-12-24T02:21:08Z",
+  "updated_label": "2026-12-24 02:00 UTC",
+  "content_hash": "f2be0e68ca3e587a",
   "stats": {
-    "kev_total_catalog": 1863,
+    "kev_total_catalog": 1867,
     "gh_advisories_count": 15,
-    "latest_kev_cve": "CVE-2026-138442",
-    "latest_ghsa_id": "GHSA-4pqj-3c56-5fqq"
+    "latest_kev_cve": "CVE-2026-156442",
+    "latest_ghsa_id": "GHSA-wm65-64rq-rh8r"
   },
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-156442",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerabili…",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-156441",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-125615",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-144980",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-138442",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
@@ -119,49 +159,33 @@
       "date_added": "2026-12-18",
       "due_date": "2026-12-21",
       "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-155112",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-151754",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-154269",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-      "vendor": "Drupal",
-      "product": "Core",
-      "name": "Drupal Core Missing Authorization Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133146",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware": "Unknown"
     }
   ],
   "gh_advisories": [
+    {
+      "ghsa_id": "GHSA-wm65-64rq-rh8r",
+      "cve_id": "CVE-2026-55560",
+      "severity": "HIGH",
+      "summary": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+      "published_at": "2026-12-23"
+    },
+    {
+      "ghsa_id": "GHSA-f37j-mqhm-fvh9",
+      "cve_id": "",
+      "severity": "MEDIUM",
+      "summary": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+      "published_at": "2026-12-23"
+    },
+    {
+      "ghsa_id": "GHSA-wppr-qmp4-w627",
+      "cve_id": "CVE-2026-112148",
+      "severity": "MEDIUM",
+      "summary": "line/liff: DOM-based cross-site scripting",
+      "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
+      "published_at": "2026-12-23"
+    },
     {
       "ghsa_id": "GHSA-4pqj-3c56-5fqq",
       "cve_id": "CVE-2026-59261",
@@ -256,30 +280,6 @@
       "severity": "MEDIUM",
       "summary": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
       "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
-      "published_at": "2026-12-22"
-    },
-    {
-      "ghsa_id": "GHSA-xq25-2x9w-94w9",
-      "cve_id": "CVE-2026-102689",
-      "severity": "MEDIUM",
-      "summary": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
-      "published_at": "2026-12-22"
-    },
-    {
-      "ghsa_id": "GHSA-qcqm-7432-wg7r",
-      "cve_id": "CVE-2026-104878",
-      "severity": "HIGH",
-      "summary": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-      "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
-      "published_at": "2026-12-22"
-    },
-    {
-      "ghsa_id": "GHSA-6jpj-522x-53vv",
-      "cve_id": "CVE-2026-104197",
-      "severity": "MEDIUM",
-      "summary": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
       "published_at": "2026-12-22"
     }
   ]
