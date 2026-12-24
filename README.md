@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-24 14:00 UTC` · **Days Tracked:** `4` · **Total Snapshots:** `28`
+> **Last Refreshed:** `2026-12-24 23:00 UTC` · **Days Tracked:** `4` · **Total Snapshots:** `31`
 
 ## Live Trend Dashboard
 
@@ -17,8 +17,8 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-24 10:00 UTC` | Avg score `278.1` · `2335` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-24 10:00 UTC` | `40` repos · top `28870★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-24 22:00 UTC` | Avg score `224.3` · `2033` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-24 22:00 UTC` | `40` repos · top `32921★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-23 08:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
@@ -28,18 +28,18 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) — **300 pts**, 114 comments ([HN](https://news.ycombinator.com/item?id=51033885))
-- [Shellvetica](https://eieio.games/shellvetica/) — **1120 pts**, 152 comments ([HN](https://news.ycombinator.com/item?id=51025885))
-- [I Won Fabraix's Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid) — **57 pts**, 6 comments ([HN](https://news.ycombinator.com/item?id=51034855))
-- [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) — **707 pts**, 1009 comments ([HN](https://news.ycombinator.com/item?id=50999769))
-- [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) — **152 pts**, 96 comments ([HN](https://news.ycombinator.com/item?id=51010247))
+- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) — **361 pts**, 134 comments ([HN](https://news.ycombinator.com/item?id=51042083))
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — **712 pts**, 271 comments ([HN](https://news.ycombinator.com/item?id=51027595))
+- [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf) — **52 pts**, 6 comments ([HN](https://news.ycombinator.com/item?id=51043481))
+- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — **423 pts**, 52 comments ([HN](https://news.ycombinator.com/item?id=50991550))
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — **364 pts**, 172 comments ([HN](https://news.ycombinator.com/item?id=51039008))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1071★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
 - **Developer Tools:** [anomalyco/blood](https://github.com/anomalyco/blood) (8238★, `C`) — A stupidly fast language for building anything.
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
-- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (28870★, `Rust`) — No description provided.
+- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (32921★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
