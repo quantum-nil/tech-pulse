@@ -1,59 +1,59 @@
 # Hacker News Pulse
 
-> Last updated: **2026-12-24 02:00 UTC** (`2026-12-24T02:21:06Z`)
+> Last updated: **2026-12-24 10:00 UTC** (`2026-12-24T10:00:31Z`)
 
-- **Top Stories:** 15 | **Avg Score:** 234.9 | **Max Score:** 942 | **Total Comments:** 1633
-- **Trending Keywords:** `AI` (4), `Rust` (3), `agent` (1), `LLM` (1), `open source` (1), `security` (1)
+- **Top Stories:** 15 | **Avg Score:** 278.1 | **Max Score:** 1120 | **Total Comments:** 2335
+- **Trending Keywords:** `AI` (5), `Rust` (2), `LLM` (1), `open source` (1), `security` (1)
 
 ## Top Stories
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) ([HN](https://news.ycombinator.com/item?id=50999769)) | `borischerny.com` | 420 | 604 |
-| 2 | [Shellvetica](https://eieio.games/shellvetica/) ([HN](https://news.ycombinator.com/item?id=51025885)) | `eieio.games` | 942 | 133 |
-| 3 | [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) ([HN](https://news.ycombinator.com/item?id=51030873)) | `micjm.com` | 226 | 127 |
-| 4 | [I Stand with ASML](https://lithowar.com/stand-with-asml/) ([HN](https://news.ycombinator.com/item?id=51030446)) | `lithowar.com` | 86 | 47 |
-| 5 | [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) ([HN](https://news.ycombinator.com/item?id=51030851)) | `devin.ai` | 101 | 35 |
-| 6 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) ([HN](https://news.ycombinator.com/item?id=51026332)) | `adriankrebs.ch` | 351 | 169 |
-| 7 | [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) ([HN](https://news.ycombinator.com/item?id=51029028)) | `jamanetwork.com` | 114 | 67 |
-| 8 | [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) ([HN](https://news.ycombinator.com/item?id=51028154)) | `righto.com` | 136 | 34 |
-| 9 | [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) ([HN](https://news.ycombinator.com/item?id=51028780)) | `pagedout.institute` | 145 | 11 |
-| 10 | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) ([HN](https://news.ycombinator.com/item?id=51027707)) | `news.ycombinator.com` | 436 | 180 |
-| 11 | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) ([HN](https://news.ycombinator.com/item?id=51025260)) | `vectorware.com` | 304 | 124 |
-| 12 | [Exercise does not cause atrial fibrillation in men, new research suggests](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/) ([HN](https://news.ycombinator.com/item?id=51028871)) | `hippocraticpost.com` | 72 | 28 |
-| 13 | [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) ([HN](https://news.ycombinator.com/item?id=51028083)) | `e2b.dev` | 114 | 61 |
-| 14 | [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1) ([HN](https://news.ycombinator.com/item?id=51028661)) | `hexagonmath.org` | 69 | 11 |
-| 15 | [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html) ([HN](https://news.ycombinator.com/item?id=51031398)) | `nissestyrelsen.dk` | 8 | 2 |
+| 1 | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) ([HN](https://news.ycombinator.com/item?id=51033885)) | `fermionresearch.com` | 300 | 114 |
+| 2 | [Shellvetica](https://eieio.games/shellvetica/) ([HN](https://news.ycombinator.com/item?id=51025885)) | `eieio.games` | 1120 | 152 |
+| 3 | [I Won Fabraix's Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid) ([HN](https://news.ycombinator.com/item?id=51034855)) | `lovethatforyou.blog` | 57 | 6 |
+| 4 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) ([HN](https://news.ycombinator.com/item?id=50999769)) | `borischerny.com` | 707 | 1009 |
+| 5 | [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) ([HN](https://news.ycombinator.com/item?id=51010247)) | `fastcompany.com` | 152 | 96 |
+| 6 | [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/) ([HN](https://news.ycombinator.com/item?id=51011477)) | `thinkingmachines.ai` | 69 | 9 |
+| 7 | [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) ([HN](https://news.ycombinator.com/item?id=51030851)) | `devin.ai` | 343 | 118 |
+| 8 | [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html) ([HN](https://news.ycombinator.com/item?id=51014394)) | `fedemagnani.github.io` | 42 | 3 |
+| 9 | [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) ([HN](https://news.ycombinator.com/item?id=51034783)) | `community.smartthings.com` | 16 | 7 |
+| 10 | [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) ([HN](https://news.ycombinator.com/item?id=51030873)) | `micjm.com` | 465 | 233 |
+| 11 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) ([HN](https://news.ycombinator.com/item?id=51026332)) | `adriankrebs.ch` | 438 | 198 |
+| 12 | [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c) ([HN](https://news.ycombinator.com/item?id=51034329)) | `gist.github.com` | 1 | 0 |
+| 13 | [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/) ([HN](https://news.ycombinator.com/item?id=51016384)) | `paulirish.github.io` | 60 | 7 |
+| 14 | [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare) ([HN](https://news.ycombinator.com/item?id=51034426)) | `science.org` | 26 | 6 |
+| 15 | [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) ([HN](https://news.ycombinator.com/item?id=51032133)) | `openai.com` | 376 | 377 |
 
 ## Show HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) ([HN](https://news.ycombinator.com/item?id=51026332)) | `adriankrebs.ch` | 351 | 169 |
-| 2 | [Show HN: First Sky – the real sky over where and when you were born](https://firstsky.siddheshnaik.dev/) ([HN](https://news.ycombinator.com/item?id=51032088)) | `firstsky.siddheshnaik.dev` | 2 | 0 |
-| 3 | [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo) ([HN](https://news.ycombinator.com/item?id=51011192)) | `github.com` | 73 | 24 |
-| 4 | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) ([HN](https://news.ycombinator.com/item?id=51022963)) | `github.com` | 308 | 90 |
-| 5 | [Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/) ([HN](https://news.ycombinator.com/item?id=51009572)) | `enesunal.github.io` | 44 | 3 |
-| 6 | [Show HN: Google Custom Search is ending. Here is a free index you can build on](https://prieco.net/cse) ([HN](https://news.ycombinator.com/item?id=51030045)) | `prieco.net` | 4 | 1 |
-| 7 | [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/) ([HN](https://news.ycombinator.com/item?id=51008513)) | `random.earth` | 81 | 27 |
-| 8 | [Show HN: Cubicles](https://karimmaassen.com/cubicles/) ([HN](https://news.ycombinator.com/item?id=51021826)) | `karimmaassen.com` | 49 | 23 |
+| 1 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) ([HN](https://news.ycombinator.com/item?id=51026332)) | `adriankrebs.ch` | 438 | 198 |
+| 2 | [Show HN: Hemopty, a Terminal Written in Blood](https://github.com/nathbns/hemopty) ([HN](https://news.ycombinator.com/item?id=51035139)) | `github.com` | 3 | 0 |
+| 3 | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) ([HN](https://news.ycombinator.com/item?id=51022963)) | `github.com` | 319 | 97 |
+| 4 | [Show HN: Share Your AI Projects](https://megachef.ai) ([HN](https://news.ycombinator.com/item?id=51034664)) | `megachef.ai` | 2 | 0 |
+| 5 | [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo) ([HN](https://news.ycombinator.com/item?id=51011192)) | `github.com` | 86 | 35 |
+| 6 | [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/) ([HN](https://news.ycombinator.com/item?id=51008513)) | `random.earth` | 85 | 28 |
+| 7 | [Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/) ([HN](https://news.ycombinator.com/item?id=51009572)) | `enesunal.github.io` | 45 | 3 |
+| 8 | [Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor](https://ai-math.io) ([HN](https://news.ycombinator.com/item?id=51033528)) | `ai-math.io` | 2 | 0 |
 | 9 | [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench) ([HN](https://news.ycombinator.com/item?id=51007158)) | `github.com` | 48 | 4 |
-| 10 | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) ([HN](https://news.ycombinator.com/item?id=51028540)) | `adam.am` | 4 | 0 |
+| 10 | [Show HN: Cubicles](https://karimmaassen.com/cubicles/) ([HN](https://news.ycombinator.com/item?id=51021826)) | `karimmaassen.com` | 52 | 27 |
 
 ## Ask HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) ([HN](https://news.ycombinator.com/item?id=51027707)) | `news.ycombinator.com` | 436 | 180 |
-| 2 | [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812) ([HN](https://news.ycombinator.com/item?id=51031812)) | `news.ycombinator.com` | 5 | 1 |
-| 3 | [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704) ([HN](https://news.ycombinator.com/item?id=51028704)) | `news.ycombinator.com` | 180 | 206 |
-| 4 | [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) ([HN](https://news.ycombinator.com/item?id=51021542)) | `news.ycombinator.com` | 201 | 120 |
-| 5 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 1009 | 118 |
-| 6 | [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) ([HN](https://news.ycombinator.com/item?id=51028412)) | `news.ycombinator.com` | 29 | 5 |
-| 7 | [Ask HN: How did you promote your (side-)projects in 2026?](https://news.ycombinator.com/item?id=51031084) ([HN](https://news.ycombinator.com/item?id=51031084)) | `news.ycombinator.com` | 4 | 3 |
-| 8 | [Ask HN: How are you staying sane with Agentic coding?](https://news.ycombinator.com/item?id=51028081) ([HN](https://news.ycombinator.com/item?id=51028081)) | `news.ycombinator.com` | 29 | 21 |
-| 9 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) ([HN](https://news.ycombinator.com/item?id=51002896)) | `news.ycombinator.com` | 1368 | 546 |
-| 10 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) ([HN](https://news.ycombinator.com/item?id=51016411)) | `news.ycombinator.com` | 813 | 106 |
+| 1 | [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812) ([HN](https://news.ycombinator.com/item?id=51031812)) | `news.ycombinator.com` | 154 | 74 |
+| 2 | [I'm a Junior Dev](https://news.ycombinator.com/item?id=51035174) ([HN](https://news.ycombinator.com/item?id=51035174)) | `news.ycombinator.com` | 12 | 8 |
+| 3 | [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704) ([HN](https://news.ycombinator.com/item?id=51028704)) | `news.ycombinator.com` | 306 | 311 |
+| 4 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 1022 | 122 |
+| 5 | [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) ([HN](https://news.ycombinator.com/item?id=51021542)) | `news.ycombinator.com` | 214 | 128 |
+| 6 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) ([HN](https://news.ycombinator.com/item?id=51002896)) | `news.ycombinator.com` | 1381 | 550 |
+| 7 | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) ([HN](https://news.ycombinator.com/item?id=51027707)) | `news.ycombinator.com` | 539 | 213 |
+| 8 | [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) ([HN](https://news.ycombinator.com/item?id=51028412)) | `news.ycombinator.com` | 51 | 10 |
+| 9 | [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021) ([HN](https://news.ycombinator.com/item?id=51008021)) | `news.ycombinator.com` | 475 | 667 |
+| 10 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) ([HN](https://news.ycombinator.com/item?id=51016411)) | `news.ycombinator.com` | 825 | 110 |
 
 ---
 *Data source: Official [Hacker News API](https://github.com/HackerNews/API).*
