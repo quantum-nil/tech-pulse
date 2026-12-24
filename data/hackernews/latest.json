@@ -1,24 +1,90 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-24T10:00:31Z",
-  "updated_label": "2026-12-24 10:00 UTC",
-  "content_hash": "28e58db40d6daa79",
+  "updated_at": "2026-12-24T17:08:35Z",
+  "updated_label": "2026-12-24 17:00 UTC",
+  "content_hash": "d3f1f83658be6a13",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 278.1,
-    "max_top_score": 1120,
-    "total_comments": 2335
+    "avg_top_score": 371.1,
+    "max_top_score": 1251,
+    "total_comments": 2149
   },
   "keywords": {
     "AI": 5,
     "Rust": 2,
     "LLM": 1,
     "open source": 1,
-    "security": 1
+    "TypeScript": 1
   },
   "top": [
+    {
+      "id": 51036197,
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "hn_url": "https://news.ycombinator.com/item?id=51036197",
+      "domain": "thefirewall.eu",
+      "by": "Vinnl",
+      "score": 1127,
+      "comments": 572,
+      "time": 1798112141
+    },
+    {
+      "id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "domain": "vectorwire.ai",
+      "by": "theanonymousone",
+      "score": 712,
+      "comments": 440,
+      "time": 1798111989
+    },
+    {
+      "id": 51039008,
+      "title": "The Hackintosh Is Back",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51039008",
+      "domain": "jeffgeerling.com",
+      "by": "trollied",
+      "score": 127,
+      "comments": 55,
+      "time": 1798126971
+    },
+    {
+      "id": 51039205,
+      "title": "Merry Christmas!",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "hn_url": "https://news.ycombinator.com/item?id=51039205",
+      "domain": "news.ycombinator.com",
+      "by": "Bluestein",
+      "score": 192,
+      "comments": 47,
+      "time": 1798127906
+    },
+    {
+      "id": 51036267,
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "hn_url": "https://news.ycombinator.com/item?id=51036267",
+      "domain": "uitspraken.rechtspraak.nl",
+      "by": "dkams",
+      "score": 548,
+      "comments": 94,
+      "time": 1798112746
+    },
+    {
+      "id": 51039208,
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "hn_url": "https://news.ycombinator.com/item?id=51039208",
+      "domain": "news.ycombinator.com",
+      "by": "tabs_and_coffee",
+      "score": 53,
+      "comments": 56,
+      "time": 1798127919
+    },
     {
       "id": 51033885,
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -26,9 +92,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51033885",
       "domain": "fermionresearch.com",
       "by": "thrtythreeforty",
-      "score": 300,
-      "comments": 114,
+      "score": 600,
+      "comments": 280,
       "time": 1798092118
+    },
+    {
+      "id": 51037432,
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "hn_url": "https://news.ycombinator.com/item?id=51037432",
+      "domain": "loyal.ai",
+      "by": "tosh",
+      "score": 115,
+      "comments": 33,
+      "time": 1798119204
     },
     {
       "id": 51025885,
@@ -37,75 +114,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51025885",
       "domain": "eieio.games",
       "by": "samwho",
-      "score": 1120,
-      "comments": 152,
+      "score": 1251,
+      "comments": 160,
       "time": 1798046028
-    },
-    {
-      "id": 51034855,
-      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
-      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
-      "hn_url": "https://news.ycombinator.com/item?id=51034855",
-      "domain": "lovethatforyou.blog",
-      "by": "henkholveck",
-      "score": 57,
-      "comments": 6,
-      "time": 1798100790
-    },
-    {
-      "id": 50999769,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50999769",
-      "domain": "borischerny.com",
-      "by": "carnevalem",
-      "score": 707,
-      "comments": 1009,
-      "time": 1797898964
-    },
-    {
-      "id": 51010247,
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "hn_url": "https://news.ycombinator.com/item?id=51010247",
-      "domain": "fastcompany.com",
-      "by": "rbanffy",
-      "score": 152,
-      "comments": 96,
-      "time": 1797961208
-    },
-    {
-      "id": 51011477,
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "hn_url": "https://news.ycombinator.com/item?id=51011477",
-      "domain": "thinkingmachines.ai",
-      "by": "maxall4",
-      "score": 69,
-      "comments": 9,
-      "time": 1797966236
-    },
-    {
-      "id": 51030851,
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "hn_url": "https://news.ycombinator.com/item?id=51030851",
-      "domain": "devin.ai",
-      "by": "gmays",
-      "score": 343,
-      "comments": 118,
-      "time": 1798069867
-    },
-    {
-      "id": 51014394,
-      "title": "Ugly (But Fast) Dot Product",
-      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51014394",
-      "domain": "fedemagnani.github.io",
-      "by": "goshtasb",
-      "score": 42,
-      "comments": 3,
-      "time": 1797976663
     },
     {
       "id": 51034783,
@@ -114,99 +125,132 @@
       "hn_url": "https://news.ycombinator.com/item?id=51034783",
       "domain": "community.smartthings.com",
       "by": "mnkypete",
-      "score": 16,
-      "comments": 7,
+      "score": 219,
+      "comments": 79,
       "time": 1798099945
     },
     {
-      "id": 51030873,
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "hn_url": "https://news.ycombinator.com/item?id=51030873",
-      "domain": "micjm.com",
-      "by": "seizethecheese",
-      "score": 465,
-      "comments": 233,
-      "time": 1798070012
+      "id": 51035653,
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "hn_url": "https://news.ycombinator.com/item?id=51035653",
+      "domain": "conductorshare.nd.edu",
+      "by": "giuliomagnifico",
+      "score": 138,
+      "comments": 64,
+      "time": 1798107646
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "domain": "adriankrebs.ch",
-      "by": "hubraumhugo",
-      "score": 438,
-      "comments": 198,
-      "time": 1798048010
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "hn_url": "https://news.ycombinator.com/item?id=51035998",
+      "domain": "mackgrenfell.com",
+      "by": "mektrik",
+      "score": 123,
+      "comments": 62,
+      "time": 1798110424
     },
     {
-      "id": 51034329,
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "hn_url": "https://news.ycombinator.com/item?id=51034329",
-      "domain": "gist.github.com",
-      "by": "bluepnume",
-      "score": 1,
-      "comments": 0,
-      "time": 1798095661
+      "id": 51036536,
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "url": "https://mafrance.app/jugementOVMF.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=51036536",
+      "domain": "mafrance.app",
+      "by": "7moritz7",
+      "score": 54,
+      "comments": 37,
+      "time": 1798114437
     },
     {
-      "id": 51016384,
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "url": "https://paulirish.github.io/chromatype/",
-      "hn_url": "https://news.ycombinator.com/item?id=51016384",
-      "domain": "paulirish.github.io",
-      "by": "paulirish",
-      "score": 60,
-      "comments": 7,
-      "time": 1797985544
+      "id": 51036911,
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "hn_url": "https://news.ycombinator.com/item?id=51036911",
+      "domain": "reddit.com",
+      "by": "calebj0seph",
+      "score": 276,
+      "comments": 147,
+      "time": 1798116471
     },
     {
-      "id": 51034426,
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "hn_url": "https://news.ycombinator.com/item?id=51034426",
-      "domain": "science.org",
-      "by": "400thecat",
-      "score": 26,
-      "comments": 6,
-      "time": 1798096680
-    },
-    {
-      "id": 51032133,
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "hn_url": "https://news.ycombinator.com/item?id=51032133",
-      "domain": "openai.com",
-      "by": "frabjoused",
-      "score": 376,
-      "comments": 377,
-      "time": 1798078428
+      "id": 51022509,
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+      "hn_url": "https://news.ycombinator.com/item?id=51022509",
+      "domain": "hotcars.com",
+      "by": "bryanrasmussen",
+      "score": 31,
+      "comments": 23,
+      "time": 1798031016
     }
   ],
   "show": [
     {
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "hn_url": "https://news.ycombinator.com/item?id=51035998",
+      "domain": "mackgrenfell.com",
+      "by": "mektrik",
+      "score": 123,
+      "comments": 62,
+      "time": 1798110424
+    },
+    {
+      "id": 51037202,
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "hn_url": "https://news.ycombinator.com/item?id=51037202",
+      "domain": "github.com",
+      "by": "vkaku",
+      "score": 36,
+      "comments": 19,
+      "time": 1798117965
+    },
+    {
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "domain": "adriankrebs.ch",
       "by": "hubraumhugo",
-      "score": 438,
-      "comments": 198,
+      "score": 477,
+      "comments": 224,
       "time": 1798048010
     },
     {
-      "id": 51035139,
-      "title": "Show HN: Hemopty, a Terminal Written in Blood",
-      "url": "https://github.com/nathbns/hemopty",
-      "hn_url": "https://news.ycombinator.com/item?id=51035139",
+      "id": 51039292,
+      "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+      "url": "https://github.com/anthod0/fast-prompt-guard",
+      "hn_url": "https://news.ycombinator.com/item?id=51039292",
       "domain": "github.com",
-      "by": "nathbns",
+      "by": "ocherry6622",
       "score": 3,
       "comments": 0,
-      "time": 1798103249
+      "time": 1798128297
+    },
+    {
+      "id": 51039128,
+      "title": "Show HN: Oncebitten – helps agents learn from errors and corrections",
+      "url": "https://github.com/bcmyguest/oncebitten",
+      "hn_url": "https://news.ycombinator.com/item?id=51039128",
+      "domain": "github.com",
+      "by": "bcmyguest",
+      "score": 2,
+      "comments": 0,
+      "time": 1798127667
+    },
+    {
+      "id": 51038470,
+      "title": "Show HN: I made a vintage camera simulator because holding them was the point",
+      "url": "https://news.ycombinator.com/item?id=51038470",
+      "hn_url": "https://news.ycombinator.com/item?id=51038470",
+      "domain": "news.ycombinator.com",
+      "by": "jramasani",
+      "score": 3,
+      "comments": 0,
+      "time": 1798124470
     },
     {
       "id": 51022963,
@@ -215,20 +259,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "domain": "github.com",
       "by": "erfanzar",
-      "score": 319,
-      "comments": 97,
+      "score": 328,
+      "comments": 98,
       "time": 1798033404
     },
     {
-      "id": 51034664,
-      "title": "Show HN: Share Your AI Projects",
-      "url": "https://megachef.ai",
-      "hn_url": "https://news.ycombinator.com/item?id=51034664",
-      "domain": "megachef.ai",
-      "by": "levmiseri",
+      "id": 51037658,
+      "title": "Show HN: Sentinel-2 deforestation scanner running in browser Web Workers",
+      "url": "https://deforestation-scanner.tech/",
+      "hn_url": "https://news.ycombinator.com/item?id=51037658",
+      "domain": "deforestation-scanner.tech",
+      "by": "ag2739",
       "score": 2,
       "comments": 0,
-      "time": 1798098741
+      "time": 1798120319
+    },
+    {
+      "id": 51037410,
+      "title": "Show HN: Make Your Own Keystrokes",
+      "url": "https://onekeystroke.com/sound-lab",
+      "hn_url": "https://news.ycombinator.com/item?id=51037410",
+      "domain": "onekeystroke.com",
+      "by": "s-xyz",
+      "score": 6,
+      "comments": 1,
+      "time": 1798119106
     },
     {
       "id": 51011192,
@@ -237,67 +292,34 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011192",
       "domain": "github.com",
       "by": "manurueda",
-      "score": 86,
-      "comments": 35,
+      "score": 93,
+      "comments": 45,
       "time": 1797965072
-    },
-    {
-      "id": 51008513,
-      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-      "url": "https://random.earth/",
-      "hn_url": "https://news.ycombinator.com/item?id=51008513",
-      "domain": "random.earth",
-      "by": "kirchhoff",
-      "score": 85,
-      "comments": 28,
-      "time": 1797954787
-    },
-    {
-      "id": 51009572,
-      "title": "Show HN: Counting tree rotations without rotating the tree",
-      "url": "https://enesunal.github.io/19states/",
-      "hn_url": "https://news.ycombinator.com/item?id=51009572",
-      "domain": "enesunal.github.io",
-      "by": "enesunal",
-      "score": 45,
-      "comments": 3,
-      "time": 1797958658
-    },
-    {
-      "id": 51033528,
-      "title": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
-      "url": "https://ai-math.io",
-      "hn_url": "https://news.ycombinator.com/item?id=51033528",
-      "domain": "ai-math.io",
-      "by": "aimath_dev",
-      "score": 2,
-      "comments": 0,
-      "time": 1798089238
-    },
-    {
-      "id": 51007158,
-      "title": "Show HN: A benchmark for Libc string/memory functions",
-      "url": "https://github.com/ClickHouse/libcBench",
-      "hn_url": "https://news.ycombinator.com/item?id=51007158",
-      "domain": "github.com",
-      "by": "zX41ZdbW",
-      "score": 48,
-      "comments": 4,
-      "time": 1797949501
-    },
-    {
-      "id": 51021826,
-      "title": "Show HN: Cubicles",
-      "url": "https://karimmaassen.com/cubicles/",
-      "hn_url": "https://news.ycombinator.com/item?id=51021826",
-      "domain": "karimmaassen.com",
-      "by": "karimmaassen",
-      "score": 52,
-      "comments": 27,
-      "time": 1798027113
     }
   ],
   "ask": [
+    {
+      "id": 51039205,
+      "title": "Merry Christmas!",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "hn_url": "https://news.ycombinator.com/item?id=51039205",
+      "domain": "news.ycombinator.com",
+      "by": "Bluestein",
+      "score": 192,
+      "comments": 47,
+      "time": 1798127906
+    },
+    {
+      "id": 51039208,
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "hn_url": "https://news.ycombinator.com/item?id=51039208",
+      "domain": "news.ycombinator.com",
+      "by": "tabs_and_coffee",
+      "score": 53,
+      "comments": 56,
+      "time": 1798127919
+    },
     {
       "id": 51031812,
       "title": "Warn HN: Vultr server down for 3 days, support unreachable",
@@ -305,20 +327,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51031812",
       "domain": "news.ycombinator.com",
       "by": "nojs",
-      "score": 154,
-      "comments": 74,
+      "score": 211,
+      "comments": 129,
       "time": 1798076308
-    },
-    {
-      "id": 51035174,
-      "title": "I'm a Junior Dev",
-      "url": "https://news.ycombinator.com/item?id=51035174",
-      "hn_url": "https://news.ycombinator.com/item?id=51035174",
-      "domain": "news.ycombinator.com",
-      "by": "matrixhead",
-      "score": 12,
-      "comments": 8,
-      "time": 1798103499
     },
     {
       "id": 51028704,
@@ -327,8 +338,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028704",
       "domain": "news.ycombinator.com",
       "by": "yoda7marinated",
-      "score": 306,
-      "comments": 311,
+      "score": 354,
+      "comments": 341,
       "time": 1798058958
     },
     {
@@ -338,8 +349,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 1022,
-      "comments": 122,
+      "score": 1034,
+      "comments": 126,
       "time": 1797956161
     },
     {
@@ -349,8 +360,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021542",
       "domain": "news.ycombinator.com",
       "by": "SweetSoftPillow",
-      "score": 214,
-      "comments": 128,
+      "score": 222,
+      "comments": 130,
       "time": 1798025379
     },
     {
@@ -360,31 +371,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51002896",
       "domain": "news.ycombinator.com",
       "by": "fnoef",
-      "score": 1381,
-      "comments": 550,
+      "score": 1384,
+      "comments": 554,
       "time": 1797924088
-    },
-    {
-      "id": 51027707,
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "hn_url": "https://news.ycombinator.com/item?id=51027707",
-      "domain": "news.ycombinator.com",
-      "by": "stackghost",
-      "score": 539,
-      "comments": 213,
-      "time": 1798053981
-    },
-    {
-      "id": 51028412,
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "hn_url": "https://news.ycombinator.com/item?id=51028412",
-      "domain": "news.ycombinator.com",
-      "by": "I_am_tiberius",
-      "score": 51,
-      "comments": 10,
-      "time": 1798057433
     },
     {
       "id": 51008021,
@@ -393,8 +382,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008021",
       "domain": "news.ycombinator.com",
       "by": "Insanity",
-      "score": 475,
-      "comments": 667,
+      "score": 481,
+      "comments": 678,
       "time": 1797953093
     },
     {
@@ -404,9 +393,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "by": "brushfoot",
-      "score": 825,
-      "comments": 110,
+      "score": 829,
+      "comments": 114,
       "time": 1797985683
+    },
+    {
+      "id": 51027707,
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "hn_url": "https://news.ycombinator.com/item?id=51027707",
+      "domain": "news.ycombinator.com",
+      "by": "stackghost",
+      "score": 553,
+      "comments": 219,
+      "time": 1798053981
     }
   ]
 }
