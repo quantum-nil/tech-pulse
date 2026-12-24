@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-24T02:21:07Z",
-  "updated_label": "2026-12-24 02:00 UTC",
+  "updated_at": "2026-12-24T10:00:31Z",
+  "updated_label": "2026-12-24 10:00 UTC",
   "lookback_days": 14,
-  "content_hash": "97cd8ac4f3932d65",
+  "content_hash": "74b8cd81e225e0b9",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -189,9 +189,9 @@
         "url": "https://github.com/anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
         "language": "C",
-        "stars": 7555,
-        "forks": 235,
-        "open_issues": 1476,
+        "stars": 8238,
+        "forks": 264,
+        "open_issues": 1589,
         "created_at": "2026-12-12",
         "topics": [
           "blood",
@@ -206,9 +206,9 @@
         "url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stars": 1389,
-        "forks": 126,
-        "open_issues": 25,
+        "stars": 1431,
+        "forks": 132,
+        "open_issues": 16,
         "created_at": "2026-12-14",
         "topics": [
           "ai-agents",
@@ -219,12 +219,29 @@
         ]
       },
       {
+        "full_name": "khang99kl/ai-pentest",
+        "url": "https://github.com/khang99kl/ai-pentest",
+        "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+        "language": "Python",
+        "stars": 1166,
+        "forks": 13,
+        "open_issues": 2,
+        "created_at": "2026-12-22",
+        "topics": [
+          "ai-pentest",
+          "ai-security",
+          "cli",
+          "owasp",
+          "penetration-testing"
+        ]
+      },
+      {
         "full_name": "xuliang2024/lowb",
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 1079,
-        "forks": 122,
+        "stars": 1114,
+        "forks": 127,
         "open_issues": 3,
         "created_at": "2026-12-16",
         "topics": [
@@ -240,9 +257,9 @@
         "url": "https://github.com/qybaihe/skyphone",
         "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
         "language": "Rust",
-        "stars": 987,
-        "forks": 149,
-        "open_issues": 5,
+        "stars": 1035,
+        "forks": 158,
+        "open_issues": 8,
         "created_at": "2026-12-20",
         "topics": [
           "adb",
@@ -253,11 +270,28 @@
         ]
       },
       {
+        "full_name": "crispens/fanqiecli",
+        "url": "https://github.com/crispens/fanqiecli",
+        "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+        "language": "PowerShell",
+        "stars": 858,
+        "forks": 96,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "agent-skill",
+          "ai-agent",
+          "chinese-novel",
+          "claude-code",
+          "claude-code-skill"
+        ]
+      },
+      {
         "full_name": "xsser/agx",
         "url": "https://github.com/xsser/agx",
         "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex…",
         "language": "Python",
-        "stars": 808,
+        "stars": 809,
         "forks": 88,
         "open_issues": 4,
         "created_at": "2026-12-12",
@@ -267,23 +301,6 @@
           "gemini",
           "mcp-server",
           "subagents"
-        ]
-      },
-      {
-        "full_name": "crispens/fanqiecli",
-        "url": "https://github.com/crispens/fanqiecli",
-        "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-        "language": "PowerShell",
-        "stars": 802,
-        "forks": 87,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "agent-skill",
-          "ai-agent",
-          "chinese-novel",
-          "claude-code",
-          "claude-code-skill"
         ]
       },
       {
@@ -308,8 +325,8 @@
         "url": "https://github.com/ftooling/fcode",
         "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
         "language": "Rust",
-        "stars": 349,
-        "forks": 4,
+        "stars": 354,
+        "forks": 9,
         "open_issues": 0,
         "created_at": "2026-12-17",
         "topics": [
@@ -321,28 +338,11 @@
         ]
       },
       {
-        "full_name": "agentrail-co/agentrail",
-        "url": "https://github.com/agentrail-co/agentrail",
-        "description": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
-        "language": "TypeScript",
-        "stars": 331,
-        "forks": 36,
-        "open_issues": 36,
-        "created_at": "2026-12-13",
-        "topics": [
-          "a2a",
-          "agent-analytics",
-          "agent-evals",
-          "agent-readiness",
-          "ai-agents"
-        ]
-      },
-      {
         "full_name": "Audrey-cn/agent-dispatch",
         "url": "https://github.com/Audrey-cn/agent-dispatch",
         "description": "Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls…",
         "language": "TypeScript",
-        "stars": 328,
+        "stars": 340,
         "forks": 3,
         "open_issues": 4,
         "created_at": "2026-12-12",
