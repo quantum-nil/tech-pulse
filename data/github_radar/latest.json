@@ -1,14 +1,14 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-24T10:00:31Z",
-  "updated_label": "2026-12-24 10:00 UTC",
+  "updated_at": "2026-12-24T22:41:09Z",
+  "updated_label": "2026-12-24 22:00 UTC",
   "lookback_days": 14,
-  "content_hash": "74b8cd81e225e0b9",
+  "content_hash": "ab5a05365f42f9dc",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
     "top_repo": "anthropics/rattle",
-    "top_repo_stars": 28870
+    "top_repo_stars": 32921
   },
   "categories": {
     "AI & ML": [
@@ -533,82 +533,37 @@
         "url": "https://github.com/anthropics/rattle",
         "description": "No description provided.",
         "language": "Rust",
-        "stars": 28870,
-        "forks": 2325,
-        "open_issues": 576,
+        "stars": 32921,
+        "forks": 2753,
+        "open_issues": 701,
         "created_at": "2026-12-17",
         "topics": []
       },
       {
         "full_name": "lymvista/DeskDive",
         "url": "https://github.com/lymvista/DeskDive",
-        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any m…",
+        "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek…",
         "language": "Rust",
-        "stars": 4886,
-        "forks": 532,
-        "open_issues": 47,
+        "stars": 6119,
+        "forks": 693,
+        "open_issues": 61,
         "created_at": "2026-12-15",
         "topics": [
+          "claude-code",
           "codex",
           "computer-use",
           "computer-use-agent",
-          "deepseek",
-          "desktop-agent"
+          "deepseek"
         ]
-      },
-      {
-        "full_name": "stencil-hq/tern",
-        "url": "https://github.com/stencil-hq/tern",
-        "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-        "language": "Rust",
-        "stars": 2447,
-        "forks": 212,
-        "open_issues": 106,
-        "created_at": "2026-12-08",
-        "topics": [
-          "ai-agents",
-          "cross-platform",
-          "developer-tools",
-          "gpu-rendering",
-          "remote-terminal"
-        ]
-      },
-      {
-        "full_name": "erkamyaman/sleepytoken",
-        "url": "https://github.com/erkamyaman/sleepytoken",
-        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "language": "Rust",
-        "stars": 2435,
-        "forks": 226,
-        "open_issues": 14,
-        "created_at": "2026-12-08",
-        "topics": [
-          "ai",
-          "ai-agents",
-          "automation",
-          "claude-code",
-          "cli"
-        ]
-      },
-      {
-        "full_name": "anomalyco/baku",
-        "url": "https://github.com/anomalyco/baku",
-        "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-        "language": "Rust",
-        "stars": 1318,
-        "forks": 71,
-        "open_issues": 25,
-        "created_at": "2026-12-08",
-        "topics": []
       },
       {
         "full_name": "aliumutidiz/frame-rust",
         "url": "https://github.com/aliumutidiz/frame-rust",
         "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with l…",
         "language": "Rust",
-        "stars": 1157,
-        "forks": 51,
-        "open_issues": 12,
+        "stars": 1728,
+        "forks": 79,
+        "open_issues": 19,
         "created_at": "2026-12-13",
         "topics": [
           "animated-wallpaper",
@@ -619,24 +574,13 @@
         ]
       },
       {
-        "full_name": "larp-more-better/larp-more-better",
-        "url": "https://github.com/larp-more-better/larp-more-better",
-        "description": "No description provided.",
-        "language": "Rust",
-        "stars": 1154,
-        "forks": 71,
-        "open_issues": 328,
-        "created_at": "2026-12-10",
-        "topics": []
-      },
-      {
         "full_name": "rustyardorg/rustyard",
         "url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stars": 1038,
-        "forks": 88,
-        "open_issues": 8,
+        "stars": 1502,
+        "forks": 140,
+        "open_issues": 41,
         "created_at": "2026-12-14",
         "topics": [
           "ai-agents",
@@ -647,31 +591,93 @@
         ]
       },
       {
-        "full_name": "VGLALALA/vodka-rdna",
-        "url": "https://github.com/VGLALALA/vodka-rdna",
-        "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
+        "full_name": "qybaihe/skyphone",
+        "url": "https://github.com/qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
         "language": "Rust",
-        "stars": 694,
-        "forks": 74,
-        "open_issues": 307,
-        "created_at": "2026-12-11",
+        "stars": 1085,
+        "forks": 163,
+        "open_issues": 9,
+        "created_at": "2026-12-20",
+        "topics": [
+          "adb",
+          "ai-agent",
+          "android",
+          "chatgpt",
+          "cli"
+        ]
+      },
+      {
+        "full_name": "openai/jillclimb",
+        "url": "https://github.com/openai/jillclimb",
+        "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+        "language": "Rust",
+        "stars": 880,
+        "forks": 63,
+        "open_issues": 18,
+        "created_at": "2026-12-16",
         "topics": []
       },
       {
-        "full_name": "daugf2527/maiyulao-cad",
-        "url": "https://github.com/daugf2527/maiyulao-cad",
-        "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF,…",
+        "full_name": "Sujalx77/Rustyrar",
+        "url": "https://github.com/Sujalx77/Rustyrar",
+        "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
         "language": "Rust",
-        "stars": 667,
-        "forks": 96,
-        "open_issues": 35,
-        "created_at": "2026-12-09",
+        "stars": 810,
+        "forks": 57,
+        "open_issues": 15,
+        "created_at": "2026-12-20",
         "topics": [
-          "ai-agents",
-          "autocad-alternative",
-          "bom",
-          "cad",
-          "cad-automation"
+          "7zip",
+          "desktop-app",
+          "desktop-tools",
+          "gpui",
+          "rar-files"
+        ]
+      },
+      {
+        "full_name": "erfanzar/inferrax",
+        "url": "https://github.com/erfanzar/inferrax",
+        "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+        "language": "Rust",
+        "stars": 655,
+        "forks": 39,
+        "open_issues": 16,
+        "created_at": "2026-12-22",
+        "topics": [
+          "anthropic-api",
+          "apple-silicon",
+          "inference",
+          "llm",
+          "metal"
+        ]
+      },
+      {
+        "full_name": "tangerineturtle1/Faceship",
+        "url": "https://github.com/tangerineturtle1/Faceship",
+        "description": "No description provided.",
+        "language": "Rust",
+        "stars": 639,
+        "forks": 35,
+        "open_issues": 46,
+        "created_at": "2026-12-12",
+        "topics": []
+      },
+      {
+        "full_name": "Piwqust/BoltTorrent",
+        "url": "https://github.com/Piwqust/BoltTorrent",
+        "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, nati…",
+        "language": "Rust",
+        "stars": 574,
+        "forks": 31,
+        "open_issues": 7,
+        "created_at": "2026-12-16",
+        "topics": [
+          "bittorrent",
+          "bittorrent-v2",
+          "desktop-app",
+          "gpui",
+          "i2p"
         ]
       }
     ]

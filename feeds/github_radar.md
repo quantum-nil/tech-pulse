@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-24 10:00 UTC** (`2026-12-24T10:00:31Z`)
+> Last updated: **2026-12-24 22:00 UTC** (`2026-12-24T22:41:09Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -53,16 +53,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [anthropics/rattle](https://github.com/anthropics/rattle) | No description provided. | `Rust` | 28870 | 2325 | 2026-12-17 |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any m… | `Rust` | 4886 | 532 | 2026-12-15 |
-| [stencil-hq/tern](https://github.com/stencil-hq/tern) | ⌥ Terminal with the workspace wired in. Built by Stencil Labs. | `Rust` | 2447 | 212 | 2026-12-08 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. | `Rust` | 2435 | 226 | 2026-12-08 |
-| [anomalyco/baku](https://github.com/anomalyco/baku) | Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python) | `Rust` | 1318 | 71 | 2026-12-08 |
-| [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with l… | `Rust` | 1157 | 51 | 2026-12-13 |
-| [larp-more-better/larp-more-better](https://github.com/larp-more-better/larp-more-better) | No description provided. | `Rust` | 1154 | 71 | 2026-12-10 |
-| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1038 | 88 | 2026-12-14 |
-| [VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna) | VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX. | `Rust` | 694 | 74 | 2026-12-11 |
-| [daugf2527/maiyulao-cad](https://github.com/daugf2527/maiyulao-cad) | Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 \| Let any AI read, draw & measure DWG/DXF,… | `Rust` | 667 | 96 | 2026-12-09 |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | No description provided. | `Rust` | 32921 | 2753 | 2026-12-17 |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek… | `Rust` | 6119 | 693 | 2026-12-15 |
+| [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with l… | `Rust` | 1728 | 79 | 2026-12-13 |
+| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1502 | 140 | 2026-12-14 |
+| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1085 | 163 | 2026-12-20 |
+| [openai/jillclimb](https://github.com/openai/jillclimb) | Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots. | `Rust` | 880 | 63 | 2026-12-16 |
+| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | `Rust` | 810 | 57 | 2026-12-20 |
+| [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | `Rust` | 655 | 39 | 2026-12-22 |
+| [tangerineturtle1/Faceship](https://github.com/tangerineturtle1/Faceship) | No description provided. | `Rust` | 639 | 35 | 2026-12-12 |
+| [Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent) | A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, nati… | `Rust` | 574 | 31 | 2026-12-16 |
 
 ---
 *Data source: Official [GitHub REST Search API](https://docs.github.com/en/rest/search/search).*
