@@ -1,25 +1,36 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-23T21:52:25Z",
-  "updated_label": "2026-12-23 21:00 UTC",
-  "content_hash": "e2b02cf41798530d",
+  "updated_at": "2026-12-24T02:21:06Z",
+  "updated_label": "2026-12-24 02:00 UTC",
+  "content_hash": "911dcca1c6a0e518",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 140.1,
-    "max_top_score": 717,
-    "total_comments": 607
+    "avg_top_score": 234.9,
+    "max_top_score": 942,
+    "total_comments": 1633
   },
   "keywords": {
-    "AI": 5,
-    "Rust": 4,
-    "LLM": 2,
+    "AI": 4,
+    "Rust": 3,
     "agent": 1,
-    "inference": 1,
-    "open source": 1
+    "LLM": 1,
+    "open source": 1,
+    "security": 1
   },
   "top": [
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50999769",
+      "domain": "borischerny.com",
+      "by": "carnevalem",
+      "score": 420,
+      "comments": 604,
+      "time": 1797898964
+    },
     {
       "id": 51025885,
       "title": "Shellvetica",
@@ -27,9 +38,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51025885",
       "domain": "eieio.games",
       "by": "samwho",
-      "score": 717,
-      "comments": 110,
+      "score": 942,
+      "comments": 133,
       "time": 1798046028
+    },
+    {
+      "id": 51030873,
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "hn_url": "https://news.ycombinator.com/item?id=51030873",
+      "domain": "micjm.com",
+      "by": "seizethecheese",
+      "score": 226,
+      "comments": 127,
+      "time": 1798070012
+    },
+    {
+      "id": 51030446,
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "hn_url": "https://news.ycombinator.com/item?id=51030446",
+      "domain": "lithowar.com",
+      "by": "anigbrowl",
+      "score": 86,
+      "comments": 47,
+      "time": 1798067410
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "hn_url": "https://news.ycombinator.com/item?id=51030851",
+      "domain": "devin.ai",
+      "by": "gmays",
+      "score": 101,
+      "comments": 35,
+      "time": 1798069867
     },
     {
       "id": 51026332,
@@ -38,20 +82,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "domain": "adriankrebs.ch",
       "by": "hubraumhugo",
-      "score": 247,
-      "comments": 118,
+      "score": 351,
+      "comments": 169,
       "time": 1798048010
     },
     {
-      "id": 50999769,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50999769",
-      "domain": "borischerny.com",
-      "by": "carnevalem",
-      "score": 53,
-      "comments": 41,
-      "time": 1797898964
+      "id": 51029028,
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "hn_url": "https://news.ycombinator.com/item?id=51029028",
+      "domain": "jamanetwork.com",
+      "by": "pavel_lishin",
+      "score": 114,
+      "comments": 67,
+      "time": 1798060695
     },
     {
       "id": 51028154,
@@ -60,20 +104,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028154",
       "domain": "righto.com",
       "by": "hasheddan",
-      "score": 73,
-      "comments": 14,
+      "score": 136,
+      "comments": 34,
       "time": 1798056131
-    },
-    {
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "hn_url": "https://news.ycombinator.com/item?id=51025260",
-      "domain": "vectorware.com",
-      "by": "solaarphunk",
-      "score": 239,
-      "comments": 97,
-      "time": 1798043360
     },
     {
       "id": 51028780,
@@ -82,8 +115,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028780",
       "domain": "pagedout.institute",
       "by": "todsacerdoti",
-      "score": 28,
-      "comments": 1,
+      "score": 145,
+      "comments": 11,
       "time": 1798059450
     },
     {
@@ -93,9 +126,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027707",
       "domain": "news.ycombinator.com",
       "by": "stackghost",
-      "score": 135,
-      "comments": 47,
+      "score": 436,
+      "comments": 180,
       "time": 1798053981
+    },
+    {
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "hn_url": "https://news.ycombinator.com/item?id=51025260",
+      "domain": "vectorware.com",
+      "by": "solaarphunk",
+      "score": 304,
+      "comments": 124,
+      "time": 1798043360
+    },
+    {
+      "id": 51028871,
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "hn_url": "https://news.ycombinator.com/item?id=51028871",
+      "domain": "hippocraticpost.com",
+      "by": "PaulHoule",
+      "score": 72,
+      "comments": 28,
+      "time": 1798059881
     },
     {
       "id": 51028083,
@@ -104,31 +159,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "domain": "e2b.dev",
       "by": "rtam07",
-      "score": 58,
-      "comments": 29,
+      "score": 114,
+      "comments": 61,
       "time": 1798055785
-    },
-    {
-      "id": 51028871,
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "hn_url": "https://news.ycombinator.com/item?id=51028871",
-      "domain": "hippocraticpost.com",
-      "by": "PaulHoule",
-      "score": 12,
-      "comments": 4,
-      "time": 1798059881
-    },
-    {
-      "id": 51022963,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "hn_url": "https://news.ycombinator.com/item?id=51022963",
-      "domain": "github.com",
-      "by": "erfanzar",
-      "score": 282,
-      "comments": 79,
-      "time": 1798033404
     },
     {
       "id": 51028661,
@@ -137,53 +170,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028661",
       "domain": "hexagonmath.org",
       "by": "csheehan10",
-      "score": 16,
-      "comments": 1,
+      "score": 69,
+      "comments": 11,
       "time": 1798058735
     },
     {
-      "id": 51026488,
-      "title": "What happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51026488",
-      "domain": "quin.fyi",
-      "by": "todsacerdoti",
-      "score": 86,
-      "comments": 24,
-      "time": 1798048719
-    },
-    {
-      "id": 51028704,
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "url": "https://news.ycombinator.com/item?id=51028704",
-      "hn_url": "https://news.ycombinator.com/item?id=51028704",
-      "domain": "news.ycombinator.com",
-      "by": "yoda7marinated",
-      "score": 37,
-      "comments": 24,
-      "time": 1798058958
-    },
-    {
-      "id": 51025904,
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=51025904",
-      "domain": "baseten.co",
-      "by": "philipkiely",
-      "score": 86,
-      "comments": 9,
-      "time": 1798046115
-    },
-    {
-      "id": 51027650,
-      "title": "The Technobenedictine Way",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "hn_url": "https://news.ycombinator.com/item?id=51027650",
-      "domain": "longnow.org",
-      "by": "magoghm",
-      "score": 32,
-      "comments": 9,
-      "time": 1798053690
+      "id": 51031398,
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "url": "https://nissestyrelsen.dk/en/index.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51031398",
+      "domain": "nissestyrelsen.dk",
+      "by": "bryanrasmussen",
+      "score": 8,
+      "comments": 2,
+      "time": 1798073446
     }
   ],
   "show": [
@@ -194,20 +194,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "domain": "adriankrebs.ch",
       "by": "hubraumhugo",
-      "score": 247,
-      "comments": 118,
+      "score": 351,
+      "comments": 169,
       "time": 1798048010
     },
     {
-      "id": 51022963,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "hn_url": "https://news.ycombinator.com/item?id=51022963",
-      "domain": "github.com",
-      "by": "erfanzar",
-      "score": 282,
-      "comments": 79,
-      "time": 1798033404
+      "id": 51032088,
+      "title": "Show HN: First Sky – the real sky over where and when you were born",
+      "url": "https://firstsky.siddheshnaik.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51032088",
+      "domain": "firstsky.siddheshnaik.dev",
+      "by": "sidnaik26",
+      "score": 2,
+      "comments": 0,
+      "time": 1798078242
     },
     {
       "id": 51011192,
@@ -216,9 +216,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011192",
       "domain": "github.com",
       "by": "manurueda",
-      "score": 46,
-      "comments": 13,
+      "score": 73,
+      "comments": 24,
       "time": 1797965072
+    },
+    {
+      "id": 51022963,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "hn_url": "https://news.ycombinator.com/item?id=51022963",
+      "domain": "github.com",
+      "by": "erfanzar",
+      "score": 308,
+      "comments": 90,
+      "time": 1798033404
     },
     {
       "id": 51009572,
@@ -227,20 +238,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51009572",
       "domain": "enesunal.github.io",
       "by": "enesunal",
-      "score": 43,
-      "comments": 2,
+      "score": 44,
+      "comments": 3,
       "time": 1797958658
     },
     {
-      "id": 51028540,
-      "title": "Show HN: Say Sans – see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "hn_url": "https://news.ycombinator.com/item?id=51028540",
-      "domain": "adam.am",
-      "by": "adammiribyan",
-      "score": 2,
-      "comments": 0,
-      "time": 1798058069
+      "id": 51030045,
+      "title": "Show HN: Google Custom Search is ending. Here is a free index you can build on",
+      "url": "https://prieco.net/cse",
+      "hn_url": "https://news.ycombinator.com/item?id=51030045",
+      "domain": "prieco.net",
+      "by": "JojoYou",
+      "score": 4,
+      "comments": 1,
+      "time": 1798065474
     },
     {
       "id": 51008513,
@@ -249,8 +260,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008513",
       "domain": "random.earth",
       "by": "kirchhoff",
-      "score": 77,
-      "comments": 24,
+      "score": 81,
+      "comments": 27,
       "time": 1797954787
     },
     {
@@ -260,20 +271,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021826",
       "domain": "karimmaassen.com",
       "by": "karimmaassen",
-      "score": 48,
+      "score": 49,
       "comments": 23,
       "time": 1798027113
-    },
-    {
-      "id": 51028034,
-      "title": "Show HN: Sin - Agentic music editor with musical theory support features",
-      "url": "https://sin-music.netlify.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51028034",
-      "domain": "sin-music.netlify.app",
-      "by": "guiprav",
-      "score": 3,
-      "comments": 5,
-      "time": 1798055601
     },
     {
       "id": 51007158,
@@ -282,20 +282,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51007158",
       "domain": "github.com",
       "by": "zX41ZdbW",
-      "score": 47,
+      "score": 48,
       "comments": 4,
       "time": 1797949501
     },
     {
-      "id": 51004233,
-      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
-      "url": "https://github.com/scottvr/vizbin",
-      "hn_url": "https://news.ycombinator.com/item?id=51004233",
-      "domain": "github.com",
-      "by": "ycombiredd",
-      "score": 32,
-      "comments": 6,
-      "time": 1797933219
+      "id": 51028540,
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "hn_url": "https://news.ycombinator.com/item?id=51028540",
+      "domain": "adam.am",
+      "by": "adammiribyan",
+      "score": 4,
+      "comments": 0,
+      "time": 1798058069
     }
   ],
   "ask": [
@@ -306,9 +306,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027707",
       "domain": "news.ycombinator.com",
       "by": "stackghost",
-      "score": 135,
-      "comments": 47,
+      "score": 436,
+      "comments": 180,
       "time": 1798053981
+    },
+    {
+      "id": 51031812,
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "hn_url": "https://news.ycombinator.com/item?id=51031812",
+      "domain": "news.ycombinator.com",
+      "by": "nojs",
+      "score": 5,
+      "comments": 1,
+      "time": 1798076308
     },
     {
       "id": 51028704,
@@ -317,8 +328,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028704",
       "domain": "news.ycombinator.com",
       "by": "yoda7marinated",
-      "score": 37,
-      "comments": 24,
+      "score": 180,
+      "comments": 206,
       "time": 1798058958
     },
     {
@@ -328,8 +339,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021542",
       "domain": "news.ycombinator.com",
       "by": "SweetSoftPillow",
-      "score": 186,
-      "comments": 116,
+      "score": 201,
+      "comments": 120,
       "time": 1798025379
     },
     {
@@ -339,9 +350,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 1000,
-      "comments": 115,
+      "score": 1009,
+      "comments": 118,
       "time": 1797956161
+    },
+    {
+      "id": 51028412,
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "hn_url": "https://news.ycombinator.com/item?id=51028412",
+      "domain": "news.ycombinator.com",
+      "by": "I_am_tiberius",
+      "score": 29,
+      "comments": 5,
+      "time": 1798057433
+    },
+    {
+      "id": 51031084,
+      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51031084",
+      "hn_url": "https://news.ycombinator.com/item?id=51031084",
+      "domain": "news.ycombinator.com",
+      "by": "debrisontrack",
+      "score": 4,
+      "comments": 3,
+      "time": 1798071409
     },
     {
       "id": 51028081,
@@ -350,20 +383,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028081",
       "domain": "news.ycombinator.com",
       "by": "krishmakochhar",
-      "score": 9,
-      "comments": 4,
+      "score": 29,
+      "comments": 21,
       "time": 1798055765
-    },
-    {
-      "id": 51020354,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "hn_url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "by": "fouc",
-      "score": 505,
-      "comments": 395,
-      "time": 1798016265
     },
     {
       "id": 51002896,
@@ -372,20 +394,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51002896",
       "domain": "news.ycombinator.com",
       "by": "fnoef",
-      "score": 1360,
-      "comments": 543,
+      "score": 1368,
+      "comments": 546,
       "time": 1797924088
-    },
-    {
-      "id": 51025030,
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "hn_url": "https://news.ycombinator.com/item?id=51025030",
-      "domain": "news.ycombinator.com",
-      "by": "ianmatson",
-      "score": 227,
-      "comments": 302,
-      "time": 1798042407
     },
     {
       "id": 51016411,
@@ -394,20 +405,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "by": "brushfoot",
-      "score": 804,
-      "comments": 102,
+      "score": 813,
+      "comments": 106,
       "time": 1797985683
-    },
-    {
-      "id": 51019938,
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "hn_url": "https://news.ycombinator.com/item?id=51019938",
-      "domain": "news.ycombinator.com",
-      "by": "cik",
-      "score": 1562,
-      "comments": 695,
-      "time": 1798013228
     }
   ]
 }
