@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-24 22:00 UTC** (`2026-12-24T22:41:09Z`)
+> Last updated: **2026-12-25 02:00 UTC** (`2026-12-25T02:57:27Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -23,16 +23,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | `C` | 8238 | 264 | 2026-12-12 |
-| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1431 | 132 | 2026-12-14 |
-| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | `Python` | 1166 | 13 | 2026-12-22 |
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1114 | 127 | 2026-12-16 |
-| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1035 | 158 | 2026-12-20 |
-| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader | `PowerShell` | 858 | 96 | 2026-12-13 |
-| [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex… | `Python` | 809 | 88 | 2026-12-12 |
-| [binkljinokef/rea](https://github.com/binkljinokef/rea) | rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Wi… | `Python` | 502 | 12 | 2026-12-18 |
-| [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | `Rust` | 354 | 9 | 2026-12-17 |
-| [Audrey-cn/agent-dispatch](https://github.com/Audrey-cn/agent-dispatch) | Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls… | `TypeScript` | 340 | 3 | 2026-12-12 |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | `C` | 9867 | 341 | 2026-12-12 |
+| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1548 | 143 | 2026-12-14 |
+| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | `Python` | 1173 | 14 | 2026-12-22 |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1147 | 130 | 2026-12-16 |
+| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1095 | 163 | 2026-12-20 |
+| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader | `PowerShell` | 919 | 105 | 2026-12-13 |
+| [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex… | `Python` | 813 | 88 | 2026-12-12 |
+| [bharinosha/espectre](https://github.com/bharinosha/espectre) | espectre — adapted from a trending project | `Python` | 736 | 4 | 2026-12-13 |
+| [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer) | reverse-api-engineer — adapted from a trending project | `Python` | 627 | 14 | 2026-12-14 |
+| [bharinosha/gnm](https://github.com/bharinosha/gnm) | gnm — adapted from a trending project | `Python` | 520 | 8 | 2026-12-15 |
 
 ## Security & Privacy
 
