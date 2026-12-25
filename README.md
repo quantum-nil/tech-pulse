@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-24 23:00 UTC` · **Days Tracked:** `4` · **Total Snapshots:** `31`
+> **Last Refreshed:** `2026-12-25 06:00 UTC` · **Days Tracked:** `5` · **Total Snapshots:** `33`
 
 ## Live Trend Dashboard
 
@@ -17,27 +17,27 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-24 22:00 UTC` | Avg score `224.3` · `2033` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-24 22:00 UTC` | `40` repos · top `32921★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-25 02:00 UTC` | Avg score `453.8` · `3075` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-25 02:00 UTC` | `40` repos · top `32921★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-23 08:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
+**Recent Daily Digests:** [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) — **361 pts**, 134 comments ([HN](https://news.ycombinator.com/item?id=51042083))
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — **712 pts**, 271 comments ([HN](https://news.ycombinator.com/item?id=51027595))
-- [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf) — **52 pts**, 6 comments ([HN](https://news.ycombinator.com/item?id=51043481))
-- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — **423 pts**, 52 comments ([HN](https://news.ycombinator.com/item?id=50991550))
-- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — **364 pts**, 172 comments ([HN](https://news.ycombinator.com/item?id=51039008))
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — **1108 pts**, 384 comments ([HN](https://news.ycombinator.com/item?id=51027595))
+- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — **762 pts**, 102 comments ([HN](https://news.ycombinator.com/item?id=50991550))
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) — **354 pts**, 87 comments ([HN](https://news.ycombinator.com/item?id=51041924))
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) — **162 pts**, 43 comments ([HN](https://news.ycombinator.com/item?id=51043148))
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — **430 pts**, 207 comments ([HN](https://news.ycombinator.com/item?id=51039008))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1071★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
-- **Developer Tools:** [anomalyco/blood](https://github.com/anomalyco/blood) (8238★, `C`) — A stupidly fast language for building anything.
+- **Developer Tools:** [anomalyco/blood](https://github.com/anomalyco/blood) (9867★, `C`) — A stupidly fast language for building anything.
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (32921★, `Rust`) — No description provided.
 
