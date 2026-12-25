@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-25 06:00 UTC` · **Days Tracked:** `5` · **Total Snapshots:** `33`
+> **Last Refreshed:** `2026-12-25 18:00 UTC` · **Days Tracked:** `5` · **Total Snapshots:** `36`
 
 ## Live Trend Dashboard
 
@@ -17,8 +17,8 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-25 02:00 UTC` | Avg score `453.8` · `3075` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-25 02:00 UTC` | `40` repos · top `32921★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-25 17:00 UTC` | Avg score `410.5` · `1834` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-25 10:00 UTC` | `40` repos · top `32921★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-23 08:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
@@ -28,16 +28,16 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — **1108 pts**, 384 comments ([HN](https://news.ycombinator.com/item?id=51027595))
-- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — **762 pts**, 102 comments ([HN](https://news.ycombinator.com/item?id=50991550))
-- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) — **354 pts**, 87 comments ([HN](https://news.ycombinator.com/item?id=51041924))
-- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) — **162 pts**, 43 comments ([HN](https://news.ycombinator.com/item?id=51043148))
-- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — **430 pts**, 207 comments ([HN](https://news.ycombinator.com/item?id=51039008))
+- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) — **233 pts**, 109 comments ([HN](https://news.ycombinator.com/item?id=51050196))
+- [The Grug Brained Developer (2022)](https://grugbrain.dev/) — **357 pts**, 119 comments ([HN](https://news.ycombinator.com/item?id=51049398))
+- [Inference Cooperative is AI under users' control](https://docs.inference.coop/) — **39 pts**, 3 comments ([HN](https://news.ycombinator.com/item?id=51050669))
+- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) — **73 pts**, 53 comments ([HN](https://news.ycombinator.com/item?id=51050528))
+- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) — **156 pts**, 82 comments ([HN](https://news.ycombinator.com/item?id=51048325))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1071★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
-- **Developer Tools:** [anomalyco/blood](https://github.com/anomalyco/blood) (9867★, `C`) — A stupidly fast language for building anything.
+- **Developer Tools:** [anomalyco/blood](https://github.com/anomalyco/blood) (10339★, `C`) — A stupidly fast language for building anything.
 - **Security & Privacy:** [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) (890★, `Python`) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (32921★, `Rust`) — No description provided.
 
