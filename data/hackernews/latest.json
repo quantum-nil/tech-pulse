@@ -1,32 +1,23 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-24T22:41:09Z",
-  "updated_label": "2026-12-24 22:00 UTC",
-  "content_hash": "3b02fba77c2c6f3f",
+  "updated_at": "2026-12-25T02:57:27Z",
+  "updated_label": "2026-12-25 02:00 UTC",
+  "content_hash": "1fd053ccc615cf50",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 224.3,
-    "max_top_score": 712,
-    "total_comments": 2033
+    "avg_top_score": 453.8,
+    "max_top_score": 1348,
+    "total_comments": 3075
   },
   "keywords": {
     "AI": 4,
-    "security": 1
+    "agent": 1,
+    "LLM": 1,
+    "Rust": 1
   },
   "top": [
-    {
-      "id": 51042083,
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "hn_url": "https://news.ycombinator.com/item?id=51042083",
-      "domain": "github.com",
-      "by": "zacalot",
-      "score": 361,
-      "comments": 134,
-      "time": 1798142533
-    },
     {
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
@@ -34,20 +25,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "domain": "semafor.com",
       "by": "jorispeeters",
-      "score": 712,
-      "comments": 271,
+      "score": 1108,
+      "comments": 384,
       "time": 1798053465
-    },
-    {
-      "id": 51043481,
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=51043481",
-      "domain": "rockdesk.io",
-      "by": "AIterQ",
-      "score": 52,
-      "comments": 6,
-      "time": 1798150581
     },
     {
       "id": 50991550,
@@ -56,31 +36,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50991550",
       "domain": "gist.github.com",
       "by": "abalashov",
-      "score": 423,
-      "comments": 52,
+      "score": 762,
+      "comments": 102,
       "time": 1797865191
-    },
-    {
-      "id": 51039008,
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "hn_url": "https://news.ycombinator.com/item?id=51039008",
-      "domain": "jeffgeerling.com",
-      "by": "trollied",
-      "score": 364,
-      "comments": 172,
-      "time": 1798126971
-    },
-    {
-      "id": 51042923,
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51042923",
-      "hn_url": "https://news.ycombinator.com/item?id=51042923",
-      "domain": "news.ycombinator.com",
-      "by": "Thorentis",
-      "score": 84,
-      "comments": 8,
-      "time": 1798147313
     },
     {
       "id": 51041924,
@@ -89,9 +47,64 @@
       "hn_url": "https://news.ycombinator.com/item?id=51041924",
       "domain": "openwall.com",
       "by": "amlweems",
-      "score": 122,
-      "comments": 14,
+      "score": 354,
+      "comments": 87,
       "time": 1798141685
+    },
+    {
+      "id": 51043148,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "hn_url": "https://news.ycombinator.com/item?id=51043148",
+      "domain": "calif.io",
+      "by": "tech234a",
+      "score": 162,
+      "comments": 43,
+      "time": 1798148551
+    },
+    {
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51039008",
+      "domain": "jeffgeerling.com",
+      "by": "trollied",
+      "score": 430,
+      "comments": 207,
+      "time": 1798126971
+    },
+    {
+      "id": 51039205,
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "hn_url": "https://news.ycombinator.com/item?id=51039205",
+      "domain": "news.ycombinator.com",
+      "by": "Bluestein",
+      "score": 923,
+      "comments": 303,
+      "time": 1798127906
+    },
+    {
+      "id": 51036098,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "hn_url": "https://news.ycombinator.com/item?id=51036098",
+      "domain": "reuters.com",
+      "by": "jacquesm",
+      "score": 697,
+      "comments": 1029,
+      "time": 1798111402
+    },
+    {
+      "id": 51030842,
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "hn_url": "https://news.ycombinator.com/item?id=51030842",
+      "domain": "astralcodexten.com",
+      "by": "paulpauper",
+      "score": 193,
+      "comments": 351,
+      "time": 1798069816
     },
     {
       "id": 51042528,
@@ -100,8 +113,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51042528",
       "domain": "arjunbajaj.com",
       "by": "arjunbajaj",
-      "score": 55,
-      "comments": 11,
+      "score": 101,
+      "comments": 15,
       "time": 1798144816
     },
     {
@@ -111,20 +124,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51040075",
       "domain": "nsarchive.gwu.edu",
       "by": "Jimmc414",
-      "score": 148,
-      "comments": 63,
+      "score": 202,
+      "comments": 92,
       "time": 1798131901
-    },
-    {
-      "id": 51036098,
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "hn_url": "https://news.ycombinator.com/item?id=51036098",
-      "domain": "reuters.com",
-      "by": "jacquesm",
-      "score": 588,
-      "comments": 966,
-      "time": 1798111402
     },
     {
       "id": 51028540,
@@ -133,20 +135,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028540",
       "domain": "adam.am",
       "by": "adammiribyan",
-      "score": 127,
-      "comments": 68,
+      "score": 178,
+      "comments": 94,
       "time": 1798058069
-    },
-    {
-      "id": 51030842,
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "hn_url": "https://news.ycombinator.com/item?id=51030842",
-      "domain": "astralcodexten.com",
-      "by": "paulpauper",
-      "score": 116,
-      "comments": 185,
-      "time": 1798069816
     },
     {
       "id": 51028723,
@@ -155,31 +146,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028723",
       "domain": "nytimes.com",
       "by": "toomuchtodo",
-      "score": 94,
-      "comments": 51,
+      "score": 139,
+      "comments": 73,
       "time": 1798059059
     },
     {
-      "id": 51021064,
-      "title": "Cutting files is a broken abstraction",
-      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "hn_url": "https://news.ycombinator.com/item?id=51021064",
-      "domain": "whynothugo.nl",
-      "by": "ankitg12",
-      "score": 32,
-      "comments": 5,
-      "time": 1798021751
+      "id": 51025885,
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "hn_url": "https://news.ycombinator.com/item?id=51025885",
+      "domain": "eieio.games",
+      "by": "samwho",
+      "score": 1348,
+      "comments": 165,
+      "time": 1798046028
     },
     {
-      "id": 51032936,
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "hn_url": "https://news.ycombinator.com/item?id=51032936",
-      "domain": "arstechnica.com",
-      "by": "abixb",
-      "score": 87,
-      "comments": 27,
-      "time": 1798084691
+      "id": 51041097,
+      "title": "An Ode to Header Files (2025)",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51041097",
+      "domain": "blog.reverberate.org",
+      "by": "faresahmed",
+      "score": 112,
+      "comments": 81,
+      "time": 1798137237
+    },
+    {
+      "id": 51023662,
+      "title": "I spent three months investigating Pangram's false positives",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "hn_url": "https://news.ycombinator.com/item?id=51023662",
+      "domain": "xda-developers.com",
+      "by": "ravenical",
+      "score": 98,
+      "comments": 49,
+      "time": 1798036751
     }
   ],
   "show": [
@@ -190,20 +192,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028540",
       "domain": "adam.am",
       "by": "adammiribyan",
-      "score": 127,
-      "comments": 68,
+      "score": 178,
+      "comments": 94,
       "time": 1798058069
-    },
-    {
-      "id": 51035998,
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "hn_url": "https://news.ycombinator.com/item?id=51035998",
-      "domain": "mackgrenfell.com",
-      "by": "mektrik",
-      "score": 189,
-      "comments": 78,
-      "time": 1798110424
     },
     {
       "id": 51034656,
@@ -212,31 +203,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51034656",
       "domain": "wikimile.com",
       "by": "eric_khun",
-      "score": 39,
-      "comments": 17,
+      "score": 52,
+      "comments": 21,
       "time": 1798098677
     },
     {
-      "id": 51037202,
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "url": "https://github.com/guilt/buse",
-      "hn_url": "https://news.ycombinator.com/item?id=51037202",
-      "domain": "github.com",
-      "by": "vkaku",
-      "score": 71,
-      "comments": 35,
-      "time": 1798117965
-    },
-    {
-      "id": 51043034,
-      "title": "Show HN: Speak Cinema teaches cinematographic terms for prompting",
-      "url": "https://speakcinema.interjectedfuture.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51043034",
-      "domain": "speakcinema.interjectedfuture.com",
-      "by": "iamwil",
-      "score": 3,
-      "comments": 0,
-      "time": 1798147934
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "hn_url": "https://news.ycombinator.com/item?id=51035998",
+      "domain": "mackgrenfell.com",
+      "by": "mektrik",
+      "score": 217,
+      "comments": 86,
+      "time": 1798110424
     },
     {
       "id": 51020168,
@@ -245,20 +225,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020168",
       "domain": "pzlgames.com",
       "by": "pompomsheep",
-      "score": 70,
-      "comments": 58,
+      "score": 76,
+      "comments": 59,
       "time": 1798014857
     },
     {
-      "id": 51042958,
-      "title": "Show HN: HimitsuShell – Alternative to Shc",
-      "url": "https://github.com/HimitsuShell/HimitsuShell",
-      "hn_url": "https://news.ycombinator.com/item?id=51042958",
+      "id": 51037202,
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "hn_url": "https://news.ycombinator.com/item?id=51037202",
       "domain": "github.com",
-      "by": "mushstory",
-      "score": 2,
-      "comments": 0,
-      "time": 1798147503
+      "by": "vkaku",
+      "score": 73,
+      "comments": 35,
+      "time": 1798117965
     },
     {
       "id": 51029005,
@@ -267,20 +247,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51029005",
       "domain": "elarisbrowser.com",
       "by": "theoslater",
-      "score": 20,
+      "score": 28,
       "comments": 4,
       "time": 1798060595
-    },
-    {
-      "id": 51042740,
-      "title": "Show HN: I'm hosting a public decision model that you query over DNS",
-      "url": "https://fastdecisions.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=51042740",
-      "domain": "fastdecisions.dev",
-      "by": "costitze",
-      "score": 2,
-      "comments": 0,
-      "time": 1798146145
     },
     {
       "id": 51026332,
@@ -289,23 +258,45 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "domain": "adriankrebs.ch",
       "by": "hubraumhugo",
-      "score": 485,
-      "comments": 238,
+      "score": 487,
+      "comments": 241,
       "time": 1798048010
+    },
+    {
+      "id": 51043969,
+      "title": "Show HN: Subway-CLI A command line tool for the New York City Subway system",
+      "url": "https://github.com/ghaliomar/subway-cli",
+      "hn_url": "https://news.ycombinator.com/item?id=51043969",
+      "domain": "github.com",
+      "by": "ghaliomar",
+      "score": 2,
+      "comments": 1,
+      "time": 1798153689
+    },
+    {
+      "id": 51022963,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "hn_url": "https://news.ycombinator.com/item?id=51022963",
+      "domain": "github.com",
+      "by": "erfanzar",
+      "score": 334,
+      "comments": 108,
+      "time": 1798033404
+    },
+    {
+      "id": 51043034,
+      "title": "Show HN: Speak Cinema teaches cinematographic terms for prompting",
+      "url": "https://speakcinema.interjectedfuture.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51043034",
+      "domain": "speakcinema.interjectedfuture.com",
+      "by": "iamwil",
+      "score": 4,
+      "comments": 0,
+      "time": 1798147934
     }
   ],
   "ask": [
-    {
-      "id": 51042923,
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51042923",
-      "hn_url": "https://news.ycombinator.com/item?id=51042923",
-      "domain": "news.ycombinator.com",
-      "by": "Thorentis",
-      "score": 84,
-      "comments": 8,
-      "time": 1798147313
-    },
     {
       "id": 51039205,
       "title": "Tell HN: Merry Christmas",
@@ -313,8 +304,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51039205",
       "domain": "news.ycombinator.com",
       "by": "Bluestein",
-      "score": 693,
-      "comments": 209,
+      "score": 923,
+      "comments": 303,
       "time": 1798127906
     },
     {
@@ -324,9 +315,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51018893",
       "domain": "news.ycombinator.com",
       "by": "veer5",
-      "score": 32,
-      "comments": 32,
+      "score": 51,
+      "comments": 38,
       "time": 1798004939
+    },
+    {
+      "id": 51045530,
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51045530",
+      "hn_url": "https://news.ycombinator.com/item?id=51045530",
+      "domain": "news.ycombinator.com",
+      "by": "d-cc",
+      "score": 2,
+      "comments": 0,
+      "time": 1798166680
+    },
+    {
+      "id": 51044577,
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51044577",
+      "hn_url": "https://news.ycombinator.com/item?id=51044577",
+      "domain": "news.ycombinator.com",
+      "by": "sarreph",
+      "score": 28,
+      "comments": 3,
+      "time": 1798157916
     },
     {
       "id": 51031812,
@@ -335,8 +348,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51031812",
       "domain": "news.ycombinator.com",
       "by": "nojs",
-      "score": 222,
-      "comments": 139,
+      "score": 225,
+      "comments": 141,
       "time": 1798076308
     },
     {
@@ -346,20 +359,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028704",
       "domain": "news.ycombinator.com",
       "by": "yoda7marinated",
-      "score": 377,
-      "comments": 370,
+      "score": 388,
+      "comments": 384,
       "time": 1798058958
-    },
-    {
-      "id": 51039208,
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "hn_url": "https://news.ycombinator.com/item?id=51039208",
-      "domain": "news.ycombinator.com",
-      "by": "tabs_and_coffee",
-      "score": 118,
-      "comments": 121,
-      "time": 1798127919
     },
     {
       "id": 51008888,
@@ -368,9 +370,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 1042,
+      "score": 1043,
       "comments": 127,
       "time": 1797956161
+    },
+    {
+      "id": 51045045,
+      "title": "Ask HN: Tips to distribute AI agent product",
+      "url": "https://news.ycombinator.com/item?id=51045045",
+      "hn_url": "https://news.ycombinator.com/item?id=51045045",
+      "domain": "news.ycombinator.com",
+      "by": "andreapn",
+      "score": 3,
+      "comments": 3,
+      "time": 1798161950
+    },
+    {
+      "id": 51039208,
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "hn_url": "https://news.ycombinator.com/item?id=51039208",
+      "domain": "news.ycombinator.com",
+      "by": "tabs_and_coffee",
+      "score": 121,
+      "comments": 121,
+      "time": 1798127919
     },
     {
       "id": 51002896,
@@ -379,31 +403,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51002896",
       "domain": "news.ycombinator.com",
       "by": "fnoef",
-      "score": 1390,
+      "score": 1391,
       "comments": 557,
       "time": 1797924088
-    },
-    {
-      "id": 51021542,
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "hn_url": "https://news.ycombinator.com/item?id=51021542",
-      "domain": "news.ycombinator.com",
-      "by": "SweetSoftPillow",
-      "score": 226,
-      "comments": 130,
-      "time": 1798025379
-    },
-    {
-      "id": 51042375,
-      "title": "Ask HN: What AI provider lets you do security work?",
-      "url": "https://news.ycombinator.com/item?id=51042375",
-      "hn_url": "https://news.ycombinator.com/item?id=51042375",
-      "domain": "news.ycombinator.com",
-      "by": "athrowaway3z",
-      "score": 5,
-      "comments": 1,
-      "time": 1798144005
     }
   ]
 }
