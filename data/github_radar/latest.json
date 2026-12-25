@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-25T02:57:27Z",
-  "updated_label": "2026-12-25 02:00 UTC",
+  "updated_at": "2026-12-25T10:06:41Z",
+  "updated_label": "2026-12-25 10:00 UTC",
   "lookback_days": 14,
-  "content_hash": "1e3df9c7ee66146a",
+  "content_hash": "62e43ee39ff52cc2",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -189,9 +189,9 @@
         "url": "https://github.com/anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
         "language": "C",
-        "stars": 9867,
-        "forks": 341,
-        "open_issues": 1944,
+        "stars": 10339,
+        "forks": 358,
+        "open_issues": 2066,
         "created_at": "2026-12-12",
         "topics": [
           "blood",
@@ -206,9 +206,9 @@
         "url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stars": 1548,
-        "forks": 143,
-        "open_issues": 33,
+        "stars": 1591,
+        "forks": 147,
+        "open_issues": 37,
         "created_at": "2026-12-14",
         "topics": [
           "ai-agents",
@@ -216,6 +216,23 @@
           "cli",
           "cross-platform",
           "desktop-app"
+        ]
+      },
+      {
+        "full_name": "xuliang2024/lowb",
+        "url": "https://github.com/xuliang2024/lowb",
+        "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
+        "language": "TypeScript",
+        "stars": 1179,
+        "forks": 135,
+        "open_issues": 4,
+        "created_at": "2026-12-16",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-pricing",
+          "ai-subscription",
+          "api-relay"
         ]
       },
       {
@@ -236,30 +253,13 @@
         ]
       },
       {
-        "full_name": "xuliang2024/lowb",
-        "url": "https://github.com/xuliang2024/lowb",
-        "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
-        "language": "TypeScript",
-        "stars": 1147,
-        "forks": 130,
-        "open_issues": 3,
-        "created_at": "2026-12-16",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "ai-pricing",
-          "ai-subscription",
-          "api-relay"
-        ]
-      },
-      {
         "full_name": "qybaihe/skyphone",
         "url": "https://github.com/qybaihe/skyphone",
         "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
         "language": "Rust",
-        "stars": 1095,
-        "forks": 163,
-        "open_issues": 9,
+        "stars": 1126,
+        "forks": 167,
+        "open_issues": 8,
         "created_at": "2026-12-20",
         "topics": [
           "adb",
@@ -274,9 +274,9 @@
         "url": "https://github.com/crispens/fanqiecli",
         "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
         "language": "PowerShell",
-        "stars": 919,
-        "forks": 105,
-        "open_issues": 1,
+        "stars": 947,
+        "forks": 106,
+        "open_issues": 2,
         "created_at": "2026-12-13",
         "topics": [
           "agent-skill",
