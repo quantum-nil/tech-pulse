@@ -1,24 +1,99 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-25T10:06:40Z",
-  "updated_label": "2026-12-25 10:00 UTC",
-  "content_hash": "09030a4431d0e426",
+  "updated_at": "2026-12-25T17:12:45Z",
+  "updated_label": "2026-12-25 17:00 UTC",
+  "content_hash": "55452cfe17a57a72",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 571.9,
-    "max_top_score": 1562,
-    "total_comments": 3177
+    "avg_top_score": 410.5,
+    "max_top_score": 1830,
+    "total_comments": 1834
   },
   "keywords": {
-    "AI": 3,
-    "Rust": 2,
-    "LLM": 1,
-    "Python": 1,
-    "security": 1
+    "AI": 5,
+    "inference": 1,
+    "LLM": 1
   },
   "top": [
+    {
+      "id": 51050196,
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "hn_url": "https://news.ycombinator.com/item?id=51050196",
+      "domain": "discourse.nixos.org",
+      "by": "aendruk",
+      "score": 233,
+      "comments": 109,
+      "time": 1798210750
+    },
+    {
+      "id": 51049398,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049398",
+      "domain": "grugbrain.dev",
+      "by": "tosh",
+      "score": 357,
+      "comments": 119,
+      "time": 1798205744
+    },
+    {
+      "id": 51050669,
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "domain": "docs.inference.coop",
+      "by": "ntnsndr",
+      "score": 39,
+      "comments": 3,
+      "time": 1798213794
+    },
+    {
+      "id": 51050528,
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "hn_url": "https://news.ycombinator.com/item?id=51050528",
+      "domain": "news.ycombinator.com",
+      "by": "dmitriisn",
+      "score": 73,
+      "comments": 53,
+      "time": 1798212861
+    },
+    {
+      "id": 51048325,
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "hn_url": "https://news.ycombinator.com/item?id=51048325",
+      "domain": "japan.kfc.co.jp",
+      "by": "frostbyte64",
+      "score": 156,
+      "comments": 82,
+      "time": 1798197132
+    },
+    {
+      "id": 51048999,
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "hn_url": "https://news.ycombinator.com/item?id=51048999",
+      "domain": "hol.org",
+      "by": "Michael_Kantor",
+      "score": 69,
+      "comments": 13,
+      "time": 1798203154
+    },
+    {
+      "id": 51048937,
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "hn_url": "https://news.ycombinator.com/item?id=51048937",
+      "domain": "twitter.com",
+      "by": "kyzo",
+      "score": 556,
+      "comments": 211,
+      "time": 1798202718
+    },
     {
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
@@ -26,20 +101,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "domain": "semafor.com",
       "by": "jorispeeters",
-      "score": 1562,
-      "comments": 534,
+      "score": 1830,
+      "comments": 641,
       "time": 1798053465
     },
     {
-      "id": 51046440,
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "hn_url": "https://news.ycombinator.com/item?id=51046440",
-      "domain": "twitter.com",
-      "by": "pr337h4m",
-      "score": 594,
-      "comments": 189,
-      "time": 1798176878
+      "id": 51050983,
+      "title": "Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "hn_url": "https://news.ycombinator.com/item?id=51050983",
+      "domain": "news.ycombinator.com",
+      "by": "hmokiguess",
+      "score": 30,
+      "comments": 14,
+      "time": 1798215703
+    },
+    {
+      "id": 51049880,
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049880",
+      "domain": "crypto.news",
+      "by": "frostbyte64",
+      "score": 136,
+      "comments": 20,
+      "time": 1798208683
+    },
+    {
+      "id": 51050198,
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "hn_url": "https://news.ycombinator.com/item?id=51050198",
+      "domain": "blog.remote-mcp.com",
+      "by": "st_goliath",
+      "score": 46,
+      "comments": 9,
+      "time": 1798210754
+    },
+    {
+      "id": 51049653,
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049653",
+      "domain": "codewithrails.com",
+      "by": "drchiu",
+      "score": 33,
+      "comments": 3,
+      "time": 1798207212
     },
     {
       "id": 50991550,
@@ -48,144 +156,45 @@
       "hn_url": "https://news.ycombinator.com/item?id=50991550",
       "domain": "gist.github.com",
       "by": "abalashov",
-      "score": 1078,
-      "comments": 149,
+      "score": 1335,
+      "comments": 183,
       "time": 1797865191
     },
     {
-      "id": 51045612,
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=51045612",
-      "domain": "nithinbekal.com",
-      "by": "nithinbekal",
-      "score": 162,
-      "comments": 61,
-      "time": 1798167534
+      "id": 51046440,
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "hn_url": "https://news.ycombinator.com/item?id=51046440",
+      "domain": "twitter.com",
+      "by": "pr337h4m",
+      "score": 1240,
+      "comments": 373,
+      "time": 1798176878
     },
     {
-      "id": 51041924,
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "hn_url": "https://news.ycombinator.com/item?id=51041924",
-      "domain": "openwall.com",
-      "by": "amlweems",
-      "score": 545,
-      "comments": 171,
-      "time": 1798141685
-    },
-    {
-      "id": 51043148,
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "hn_url": "https://news.ycombinator.com/item?id=51043148",
-      "domain": "calif.io",
-      "by": "tech234a",
-      "score": 308,
-      "comments": 85,
-      "time": 1798148551
-    },
-    {
-      "id": 51046539,
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51046539",
-      "domain": "meetevenlab.vercel.app",
-      "by": "hn-aarvin",
-      "score": 51,
-      "comments": 10,
-      "time": 1798178070
-    },
-    {
-      "id": 51046821,
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51046821",
-      "domain": "regolith-desktop.com",
-      "by": "kermatt",
-      "score": 36,
-      "comments": 9,
-      "time": 1798181052
-    },
-    {
-      "id": 51039205,
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "hn_url": "https://news.ycombinator.com/item?id=51039205",
-      "domain": "news.ycombinator.com",
-      "by": "Bluestein",
-      "score": 1331,
-      "comments": 401,
-      "time": 1798127906
-    },
-    {
-      "id": 51045551,
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "hn_url": "https://news.ycombinator.com/item?id=51045551",
-      "domain": "status.zerotier.com",
-      "by": "deepspace",
-      "score": 112,
-      "comments": 49,
-      "time": 1798166967
-    },
-    {
-      "id": 51036098,
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "hn_url": "https://news.ycombinator.com/item?id=51036098",
-      "domain": "reuters.com",
-      "by": "jacquesm",
-      "score": 847,
-      "comments": 1083,
-      "time": 1798111402
-    },
-    {
-      "id": 51046929,
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "hn_url": "https://news.ycombinator.com/item?id=51046929",
-      "domain": "ycombinator.com",
-      "by": "OBrien_1107",
-      "score": 1,
-      "comments": 0,
-      "time": 1798182080
-    },
-    {
-      "id": 51039008,
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "hn_url": "https://news.ycombinator.com/item?id=51039008",
-      "domain": "jeffgeerling.com",
-      "by": "trollied",
-      "score": 499,
-      "comments": 230,
-      "time": 1798126971
-    },
-    {
-      "id": 51025885,
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "hn_url": "https://news.ycombinator.com/item?id=51025885",
-      "domain": "eieio.games",
-      "by": "samwho",
-      "score": 1386,
-      "comments": 166,
-      "time": 1798046028
-    },
-    {
-      "id": 51045657,
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "hn_url": "https://news.ycombinator.com/item?id=51045657",
-      "domain": "codon.org.uk",
-      "by": "todsacerdoti",
-      "score": 66,
-      "comments": 40,
-      "time": 1798167917
+      "id": 51049698,
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "hn_url": "https://news.ycombinator.com/item?id=51049698",
+      "domain": "github.com",
+      "by": "vegetable",
+      "score": 24,
+      "comments": 1,
+      "time": 1798207526
     }
   ],
   "show": [
+    {
+      "id": 51049676,
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "hn_url": "https://news.ycombinator.com/item?id=51049676",
+      "domain": "github.com",
+      "by": "cl3m",
+      "score": 32,
+      "comments": 8,
+      "time": 1798207349
+    },
     {
       "id": 51028540,
       "title": "Show HN: Say Sans – see how English sounds",
@@ -193,8 +202,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028540",
       "domain": "adam.am",
       "by": "adammiribyan",
-      "score": 233,
-      "comments": 113,
+      "score": 259,
+      "comments": 137,
       "time": 1798058069
     },
     {
@@ -204,20 +213,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51035998",
       "domain": "mackgrenfell.com",
       "by": "mektrik",
-      "score": 269,
-      "comments": 96,
+      "score": 293,
+      "comments": 99,
       "time": 1798110424
     },
     {
-      "id": 51047293,
-      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-      "url": "https://ravens.run/",
-      "hn_url": "https://news.ycombinator.com/item?id=51047293",
-      "domain": "ravens.run",
-      "by": "damanamathos",
-      "score": 3,
+      "id": 51049927,
+      "title": "Show HN: Canorelle",
+      "url": "https://canorelle.life",
+      "hn_url": "https://news.ycombinator.com/item?id=51049927",
+      "domain": "canorelle.life",
+      "by": "canorelle",
+      "score": 2,
       "comments": 0,
-      "time": 1798186014
+      "time": 1798208969
+    },
+    {
+      "id": 51049757,
+      "title": "Show HN: Fireplace",
+      "url": "https://fireplace.by.dai.studio/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049757",
+      "domain": "fireplace.by.dai.studio",
+      "by": "diverted247",
+      "score": 5,
+      "comments": 1,
+      "time": 1798207836
     },
     {
       "id": 51034656,
@@ -226,9 +246,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51034656",
       "domain": "wikimile.com",
       "by": "eric_khun",
-      "score": 81,
-      "comments": 23,
+      "score": 88,
+      "comments": 26,
       "time": 1798098677
+    },
+    {
+      "id": 51049377,
+      "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+      "url": "https://aprompt.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049377",
+      "domain": "aprompt.org",
+      "by": "aprompt",
+      "score": 3,
+      "comments": 0,
+      "time": 1798205539
+    },
+    {
+      "id": 51048456,
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "hn_url": "https://news.ycombinator.com/item?id=51048456",
+      "domain": "pixelart.studio",
+      "by": "legocoder",
+      "score": 59,
+      "comments": 44,
+      "time": 1798198471
     },
     {
       "id": 51020168,
@@ -237,67 +279,67 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020168",
       "domain": "pzlgames.com",
       "by": "pompomsheep",
-      "score": 82,
-      "comments": 64,
+      "score": 88,
+      "comments": 66,
       "time": 1798014857
     },
     {
-      "id": 51046897,
-      "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
-      "url": "https://github.com/curioswitch/ru-re2",
-      "hn_url": "https://news.ycombinator.com/item?id=51046897",
+      "id": 51048820,
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "url": "https://github.com/syrax90/mobaide",
+      "hn_url": "https://news.ycombinator.com/item?id=51048820",
       "domain": "github.com",
-      "by": "chokoswitch",
+      "by": "syrax90",
       "score": 4,
       "comments": 0,
-      "time": 1798181727
-    },
-    {
-      "id": 51029005,
-      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "url": "https://www.elarisbrowser.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51029005",
-      "domain": "elarisbrowser.com",
-      "by": "theoslater",
-      "score": 38,
-      "comments": 5,
-      "time": 1798060595
-    },
-    {
-      "id": 51037202,
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "url": "https://github.com/guilt/buse",
-      "hn_url": "https://news.ycombinator.com/item?id=51037202",
-      "domain": "github.com",
-      "by": "vkaku",
-      "score": 78,
-      "comments": 37,
-      "time": 1798117965
-    },
-    {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "domain": "adriankrebs.ch",
-      "by": "hubraumhugo",
-      "score": 487,
-      "comments": 241,
-      "time": 1798048010
-    },
-    {
-      "id": 51022963,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "hn_url": "https://news.ycombinator.com/item?id=51022963",
-      "domain": "github.com",
-      "by": "erfanzar",
-      "score": 335,
-      "comments": 108,
-      "time": 1798033404
+      "time": 1798201832
     }
   ],
   "ask": [
+    {
+      "id": 51050528,
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "hn_url": "https://news.ycombinator.com/item?id=51050528",
+      "domain": "news.ycombinator.com",
+      "by": "dmitriisn",
+      "score": 73,
+      "comments": 53,
+      "time": 1798212861
+    },
+    {
+      "id": 51050983,
+      "title": "Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "hn_url": "https://news.ycombinator.com/item?id=51050983",
+      "domain": "news.ycombinator.com",
+      "by": "hmokiguess",
+      "score": 30,
+      "comments": 14,
+      "time": 1798215703
+    },
+    {
+      "id": 51048950,
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "hn_url": "https://news.ycombinator.com/item?id=51048950",
+      "domain": "news.ycombinator.com",
+      "by": "wg0",
+      "score": 86,
+      "comments": 28,
+      "time": 1798202823
+    },
+    {
+      "id": 51050386,
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "hn_url": "https://news.ycombinator.com/item?id=51050386",
+      "domain": "news.ycombinator.com",
+      "by": "fandorin",
+      "score": 19,
+      "comments": 16,
+      "time": 1798211976
+    },
     {
       "id": 51039205,
       "title": "Tell HN: Merry Christmas",
@@ -305,9 +347,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51039205",
       "domain": "news.ycombinator.com",
       "by": "Bluestein",
-      "score": 1331,
-      "comments": 401,
+      "score": 1588,
+      "comments": 449,
       "time": 1798127906
+    },
+    {
+      "id": 51051232,
+      "title": "Ask HN: What would make you participate in an AI-at-home?",
+      "url": "https://news.ycombinator.com/item?id=51051232",
+      "hn_url": "https://news.ycombinator.com/item?id=51051232",
+      "domain": "news.ycombinator.com",
+      "by": "AureliusMA",
+      "score": 4,
+      "comments": 3,
+      "time": 1798217164
     },
     {
       "id": 51018893,
@@ -316,9 +369,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51018893",
       "domain": "news.ycombinator.com",
       "by": "veer5",
-      "score": 69,
-      "comments": 45,
+      "score": 76,
+      "comments": 57,
       "time": 1798004939
+    },
+    {
+      "id": 51050610,
+      "title": "Ask HN: Are you giving agents access to Mac keychain",
+      "url": "https://news.ycombinator.com/item?id=51050610",
+      "hn_url": "https://news.ycombinator.com/item?id=51050610",
+      "domain": "news.ycombinator.com",
+      "by": "motoboi",
+      "score": 2,
+      "comments": 2,
+      "time": 1798213458
     },
     {
       "id": 51044577,
@@ -327,31 +391,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51044577",
       "domain": "news.ycombinator.com",
       "by": "sarreph",
-      "score": 56,
-      "comments": 3,
+      "score": 75,
+      "comments": 7,
       "time": 1798157916
-    },
-    {
-      "id": 51031812,
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "hn_url": "https://news.ycombinator.com/item?id=51031812",
-      "domain": "news.ycombinator.com",
-      "by": "nojs",
-      "score": 235,
-      "comments": 155,
-      "time": 1798076308
-    },
-    {
-      "id": 51028704,
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "url": "https://news.ycombinator.com/item?id=51028704",
-      "hn_url": "https://news.ycombinator.com/item?id=51028704",
-      "domain": "news.ycombinator.com",
-      "by": "yoda7marinated",
-      "score": 402,
-      "comments": 390,
-      "time": 1798058958
     },
     {
       "id": 51008888,
@@ -360,53 +402,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008888",
       "domain": "news.ycombinator.com",
       "by": "surprisetalk",
-      "score": 1045,
-      "comments": 127,
+      "score": 1050,
+      "comments": 128,
       "time": 1797956161
-    },
-    {
-      "id": 51002896,
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "hn_url": "https://news.ycombinator.com/item?id=51002896",
-      "domain": "news.ycombinator.com",
-      "by": "fnoef",
-      "score": 1401,
-      "comments": 558,
-      "time": 1797924088
-    },
-    {
-      "id": 51046492,
-      "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
-      "url": "https://news.ycombinator.com/item?id=51046492",
-      "hn_url": "https://news.ycombinator.com/item?id=51046492",
-      "domain": "news.ycombinator.com",
-      "by": "enigmous_hippo",
-      "score": 6,
-      "comments": 0,
-      "time": 1798177537
-    },
-    {
-      "id": 51044812,
-      "title": "Ask HN: Why is everyone suddenly building a web browser?",
-      "url": "https://news.ycombinator.com/item?id=51044812",
-      "hn_url": "https://news.ycombinator.com/item?id=51044812",
-      "domain": "news.ycombinator.com",
-      "by": "s_u_d_o",
-      "score": 8,
-      "comments": 17,
-      "time": 1798159844
-    },
-    {
-      "id": 51021542,
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "hn_url": "https://news.ycombinator.com/item?id=51021542",
-      "domain": "news.ycombinator.com",
-      "by": "SweetSoftPillow",
-      "score": 228,
-      "comments": 132,
-      "time": 1798025379
     }
   ]
 }

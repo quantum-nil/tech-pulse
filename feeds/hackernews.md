@@ -1,59 +1,59 @@
 # Hacker News Pulse
 
-> Last updated: **2026-12-25 10:00 UTC** (`2026-12-25T10:06:40Z`)
+> Last updated: **2026-12-25 17:00 UTC** (`2026-12-25T17:12:45Z`)
 
-- **Top Stories:** 15 | **Avg Score:** 571.9 | **Max Score:** 1562 | **Total Comments:** 3177
-- **Trending Keywords:** `AI` (3), `Rust` (2), `LLM` (1), `Python` (1), `security` (1)
+- **Top Stories:** 15 | **Avg Score:** 410.5 | **Max Score:** 1830 | **Total Comments:** 1834
+- **Trending Keywords:** `AI` (5), `inference` (1), `LLM` (1)
 
 ## Top Stories
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) ([HN](https://news.ycombinator.com/item?id=51027595)) | `semafor.com` | 1562 | 534 |
-| 2 | [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) ([HN](https://news.ycombinator.com/item?id=51046440)) | `twitter.com` | 594 | 189 |
-| 3 | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) ([HN](https://news.ycombinator.com/item?id=50991550)) | `gist.github.com` | 1078 | 149 |
-| 4 | [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) ([HN](https://news.ycombinator.com/item?id=51045612)) | `nithinbekal.com` | 162 | 61 |
-| 5 | [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) ([HN](https://news.ycombinator.com/item?id=51041924)) | `openwall.com` | 545 | 171 |
-| 6 | [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) ([HN](https://news.ycombinator.com/item?id=51043148)) | `calif.io` | 308 | 85 |
-| 7 | [Evenlab, a new color space](https://meetevenlab.vercel.app/) ([HN](https://news.ycombinator.com/item?id=51046539)) | `meetevenlab.vercel.app` | 51 | 10 |
-| 8 | [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/) ([HN](https://news.ycombinator.com/item?id=51046821)) | `regolith-desktop.com` | 36 | 9 |
-| 9 | [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) ([HN](https://news.ycombinator.com/item?id=51039205)) | `news.ycombinator.com` | 1331 | 401 |
-| 10 | [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) ([HN](https://news.ycombinator.com/item?id=51045551)) | `status.zerotier.com` | 112 | 49 |
-| 11 | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) ([HN](https://news.ycombinator.com/item?id=51036098)) | `reuters.com` | 847 | 1083 |
-| 12 | [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure) ([HN](https://news.ycombinator.com/item?id=51046929)) | `ycombinator.com` | 1 | 0 |
-| 13 | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) ([HN](https://news.ycombinator.com/item?id=51039008)) | `jeffgeerling.com` | 499 | 230 |
-| 14 | [Shellvetica](https://eieio.games/shellvetica/) ([HN](https://news.ycombinator.com/item?id=51025885)) | `eieio.games` | 1386 | 166 |
-| 15 | [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/) ([HN](https://news.ycombinator.com/item?id=51045657)) | `codon.org.uk` | 66 | 40 |
+| 1 | [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) ([HN](https://news.ycombinator.com/item?id=51050196)) | `discourse.nixos.org` | 233 | 109 |
+| 2 | [The Grug Brained Developer (2022)](https://grugbrain.dev/) ([HN](https://news.ycombinator.com/item?id=51049398)) | `grugbrain.dev` | 357 | 119 |
+| 3 | [Inference Cooperative is AI under users' control](https://docs.inference.coop/) ([HN](https://news.ycombinator.com/item?id=51050669)) | `docs.inference.coop` | 39 | 3 |
+| 4 | [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) ([HN](https://news.ycombinator.com/item?id=51050528)) | `news.ycombinator.com` | 73 | 53 |
+| 5 | [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) ([HN](https://news.ycombinator.com/item?id=51048325)) | `japan.kfc.co.jp` | 156 | 82 |
+| 6 | [France suspends online fine payments after ANSSI confirms compromise](https://hol.org/blog/france-antai-amendes-fine-payment-suspended) ([HN](https://news.ycombinator.com/item?id=51048999)) | `hol.org` | 69 | 13 |
+| 7 | [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847) ([HN](https://news.ycombinator.com/item?id=51048937)) | `twitter.com` | 556 | 211 |
+| 8 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) ([HN](https://news.ycombinator.com/item?id=51027595)) | `semafor.com` | 1830 | 641 |
+| 9 | [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983) ([HN](https://news.ycombinator.com/item?id=51050983)) | `news.ycombinator.com` | 30 | 14 |
+| 10 | [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/) ([HN](https://news.ycombinator.com/item?id=51049880)) | `crypto.news` | 136 | 20 |
+| 11 | [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) ([HN](https://news.ycombinator.com/item?id=51050198)) | `blog.remote-mcp.com` | 46 | 9 |
+| 12 | [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/) ([HN](https://news.ycombinator.com/item?id=51049653)) | `codewithrails.com` | 33 | 3 |
+| 13 | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) ([HN](https://news.ycombinator.com/item?id=50991550)) | `gist.github.com` | 1335 | 183 |
+| 14 | [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) ([HN](https://news.ycombinator.com/item?id=51046440)) | `twitter.com` | 1240 | 373 |
+| 15 | [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0) ([HN](https://news.ycombinator.com/item?id=51049698)) | `github.com` | 24 | 1 |
 
 ## Show HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) ([HN](https://news.ycombinator.com/item?id=51028540)) | `adam.am` | 233 | 113 |
-| 2 | [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall) ([HN](https://news.ycombinator.com/item?id=51035998)) | `mackgrenfell.com` | 269 | 96 |
-| 3 | [Show HN: Ravens - Start a task in one AI, pick it up in another](https://ravens.run/) ([HN](https://news.ycombinator.com/item?id=51047293)) | `ravens.run` | 3 | 0 |
-| 4 | [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/) ([HN](https://news.ycombinator.com/item?id=51034656)) | `wikimile.com` | 81 | 23 |
-| 5 | [Show HN: Rarewords – How rare is your voacbulary?](https://pzlgames.com/games/rarewords/) ([HN](https://news.ycombinator.com/item?id=51020168)) | `pzlgames.com` | 82 | 64 |
-| 6 | [Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++](https://github.com/curioswitch/ru-re2) ([HN](https://news.ycombinator.com/item?id=51046897)) | `github.com` | 4 | 0 |
-| 7 | [Show HN: Elaris – A UX focused browser powered by Ladybird](https://www.elarisbrowser.com/) ([HN](https://news.ycombinator.com/item?id=51029005)) | `elarisbrowser.com` | 38 | 5 |
-| 8 | [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse) ([HN](https://news.ycombinator.com/item?id=51037202)) | `github.com` | 78 | 37 |
-| 9 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) ([HN](https://news.ycombinator.com/item?id=51026332)) | `adriankrebs.ch` | 487 | 241 |
-| 10 | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) ([HN](https://news.ycombinator.com/item?id=51022963)) | `github.com` | 335 | 108 |
+| 1 | [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native) ([HN](https://news.ycombinator.com/item?id=51049676)) | `github.com` | 32 | 8 |
+| 2 | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) ([HN](https://news.ycombinator.com/item?id=51028540)) | `adam.am` | 259 | 137 |
+| 3 | [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall) ([HN](https://news.ycombinator.com/item?id=51035998)) | `mackgrenfell.com` | 293 | 99 |
+| 4 | [Show HN: Canorelle](https://canorelle.life) ([HN](https://news.ycombinator.com/item?id=51049927)) | `canorelle.life` | 2 | 0 |
+| 5 | [Show HN: Fireplace](https://fireplace.by.dai.studio/) ([HN](https://news.ycombinator.com/item?id=51049757)) | `fireplace.by.dai.studio` | 5 | 1 |
+| 6 | [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/) ([HN](https://news.ycombinator.com/item?id=51034656)) | `wikimile.com` | 88 | 26 |
+| 7 | [Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT](https://aprompt.org/) ([HN](https://news.ycombinator.com/item?id=51049377)) | `aprompt.org` | 3 | 0 |
+| 8 | [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/) ([HN](https://news.ycombinator.com/item?id=51048456)) | `pixelart.studio` | 59 | 44 |
+| 9 | [Show HN: Rarewords – How rare is your voacbulary?](https://pzlgames.com/games/rarewords/) ([HN](https://news.ycombinator.com/item?id=51020168)) | `pzlgames.com` | 88 | 66 |
+| 10 | [Show HN: Mobaide – Use coding agents on all your computers without SSH](https://github.com/syrax90/mobaide) ([HN](https://news.ycombinator.com/item?id=51048820)) | `github.com` | 4 | 0 |
 
 ## Ask HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) ([HN](https://news.ycombinator.com/item?id=51039205)) | `news.ycombinator.com` | 1331 | 401 |
-| 2 | [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893) ([HN](https://news.ycombinator.com/item?id=51018893)) | `news.ycombinator.com` | 69 | 45 |
-| 3 | [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51044577) ([HN](https://news.ycombinator.com/item?id=51044577)) | `news.ycombinator.com` | 56 | 3 |
-| 4 | [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812) ([HN](https://news.ycombinator.com/item?id=51031812)) | `news.ycombinator.com` | 235 | 155 |
-| 5 | [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704) ([HN](https://news.ycombinator.com/item?id=51028704)) | `news.ycombinator.com` | 402 | 390 |
-| 6 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 1045 | 127 |
-| 7 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) ([HN](https://news.ycombinator.com/item?id=51002896)) | `news.ycombinator.com` | 1401 | 558 |
-| 8 | [Ask HN: How on Earth do you begin to study for staff interviews?](https://news.ycombinator.com/item?id=51046492) ([HN](https://news.ycombinator.com/item?id=51046492)) | `news.ycombinator.com` | 6 | 0 |
-| 9 | [Ask HN: Why is everyone suddenly building a web browser?](https://news.ycombinator.com/item?id=51044812) ([HN](https://news.ycombinator.com/item?id=51044812)) | `news.ycombinator.com` | 8 | 17 |
-| 10 | [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) ([HN](https://news.ycombinator.com/item?id=51021542)) | `news.ycombinator.com` | 228 | 132 |
+| 1 | [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) ([HN](https://news.ycombinator.com/item?id=51050528)) | `news.ycombinator.com` | 73 | 53 |
+| 2 | [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983) ([HN](https://news.ycombinator.com/item?id=51050983)) | `news.ycombinator.com` | 30 | 14 |
+| 3 | [Tell HN: Bitbucket deleted my years old repositories without warning](https://news.ycombinator.com/item?id=51048950) ([HN](https://news.ycombinator.com/item?id=51048950)) | `news.ycombinator.com` | 86 | 28 |
+| 4 | [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386) ([HN](https://news.ycombinator.com/item?id=51050386)) | `news.ycombinator.com` | 19 | 16 |
+| 5 | [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) ([HN](https://news.ycombinator.com/item?id=51039205)) | `news.ycombinator.com` | 1588 | 449 |
+| 6 | [Ask HN: What would make you participate in an AI-at-home?](https://news.ycombinator.com/item?id=51051232) ([HN](https://news.ycombinator.com/item?id=51051232)) | `news.ycombinator.com` | 4 | 3 |
+| 7 | [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893) ([HN](https://news.ycombinator.com/item?id=51018893)) | `news.ycombinator.com` | 76 | 57 |
+| 8 | [Ask HN: Are you giving agents access to Mac keychain](https://news.ycombinator.com/item?id=51050610) ([HN](https://news.ycombinator.com/item?id=51050610)) | `news.ycombinator.com` | 2 | 2 |
+| 9 | [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51044577) ([HN](https://news.ycombinator.com/item?id=51044577)) | `news.ycombinator.com` | 75 | 7 |
+| 10 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) ([HN](https://news.ycombinator.com/item?id=51008888)) | `news.ycombinator.com` | 1050 | 128 |
 
 ---
 *Data source: Official [Hacker News API](https://github.com/HackerNews/API).*
