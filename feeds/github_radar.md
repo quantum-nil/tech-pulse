@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-25 22:00 UTC** (`2026-12-25T22:40:07Z`)
+> Last updated: **2026-12-26 02:00 UTC** (`2026-12-26T02:50:42Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -23,16 +23,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | `C` | 10339 | 358 | 2026-12-12 |
-| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1591 | 147 | 2026-12-14 |
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1179 | 135 | 2026-12-16 |
-| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | `Python` | 1173 | 14 | 2026-12-22 |
-| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1126 | 167 | 2026-12-20 |
-| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader | `PowerShell` | 947 | 106 | 2026-12-13 |
-| [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex… | `Python` | 813 | 88 | 2026-12-12 |
+| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1679 | 157 | 2026-12-14 |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1208 | 139 | 2026-12-16 |
+| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | `Python` | 1177 | 14 | 2026-12-22 |
+| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1160 | 176 | 2026-12-20 |
+| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader | `PowerShell` | 966 | 108 | 2026-12-13 |
 | [bharinosha/espectre](https://github.com/bharinosha/espectre) | espectre — adapted from a trending project | `Python` | 736 | 4 | 2026-12-13 |
-| [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer) | reverse-api-engineer — adapted from a trending project | `Python` | 627 | 14 | 2026-12-14 |
-| [bharinosha/gnm](https://github.com/bharinosha/gnm) | gnm — adapted from a trending project | `Python` | 520 | 8 | 2026-12-15 |
+| [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer) | reverse-api-engineer — adapted from a trending project | `Python` | 690 | 17 | 2026-12-14 |
+| [bharinosha/gnm](https://github.com/bharinosha/gnm) | gnm — adapted from a trending project | `Python` | 573 | 8 | 2026-12-15 |
+| [binkljinokef/strix](https://github.com/binkljinokef/strix) | strix — adapted from a trending project | `Python` | 558 | 12 | 2026-12-18 |
+| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `Python` | 541 | 11 | 2026-12-18 |
 
 ## Security & Privacy
 
