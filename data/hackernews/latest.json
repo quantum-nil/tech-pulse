@@ -1,24 +1,99 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-26T09:38:20Z",
-  "updated_label": "2026-12-26 09:00 UTC",
-  "content_hash": "90d64c0ddc74fcb6",
+  "updated_at": "2026-12-26T16:09:57Z",
+  "updated_label": "2026-12-26 16:00 UTC",
+  "content_hash": "872b9d9d7fb4ed54",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 261.2,
-    "max_top_score": 1088,
-    "total_comments": 2070
+    "avg_top_score": 243.5,
+    "max_top_score": 1305,
+    "total_comments": 2481
   },
   "keywords": {
-    "agent": 1,
-    "compiler": 1,
-    "inference": 1,
-    "LLM": 1,
+    "AI": 2,
+    "Rust": 1,
     "security": 1
   },
   "top": [
+    {
+      "id": 51062125,
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "hn_url": "https://news.ycombinator.com/item?id=51062125",
+      "domain": "github.com",
+      "by": "Bluestein",
+      "score": 61,
+      "comments": 24,
+      "time": 1798298970
+    },
+    {
+      "id": 51061402,
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51061402",
+      "domain": "status.gem.com",
+      "by": "jequals5",
+      "score": 43,
+      "comments": 31,
+      "time": 1798295287
+    },
+    {
+      "id": 51060641,
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "hn_url": "https://news.ycombinator.com/item?id=51060641",
+      "domain": "namios.dev",
+      "by": "kunnbb",
+      "score": 162,
+      "comments": 83,
+      "time": 1798290490
+    },
+    {
+      "id": 51061881,
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn_url": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com",
+      "by": "thelamer",
+      "score": 46,
+      "comments": 27,
+      "time": 1798297846
+    },
+    {
+      "id": 51062008,
+      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "hn_url": "https://news.ycombinator.com/item?id=51062008",
+      "domain": "futurism.com",
+      "by": "_tk_",
+      "score": 78,
+      "comments": 35,
+      "time": 1798298423
+    },
+    {
+      "id": 51059526,
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "hn_url": "https://news.ycombinator.com/item?id=51059526",
+      "domain": "github.com",
+      "by": "tuct",
+      "score": 167,
+      "comments": 45,
+      "time": 1798280778
+    },
+    {
+      "id": 51062162,
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "hn_url": "https://news.ycombinator.com/item?id=51062162",
+      "domain": "reddit.com",
+      "by": "Betelbuddy",
+      "score": 42,
+      "comments": 7,
+      "time": 1798299182
+    },
     {
       "id": 51052051,
       "title": "Freenet 1.0",
@@ -26,31 +101,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51052051",
       "domain": "freenet.org",
       "by": "theanonymousone",
-      "score": 1088,
-      "comments": 364,
+      "score": 1305,
+      "comments": 469,
       "time": 1798221716
     },
     {
-      "id": 51053147,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "hn_url": "https://news.ycombinator.com/item?id=51053147",
-      "domain": "news.ycombinator.com",
-      "by": "floweronthehill",
-      "score": 403,
-      "comments": 633,
-      "time": 1798228400
-    },
-    {
-      "id": 51058031,
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "hn_url": "https://news.ycombinator.com/item?id=51058031",
-      "domain": "science.org",
-      "by": "surprisetalk",
-      "score": 31,
-      "comments": 14,
-      "time": 1798266069
+      "id": 51061295,
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "hn_url": "https://news.ycombinator.com/item?id=51061295",
+      "domain": "tomshardware.com",
+      "by": "Brajeshwar",
+      "score": 61,
+      "comments": 15,
+      "time": 1798294742
     },
     {
       "id": 51054158,
@@ -59,9 +123,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51054158",
       "domain": "highcaffeinecontent.com",
       "by": "czottmann",
-      "score": 405,
-      "comments": 334,
+      "score": 765,
+      "comments": 643,
       "time": 1798234197
+    },
+    {
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "hn_url": "https://news.ycombinator.com/item?id=51053147",
+      "domain": "news.ycombinator.com",
+      "by": "floweronthehill",
+      "score": 539,
+      "comments": 778,
+      "time": 1798228400
+    },
+    {
+      "id": 51060623,
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "hn_url": "https://news.ycombinator.com/item?id=51060623",
+      "domain": "twitter.com",
+      "by": "paulnpace",
+      "score": 205,
+      "comments": 188,
+      "time": 1798290359
     },
     {
       "id": 51058181,
@@ -70,122 +156,122 @@
       "hn_url": "https://news.ycombinator.com/item?id=51058181",
       "domain": "datatracker.ietf.org",
       "by": "doodlesdev",
-      "score": 22,
-      "comments": 12,
+      "score": 130,
+      "comments": 78,
       "time": 1798267772
     },
     {
-      "id": 51055742,
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "hn_url": "https://news.ycombinator.com/item?id=51055742",
-      "domain": "asminternational.org",
-      "by": "rbanffy",
-      "score": 78,
-      "comments": 52,
-      "time": 1798245554
-    },
-    {
-      "id": 51058093,
-      "title": "Bookworm is a 3D PDF reader",
-      "url": "https://github.com/resarytrew/bookworm",
-      "hn_url": "https://news.ycombinator.com/item?id=51058093",
-      "domain": "github.com",
-      "by": "resarytrew",
-      "score": 16,
+      "id": 51060154,
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers",
+      "hn_url": "https://news.ycombinator.com/item?id=51060154",
+      "domain": "9mothers.com",
+      "by": "ukd1",
+      "score": 1,
       "comments": 0,
-      "time": 1798266735
+      "time": 1798286409
     },
     {
-      "id": 51050669,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "hn_url": "https://news.ycombinator.com/item?id=51050669",
-      "domain": "docs.inference.coop",
-      "by": "ntnsndr",
-      "score": 368,
-      "comments": 122,
-      "time": 1798213794
-    },
-    {
-      "id": 51052363,
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "hn_url": "https://news.ycombinator.com/item?id=51052363",
-      "domain": "washingtonpost.com",
-      "by": "tosh",
-      "score": 178,
-      "comments": 21,
-      "time": 1798223539
-    },
-    {
-      "id": 51056331,
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "hn_url": "https://news.ycombinator.com/item?id=51056331",
-      "domain": "eevblog.com",
-      "by": "drozd",
-      "score": 52,
-      "comments": 3,
-      "time": 1798249994
-    },
-    {
-      "id": 51046184,
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "hn_url": "https://news.ycombinator.com/item?id=51046184",
-      "domain": "thelibre.news",
-      "by": "luyu_wu",
-      "score": 197,
-      "comments": 102,
-      "time": 1798173501
-    },
-    {
-      "id": 51053511,
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "hn_url": "https://news.ycombinator.com/item?id=51053511",
-      "domain": "github.com",
-      "by": "aiNohY6g",
-      "score": 175,
-      "comments": 94,
-      "time": 1798230419
-    },
-    {
-      "id": 51049398,
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=51049398",
-      "domain": "grugbrain.dev",
-      "by": "tosh",
-      "score": 661,
-      "comments": 205,
-      "time": 1798205744
-    },
-    {
-      "id": 51053272,
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=51053272",
-      "domain": "mpov.timmorgan.org",
-      "by": "azhenley",
-      "score": 148,
-      "comments": 85,
-      "time": 1798229139
-    },
-    {
-      "id": 51054657,
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "hn_url": "https://news.ycombinator.com/item?id=51054657",
-      "domain": "spectrum.ieee.org",
-      "by": "sohkamyung",
-      "score": 96,
-      "comments": 29,
-      "time": 1798238047
+      "id": 51061126,
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "hn_url": "https://news.ycombinator.com/item?id=51061126",
+      "domain": "news.ycombinator.com",
+      "by": "ilumanty",
+      "score": 48,
+      "comments": 58,
+      "time": 1798293894
     }
   ],
   "show": [
+    {
+      "id": 51059526,
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "hn_url": "https://news.ycombinator.com/item?id=51059526",
+      "domain": "github.com",
+      "by": "tuct",
+      "score": 167,
+      "comments": 45,
+      "time": 1798280778
+    },
+    {
+      "id": 51061879,
+      "title": "Show HN: Moshammer – FOSS Mosh and SSH Client for iOS",
+      "url": "https://github.com/grlbrwrg/moshammer",
+      "hn_url": "https://news.ycombinator.com/item?id=51061879",
+      "domain": "github.com",
+      "by": "wrothenberger",
+      "score": 2,
+      "comments": 0,
+      "time": 1798297803
+    },
+    {
+      "id": 51061624,
+      "title": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
+      "url": "https://github.com/lodge-data/lodge",
+      "hn_url": "https://news.ycombinator.com/item?id=51061624",
+      "domain": "github.com",
+      "by": "047mark",
+      "score": 6,
+      "comments": 2,
+      "time": 1798296503
+    },
+    {
+      "id": 51061491,
+      "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+      "url": "https://news.ycombinator.com/item?id=51061491",
+      "hn_url": "https://news.ycombinator.com/item?id=51061491",
+      "domain": "news.ycombinator.com",
+      "by": "bitilia",
+      "score": 3,
+      "comments": 0,
+      "time": 1798295782
+    },
+    {
+      "id": 51061284,
+      "title": "Show HN: Last Page",
+      "url": "https://last-page-game.vercel.app",
+      "hn_url": "https://news.ycombinator.com/item?id=51061284",
+      "domain": "last-page-game.vercel.app",
+      "by": "Obi-",
+      "score": 3,
+      "comments": 0,
+      "time": 1798294695
+    },
+    {
+      "id": 51061019,
+      "title": "Show HN: Parallel grep, cat and stats for rotated gzip and plain logs, in Rust",
+      "url": "https://github.com/kanutocd/pipelane-tools",
+      "hn_url": "https://news.ycombinator.com/item?id=51061019",
+      "domain": "github.com",
+      "by": "kanutocd",
+      "score": 3,
+      "comments": 1,
+      "time": 1798293233
+    },
+    {
+      "id": 51060807,
+      "title": "Show HN: KidPrompt – Kids describe a game in plain English, play in seconds",
+      "url": "https://kidprompt.ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=51060807",
+      "domain": "kidprompt.ai",
+      "by": "incontext",
+      "score": 2,
+      "comments": 0,
+      "time": 1798291598
+    },
+    {
+      "id": 51060530,
+      "title": "Show HN: Hammer Time – De-stress by breaking glassware",
+      "url": "https://muv.io/hammer",
+      "hn_url": "https://news.ycombinator.com/item?id=51060530",
+      "domain": "muv.io",
+      "by": "fivesigma",
+      "score": 4,
+      "comments": 2,
+      "time": 1798289666
+    },
     {
       "id": 51051890,
       "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
@@ -193,20 +279,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051890",
       "domain": "github.com",
       "by": "johnnysilicio",
-      "score": 79,
-      "comments": 10,
+      "score": 85,
+      "comments": 13,
       "time": 1798220898
-    },
-    {
-      "id": 51058513,
-      "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
-      "url": "https://github.com/sim-museum/serious-games-week",
-      "hn_url": "https://news.ycombinator.com/item?id=51058513",
-      "domain": "github.com",
-      "by": "fifteenth",
-      "score": 3,
-      "comments": 0,
-      "time": 1798270655
     },
     {
       "id": 51051252,
@@ -215,89 +290,23 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051252",
       "domain": "rejigged.app",
       "by": "watersb1323",
-      "score": 81,
+      "score": 86,
       "comments": 23,
       "time": 1798217368
-    },
-    {
-      "id": 51058083,
-      "title": "Show HN: Minesweeper on a Torus",
-      "url": "https://pj-corridor.net/side-six/torus-minesweeper.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51058083",
-      "domain": "pj-corridor.net",
-      "by": "pj-corridor",
-      "score": 2,
-      "comments": 1,
-      "time": 1798266656
-    },
-    {
-      "id": 51057430,
-      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
-      "url": "https://github.com/frizzoot/Scuro",
-      "hn_url": "https://news.ycombinator.com/item?id=51057430",
-      "domain": "github.com",
-      "by": "frizzx",
-      "score": 4,
-      "comments": 0,
-      "time": 1798259529
-    },
-    {
-      "id": 51058025,
-      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
-      "url": "https://github.com/dhruvil-codes/airgap",
-      "hn_url": "https://news.ycombinator.com/item?id=51058025",
-      "domain": "github.com",
-      "by": "bydhruvil",
-      "score": 3,
-      "comments": 0,
-      "time": 1798266039
-    },
-    {
-      "id": 51057166,
-      "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
-      "url": "https://github.com/ajensenwaud/sparkish",
-      "hn_url": "https://news.ycombinator.com/item?id=51057166",
-      "domain": "github.com",
-      "by": "hestefisk",
-      "score": 4,
-      "comments": 1,
-      "time": 1798256933
-    },
-    {
-      "id": 51050915,
-      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-      "url": "https://github.com/cr0sh/leo-public",
-      "hn_url": "https://news.ycombinator.com/item?id=51050915",
-      "domain": "github.com",
-      "by": "namjh",
-      "score": 38,
-      "comments": 8,
-      "time": 1798215317
-    },
-    {
-      "id": 51048456,
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "hn_url": "https://news.ycombinator.com/item?id=51048456",
-      "domain": "pixelart.studio",
-      "by": "legocoder",
-      "score": 87,
-      "comments": 55,
-      "time": 1798198471
-    },
-    {
-      "id": 51051509,
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "url": "https://github.com/ErikHellman/kiri/",
-      "hn_url": "https://news.ycombinator.com/item?id=51051509",
-      "domain": "github.com",
-      "by": "ehellman",
-      "score": 59,
-      "comments": 53,
-      "time": 1798218956
     }
   ],
   "ask": [
+    {
+      "id": 51061881,
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn_url": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com",
+      "by": "thelamer",
+      "score": 46,
+      "comments": 27,
+      "time": 1798297846
+    },
     {
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
@@ -305,9 +314,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053147",
       "domain": "news.ycombinator.com",
       "by": "floweronthehill",
-      "score": 403,
-      "comments": 633,
+      "score": 539,
+      "comments": 778,
       "time": 1798228400
+    },
+    {
+      "id": 51061126,
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "hn_url": "https://news.ycombinator.com/item?id=51061126",
+      "domain": "news.ycombinator.com",
+      "by": "ilumanty",
+      "score": 48,
+      "comments": 58,
+      "time": 1798293894
     },
     {
       "id": 51050528,
@@ -316,9 +336,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050528",
       "domain": "news.ycombinator.com",
       "by": "dmitriisn",
-      "score": 308,
-      "comments": 210,
+      "score": 336,
+      "comments": 227,
       "time": 1798212861
+    },
+    {
+      "id": 51062079,
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "hn_url": "https://news.ycombinator.com/item?id=51062079",
+      "domain": "news.ycombinator.com",
+      "by": "cornfieldlabs",
+      "score": 2,
+      "comments": 0,
+      "time": 1798298791
+    },
+    {
+      "id": 51060903,
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "hn_url": "https://news.ycombinator.com/item?id=51060903",
+      "domain": "news.ycombinator.com",
+      "by": "a_tsyganok",
+      "score": 44,
+      "comments": 88,
+      "time": 1798292266
+    },
+    {
+      "id": 51061446,
+      "title": "Ask HN: Why do online retailers block AI access?",
+      "url": "https://news.ycombinator.com/item?id=51061446",
+      "hn_url": "https://news.ycombinator.com/item?id=51061446",
+      "domain": "news.ycombinator.com",
+      "by": "wewewedxfgdf",
+      "score": 5,
+      "comments": 7,
+      "time": 1798295536
     },
     {
       "id": 51050983,
@@ -327,8 +380,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050983",
       "domain": "news.ycombinator.com",
       "by": "hmokiguess",
-      "score": 153,
-      "comments": 60,
+      "score": 156,
+      "comments": 62,
       "time": 1798215703
     },
     {
@@ -338,8 +391,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050386",
       "domain": "news.ycombinator.com",
       "by": "fandorin",
-      "score": 116,
-      "comments": 94,
+      "score": 122,
+      "comments": 97,
       "time": 1798211976
     },
     {
@@ -349,64 +402,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51039205",
       "domain": "news.ycombinator.com",
       "by": "Bluestein",
-      "score": 1630,
-      "comments": 471,
+      "score": 1638,
+      "comments": 474,
       "time": 1798127906
-    },
-    {
-      "id": 51053043,
-      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043",
-      "hn_url": "https://news.ycombinator.com/item?id=51053043",
-      "domain": "news.ycombinator.com",
-      "by": "derfinn0501",
-      "score": 33,
-      "comments": 24,
-      "time": 1798227757
-    },
-    {
-      "id": 51018893,
-      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-      "url": "https://news.ycombinator.com/item?id=51018893",
-      "hn_url": "https://news.ycombinator.com/item?id=51018893",
-      "domain": "news.ycombinator.com",
-      "by": "veer5",
-      "score": 84,
-      "comments": 61,
-      "time": 1798004939
-    },
-    {
-      "id": 51008888,
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "hn_url": "https://news.ycombinator.com/item?id=51008888",
-      "domain": "news.ycombinator.com",
-      "by": "surprisetalk",
-      "score": 1054,
-      "comments": 130,
-      "time": 1797956161
-    },
-    {
-      "id": 51028704,
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "url": "https://news.ycombinator.com/item?id=51028704",
-      "hn_url": "https://news.ycombinator.com/item?id=51028704",
-      "domain": "news.ycombinator.com",
-      "by": "yoda7marinated",
-      "score": 442,
-      "comments": 406,
-      "time": 1798058958
-    },
-    {
-      "id": 51048950,
-      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-      "url": "https://news.ycombinator.com/item?id=51048950",
-      "hn_url": "https://news.ycombinator.com/item?id=51048950",
-      "domain": "news.ycombinator.com",
-      "by": "wg0",
-      "score": 177,
-      "comments": 74,
-      "time": 1798202823
     }
   ]
 }
