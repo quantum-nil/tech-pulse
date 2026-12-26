@@ -1,19 +1,19 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-25T22:40:07Z",
-  "updated_label": "2026-12-25 22:00 UTC",
-  "content_hash": "505b2736b06cec1a",
+  "updated_at": "2026-12-26T02:50:42Z",
+  "updated_label": "2026-12-26 02:00 UTC",
+  "content_hash": "d9f04f08c2359a7a",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 153.1,
-    "max_top_score": 538,
-    "total_comments": 1020
+    "avg_top_score": 178.7,
+    "max_top_score": 779,
+    "total_comments": 1273
   },
   "keywords": {
-    "AI": 2,
     "compiler": 2,
+    "AI": 1,
     "inference": 1,
     "LLM": 1,
     "MCP": 1
@@ -26,108 +26,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51052051",
       "domain": "freenet.org",
       "by": "theanonymousone",
-      "score": 496,
-      "comments": 165,
+      "score": 779,
+      "comments": 270,
       "time": 1798221716
     },
     {
-      "id": 51053272,
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=51053272",
-      "domain": "mpov.timmorgan.org",
-      "by": "azhenley",
-      "score": 59,
-      "comments": 42,
-      "time": 1798229139
+      "id": 51056347,
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "hn_url": "https://news.ycombinator.com/item?id=51056347",
+      "domain": "artificialanalysis.ai",
+      "by": "doener",
+      "score": 22,
+      "comments": 21,
+      "time": 1798250121
     },
     {
-      "id": 51053961,
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "hn_url": "https://news.ycombinator.com/item?id=51053961",
-      "domain": "aaryan1524.github.io",
-      "by": "aaryangajula18",
-      "score": 49,
+      "id": 51055724,
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "hn_url": "https://news.ycombinator.com/item?id=51055724",
+      "domain": "dolphin-emu.org",
+      "by": "exploraz",
+      "score": 47,
       "comments": 9,
-      "time": 1798233070
-    },
-    {
-      "id": 51050669,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "hn_url": "https://news.ycombinator.com/item?id=51050669",
-      "domain": "docs.inference.coop",
-      "by": "ntnsndr",
-      "score": 242,
-      "comments": 92,
-      "time": 1798213794
-    },
-    {
-      "id": 51053511,
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "hn_url": "https://news.ycombinator.com/item?id=51053511",
-      "domain": "github.com",
-      "by": "aiNohY6g",
-      "score": 58,
-      "comments": 14,
-      "time": 1798230419
-    },
-    {
-      "id": 51052363,
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "hn_url": "https://news.ycombinator.com/item?id=51052363",
-      "domain": "washingtonpost.com",
-      "by": "tosh",
-      "score": 66,
-      "comments": 0,
-      "time": 1798223539
-    },
-    {
-      "id": 51051998,
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "hn_url": "https://news.ycombinator.com/item?id=51051998",
-      "domain": "nautil.us",
-      "by": "Tomte",
-      "score": 34,
-      "comments": 2,
-      "time": 1798221469
-    },
-    {
-      "id": 51052301,
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51052301",
-      "domain": "austinhenley.com",
-      "by": "azhenley",
-      "score": 95,
-      "comments": 39,
-      "time": 1798223187
-    },
-    {
-      "id": 51049767,
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=51049767",
-      "domain": "johncarlosbaez.wordpress.com",
-      "by": "lokicik",
-      "score": 59,
-      "comments": 11,
-      "time": 1798207911
-    },
-    {
-      "id": 51048642,
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
-      "hn_url": "https://news.ycombinator.com/item?id=51048642",
-      "domain": "teletext.mb21.co.uk",
-      "by": "reqo",
-      "score": 30,
-      "comments": 10,
-      "time": 1798200191
+      "time": 1798245461
     },
     {
       "id": 51053147,
@@ -136,20 +59,97 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053147",
       "domain": "news.ycombinator.com",
       "by": "floweronthehill",
-      "score": 34,
-      "comments": 72,
+      "score": 185,
+      "comments": 365,
       "time": 1798228400
     },
     {
-      "id": 51051890,
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "hn_url": "https://news.ycombinator.com/item?id=51051890",
+      "id": 51054983,
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "hn_url": "https://news.ycombinator.com/item?id=51054983",
+      "domain": "lesswrong.com",
+      "by": "crab2",
+      "score": 84,
+      "comments": 46,
+      "time": 1798240627
+    },
+    {
+      "id": 51050669,
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "domain": "docs.inference.coop",
+      "by": "ntnsndr",
+      "score": 298,
+      "comments": 111,
+      "time": 1798213794
+    },
+    {
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052363",
+      "domain": "washingtonpost.com",
+      "by": "tosh",
+      "score": 128,
+      "comments": 7,
+      "time": 1798223539
+    },
+    {
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "hn_url": "https://news.ycombinator.com/item?id=51054657",
+      "domain": "spectrum.ieee.org",
+      "by": "sohkamyung",
+      "score": 54,
+      "comments": 13,
+      "time": 1798238047
+    },
+    {
+      "id": 51053272,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51053272",
+      "domain": "mpov.timmorgan.org",
+      "by": "azhenley",
+      "score": 107,
+      "comments": 60,
+      "time": 1798229139
+    },
+    {
+      "id": 51055742,
+      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "hn_url": "https://news.ycombinator.com/item?id=51055742",
+      "domain": "asminternational.org",
+      "by": "rbanffy",
+      "score": 8,
+      "comments": 1,
+      "time": 1798245554
+    },
+    {
+      "id": 51053511,
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "hn_url": "https://news.ycombinator.com/item?id=51053511",
       "domain": "github.com",
-      "by": "johnnysilicio",
-      "score": 51,
-      "comments": 6,
-      "time": 1798220898
+      "by": "aiNohY6g",
+      "score": 125,
+      "comments": 64,
+      "time": 1798230419
+    },
+    {
+      "id": 51051998,
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "hn_url": "https://news.ycombinator.com/item?id=51051998",
+      "domain": "nautil.us",
+      "by": "Tomte",
+      "score": 86,
+      "comments": 30,
+      "time": 1798221469
     },
     {
       "id": 51049398,
@@ -158,31 +158,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51049398",
       "domain": "grugbrain.dev",
       "by": "tosh",
-      "score": 538,
-      "comments": 180,
+      "score": 586,
+      "comments": 192,
       "time": 1798205744
     },
     {
-      "id": 51050196,
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "hn_url": "https://news.ycombinator.com/item?id=51050196",
-      "domain": "discourse.nixos.org",
-      "by": "aendruk",
-      "score": 470,
-      "comments": 365,
-      "time": 1798210750
+      "id": 51046184,
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "hn_url": "https://news.ycombinator.com/item?id=51046184",
+      "domain": "thelibre.news",
+      "by": "luyu_wu",
+      "score": 115,
+      "comments": 70,
+      "time": 1798173501
     },
     {
-      "id": 51053701,
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "hn_url": "https://news.ycombinator.com/item?id=51053701",
-      "domain": "heartofthelake.art",
-      "by": "dr_hur",
-      "score": 16,
-      "comments": 13,
-      "time": 1798231497
+      "id": 51048642,
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "hn_url": "https://news.ycombinator.com/item?id=51048642",
+      "domain": "teletext.mb21.co.uk",
+      "by": "reqo",
+      "score": 56,
+      "comments": 14,
+      "time": 1798200191
     }
   ],
   "show": [
@@ -193,8 +193,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051890",
       "domain": "github.com",
       "by": "johnnysilicio",
-      "score": 51,
-      "comments": 6,
+      "score": 69,
+      "comments": 9,
       "time": 1798220898
     },
     {
@@ -204,42 +204,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051252",
       "domain": "rejigged.app",
       "by": "watersb1323",
-      "score": 55,
-      "comments": 14,
+      "score": 70,
+      "comments": 19,
       "time": 1798217368
     },
     {
-      "id": 51054032,
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
-      "hn_url": "https://news.ycombinator.com/item?id=51054032",
+      "id": 51055207,
+      "title": "Show HN: I built a browser from scratch in blood",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "hn_url": "https://news.ycombinator.com/item?id=51055207",
       "domain": "github.com",
-      "by": "ryanseys",
-      "score": 7,
-      "comments": 0,
-      "time": 1798233457
+      "by": "TheYahiaBakour",
+      "score": 10,
+      "comments": 2,
+      "time": 1798242093
     },
     {
-      "id": 51051388,
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51051388",
-      "domain": "microsprite.com",
-      "by": "mighil",
-      "score": 45,
-      "comments": 12,
-      "time": 1798218236
-    },
-    {
-      "id": 51054197,
-      "title": "Show HN: Oye, Forever",
-      "url": "https://oye.greg.technology/",
-      "hn_url": "https://news.ycombinator.com/item?id=51054197",
-      "domain": "oye.greg.technology",
-      "by": "gregsadetsky",
-      "score": 2,
-      "comments": 0,
-      "time": 1798234440
+      "id": 51051509,
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051509",
+      "domain": "github.com",
+      "by": "ehellman",
+      "score": 54,
+      "comments": 47,
+      "time": 1798218956
     },
     {
       "id": 51050915,
@@ -248,20 +237,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050915",
       "domain": "github.com",
       "by": "namjh",
-      "score": 23,
-      "comments": 5,
+      "score": 28,
+      "comments": 8,
       "time": 1798215317
-    },
-    {
-      "id": 51054055,
-      "title": "Show HN: Cozy Weather - Feels-like outfits and 5-year trip packing lists",
-      "url": "https://cozyweather.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51054055",
-      "domain": "cozyweather.com",
-      "by": "cozyweather",
-      "score": 2,
-      "comments": 0,
-      "time": 1798233571
     },
     {
       "id": 51048456,
@@ -270,31 +248,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51048456",
       "domain": "pixelart.studio",
       "by": "legocoder",
-      "score": 72,
-      "comments": 49,
+      "score": 77,
+      "comments": 52,
       "time": 1798198471
     },
     {
-      "id": 51053866,
-      "title": "Show HN: Billy Ray:guess the movie with people removed from the shot",
-      "url": "https://billy.tilt.computer",
-      "hn_url": "https://news.ycombinator.com/item?id=51053866",
-      "domain": "billy.tilt.computer",
-      "by": "elbarbabrb",
-      "score": 3,
-      "comments": 2,
-      "time": 1798232428
+      "id": 51051388,
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051388",
+      "domain": "microsprite.com",
+      "by": "mighil",
+      "score": 48,
+      "comments": 13,
+      "time": 1798218236
     },
     {
-      "id": 51053860,
-      "title": "Show HN: Covering any 17 planar points with disjoint unit disks (17 ≤ σ ≤ 37)",
-      "url": "https://github.com/Radioheading/unit-disk-cover",
-      "hn_url": "https://news.ycombinator.com/item?id=51053860",
+      "id": 51054032,
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "url": "https://github.com/ryanseys/zr",
+      "hn_url": "https://news.ycombinator.com/item?id=51054032",
       "domain": "github.com",
-      "by": "radioheading",
-      "score": 2,
+      "by": "ryanseys",
+      "score": 16,
+      "comments": 3,
+      "time": 1798233457
+    },
+    {
+      "id": 51054669,
+      "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+      "url": "https://github.com/blaneart/chatporteur",
+      "hn_url": "https://news.ycombinator.com/item?id=51054669",
+      "domain": "github.com",
+      "by": "blanar",
+      "score": 4,
       "comments": 0,
-      "time": 1798232400
+      "time": 1798238129
+    },
+    {
+      "id": 51054664,
+      "title": "Show HN: Which AI builds the best 3D models?",
+      "url": "https://rickshawbench.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51054664",
+      "domain": "rickshawbench.com",
+      "by": "colors__",
+      "score": 6,
+      "comments": 8,
+      "time": 1798238087
     }
   ],
   "ask": [
@@ -305,8 +305,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053147",
       "domain": "news.ycombinator.com",
       "by": "floweronthehill",
-      "score": 34,
-      "comments": 72,
+      "score": 185,
+      "comments": 365,
       "time": 1798228400
     },
     {
@@ -316,8 +316,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050528",
       "domain": "news.ycombinator.com",
       "by": "dmitriisn",
-      "score": 223,
-      "comments": 156,
+      "score": 260,
+      "comments": 174,
       "time": 1798212861
     },
     {
@@ -327,8 +327,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050983",
       "domain": "news.ycombinator.com",
       "by": "hmokiguess",
-      "score": 127,
-      "comments": 50,
+      "score": 144,
+      "comments": 57,
       "time": 1798215703
     },
     {
@@ -338,8 +338,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050386",
       "domain": "news.ycombinator.com",
       "by": "fandorin",
-      "score": 94,
-      "comments": 73,
+      "score": 107,
+      "comments": 84,
       "time": 1798211976
     },
     {
@@ -349,9 +349,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053043",
       "domain": "news.ycombinator.com",
       "by": "derfinn0501",
-      "score": 10,
-      "comments": 7,
+      "score": 25,
+      "comments": 17,
       "time": 1798227757
+    },
+    {
+      "id": 51055389,
+      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+      "url": "https://news.ycombinator.com/item?id=51055389",
+      "hn_url": "https://news.ycombinator.com/item?id=51055389",
+      "domain": "news.ycombinator.com",
+      "by": "onaclov2000",
+      "score": 7,
+      "comments": 10,
+      "time": 1798243346
     },
     {
       "id": 51039205,
@@ -360,8 +371,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51039205",
       "domain": "news.ycombinator.com",
       "by": "Bluestein",
-      "score": 1617,
-      "comments": 466,
+      "score": 1625,
+      "comments": 469,
       "time": 1798127906
     },
     {
@@ -371,8 +382,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51048950",
       "domain": "news.ycombinator.com",
       "by": "wg0",
-      "score": 162,
-      "comments": 65,
+      "score": 172,
+      "comments": 72,
       "time": 1798202823
     },
     {
@@ -382,31 +393,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51018893",
       "domain": "news.ycombinator.com",
       "by": "veer5",
-      "score": 78,
-      "comments": 58,
+      "score": 80,
+      "comments": 60,
       "time": 1798004939
     },
     {
-      "id": 51051232,
-      "title": "Ask HN: What would make you participate in an AI-at-home?",
-      "url": "https://news.ycombinator.com/item?id=51051232",
-      "hn_url": "https://news.ycombinator.com/item?id=51051232",
+      "id": 51055495,
+      "title": "When frontier models become smarter than us, are more instructions a handicap?",
+      "url": "https://news.ycombinator.com/item?id=51055495",
+      "hn_url": "https://news.ycombinator.com/item?id=51055495",
       "domain": "news.ycombinator.com",
-      "by": "AureliusMA",
-      "score": 11,
-      "comments": 8,
-      "time": 1798217164
-    },
-    {
-      "id": 51052163,
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "url": "https://news.ycombinator.com/item?id=51052163",
-      "hn_url": "https://news.ycombinator.com/item?id=51052163",
-      "domain": "news.ycombinator.com",
-      "by": "babytech",
-      "score": 8,
-      "comments": 4,
-      "time": 1798222264
+      "by": "gavinray",
+      "score": 3,
+      "comments": 2,
+      "time": 1798244059
     }
   ]
 }
