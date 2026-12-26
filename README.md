@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-26 06:00 UTC` · **Days Tracked:** `6` · **Total Snapshots:** `40`
+> **Last Refreshed:** `2026-12-26 13:00 UTC` · **Days Tracked:** `6` · **Total Snapshots:** `41`
 
 ## Live Trend Dashboard
 
@@ -17,7 +17,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-26 02:00 UTC` | Avg score `178.7` · `1273` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-26 09:00 UTC` | Avg score `261.2` · `2070` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
 | [GitHub Radar](feeds/github_radar.md) | `2026-12-26 02:00 UTC` | `40` repos · top `33244★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-23 08:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
@@ -28,11 +28,11 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) — **779 pts**, 270 comments ([HN](https://news.ycombinator.com/item?id=51052051))
-- [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) — **22 pts**, 21 comments ([HN](https://news.ycombinator.com/item?id=51056347))
-- [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/) — **47 pts**, 9 comments ([HN](https://news.ycombinator.com/item?id=51055724))
-- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) — **185 pts**, 365 comments ([HN](https://news.ycombinator.com/item?id=51053147))
-- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) — **84 pts**, 46 comments ([HN](https://news.ycombinator.com/item?id=51054983))
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) — **1088 pts**, 364 comments ([HN](https://news.ycombinator.com/item?id=51052051))
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) — **403 pts**, 633 comments ([HN](https://news.ycombinator.com/item?id=51053147))
+- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) — **31 pts**, 14 comments ([HN](https://news.ycombinator.com/item?id=51058031))
+- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) — **405 pts**, 334 comments ([HN](https://news.ycombinator.com/item?id=51054158))
+- [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00) — **22 pts**, 12 comments ([HN](https://news.ycombinator.com/item?id=51058181))
 
 ### Rising GitHub Repositories
 
