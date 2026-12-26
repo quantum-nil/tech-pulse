@@ -1,73 +1,73 @@
 # arXiv CS & AI Research Pulse
 
-> Last updated: **2026-12-23 08:00 UTC** (`2026-12-23T08:40:10Z`)
+> Last updated: **2026-12-26 16:00 UTC** (`2026-12-26T16:09:58Z`)
 
 Tracked categories: `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, `cs.SE` · Showing **20** latest submissions.
 
 | Date | Cat | Paper | Authors |
 |---|---|---|---|
-| 2026-12-22 | `cs.LG` | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1) ([PDF](https://arxiv.org/pdf/2612.37744v1.pdf)) | Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Ron… |
-| 2026-12-22 | `quant-ph` | [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](http://arxiv.org/abs/2612.37740v1) ([PDF](https://arxiv.org/pdf/2612.37740v1.pdf)) | Matthew Ding, Fangqi Dong, Qipeng Liu, Kewen… |
-| 2026-12-22 | `cs.CV` | [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereot…](http://arxiv.org/abs/2612.37735v1) ([PDF](https://arxiv.org/pdf/2612.37735v1.pdf)) | Adnan Faisal, Shiti Chowdhury, Ajwad Abrar |
-| 2026-12-22 | `cs.PL` | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) ([PDF](https://arxiv.org/pdf/2612.37731v1.pdf)) | Zhiyang Chen, Fan Long, Zhendong Su |
-| 2026-12-22 | `cs.AI` | [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1) ([PDF](https://arxiv.org/pdf/2612.37726v1.pdf)) | Mona Schirmer, Edward Eichhorn, Metod Jazbec… |
-| 2026-12-22 | `stat.ML` | [DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1) ([PDF](https://arxiv.org/pdf/2612.37718v1.pdf)) | Mehrdad Mohammadi, Douglas G. Simpson |
-| 2026-12-22 | `cs.LG` | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Dec…](http://arxiv.org/abs/2612.37709v1) ([PDF](https://arxiv.org/pdf/2612.37709v1.pdf)) | Marianne Arriola, Yonggan Fu, Nicolai Oswald… |
-| 2026-12-22 | `cs.CV` | [VoxWM: A Self-Evolving Voxel World Model](http://arxiv.org/abs/2612.37697v1) ([PDF](https://arxiv.org/pdf/2612.37697v1.pdf)) | Xingjian Tian, Zhehan Tan, Hongyi Chen, Guoh… |
-| 2026-12-22 | `cs.LG` | [Learning Conditional and Joint Transmitter Placement from City Maps](http://arxiv.org/abs/2612.37681v1) ([PDF](https://arxiv.org/pdf/2612.37681v1.pdf)) | Çağkan Yapar |
-| 2026-12-22 | `cs.CV` | [Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media](http://arxiv.org/abs/2612.37678v1) ([PDF](https://arxiv.org/pdf/2612.37678v1.pdf)) | Junheng Gao, Qi Xie, Jiangjun Peng |
-| 2026-12-22 | `cs.AI` | [Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagen…](http://arxiv.org/abs/2612.37674v1) ([PDF](https://arxiv.org/pdf/2612.37674v1.pdf)) | Chunyan Mu, Muhammad Najib, Nir Oren |
-| 2026-12-22 | `cs.LG` | [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](http://arxiv.org/abs/2612.37670v1) ([PDF](https://arxiv.org/pdf/2612.37670v1.pdf)) | Lorenzo Benedetti, Simone Magistri, Aniello… |
-| 2026-12-22 | `cs.LG` | [Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection](http://arxiv.org/abs/2612.37660v1) ([PDF](https://arxiv.org/pdf/2612.37660v1.pdf)) | Ahmed Mujtaba, Gleb Radchenko, March Masana,… |
-| 2026-12-22 | `cs.GT` | [Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games](http://arxiv.org/abs/2612.37656v1) ([PDF](https://arxiv.org/pdf/2612.37656v1.pdf)) | Dylan Bouchard, Huiwen Hu |
-| 2026-12-22 | `cs.CR` | [PurpAgent: Integrating Security Reasoning into Coding Agents](http://arxiv.org/abs/2612.37651v1) ([PDF](https://arxiv.org/pdf/2612.37651v1.pdf)) | Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo L… |
-| 2026-12-22 | `cs.CY` | [About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents](http://arxiv.org/abs/2612.37647v1) ([PDF](https://arxiv.org/pdf/2612.37647v1.pdf)) | Dimitri Staufer, Meira Gilbert, Mareike Lisk… |
-| 2026-12-22 | `cs.IT` | [ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding](http://arxiv.org/abs/2612.37644v1) ([PDF](https://arxiv.org/pdf/2612.37644v1.pdf)) | Ramy E. Ali |
-| 2026-12-22 | `cs.LG` | [Unified Adversarial Discovery of Discrete and Continuous Symmetries](http://arxiv.org/abs/2612.37641v1) ([PDF](https://arxiv.org/pdf/2612.37641v1.pdf)) | Nikhil Khatri, Jules Desai, Vincent Wang-Maś… |
-| 2026-12-22 | `cs.CL` | [Do LLM Debaters Mention the Votes That Change Their Answers?](http://arxiv.org/abs/2612.37633v1) ([PDF](https://arxiv.org/pdf/2612.37633v1.pdf)) | Yaroslav Rogoza |
-| 2026-12-22 | `cs.CL` | [Quality- and Difficulty-Aware Data Selection for Multilingual Extraction](http://arxiv.org/abs/2612.37620v1) ([PDF](https://arxiv.org/pdf/2612.37620v1.pdf)) | Duong Minh Le, Wei Xu, Alan Ritter |
+| 2026-12-24 | `cs.CV` | [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1) ([PDF](https://arxiv.org/pdf/2612.41455v1.pdf)) | Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag |
+| 2026-12-24 | `cs.RO` | [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1) ([PDF](https://arxiv.org/pdf/2612.41454v1.pdf)) | Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen L… |
+| 2026-12-24 | `cs.CL` | [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1) ([PDF](https://arxiv.org/pdf/2612.41450v1.pdf)) | Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Wei… |
+| 2026-12-24 | `cs.CV` | [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1) ([PDF](https://arxiv.org/pdf/2612.41447v1.pdf)) | Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hanshe… |
+| 2026-12-24 | `cs.RO` | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1) ([PDF](https://arxiv.org/pdf/2612.41437v1.pdf)) | Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng… |
+| 2026-12-24 | `cs.AI` | [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1) ([PDF](https://arxiv.org/pdf/2612.41435v1.pdf)) | Guanlin Mo, Kangke Cheng, Hu Ding |
+| 2026-12-24 | `cs.LG` | [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1) ([PDF](https://arxiv.org/pdf/2612.41432v1.pdf)) | Abdelrahman Elsayed, Ahmed Heakl, Abdelrahma… |
+| 2026-12-24 | `cs.CL` | [Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1) ([PDF](https://arxiv.org/pdf/2612.41429v1.pdf)) | Wanqiong Deng, Zixiang Xu, Yue Zhao |
+| 2026-12-24 | `cs.AI` | [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](http://arxiv.org/abs/2612.41428v1) ([PDF](https://arxiv.org/pdf/2612.41428v1.pdf)) | Shabnam Hassani, Amin Nikanjam, Soroosh Shah… |
+| 2026-12-24 | `cs.CL` | [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anoma…](http://arxiv.org/abs/2612.41423v1) ([PDF](https://arxiv.org/pdf/2612.41423v1.pdf)) | Mika Littor, Aakanksha Naik, Eric Horvitz, T… |
+| 2026-12-24 | `cs.LG` | [Learning to Trade Efficiently with Financial World Models](http://arxiv.org/abs/2612.41421v1) ([PDF](https://arxiv.org/pdf/2612.41421v1.pdf)) | Humzah Merchant, Bradford Levy, Randall Bale… |
+| 2026-12-24 | `math.OC` | [Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent](http://arxiv.org/abs/2612.41420v1) ([PDF](https://arxiv.org/pdf/2612.41420v1.pdf)) | Filippo de Feo |
+| 2026-12-24 | `quant-ph` | [Classical Obfuscation of Quantum Channels](http://arxiv.org/abs/2612.41419v1) ([PDF](https://arxiv.org/pdf/2612.41419v1.pdf)) | Atul Mantri |
+| 2026-12-24 | `cs.CR` | [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure…](http://arxiv.org/abs/2612.41413v1) ([PDF](https://arxiv.org/pdf/2612.41413v1.pdf)) | Dong Bui-Huu, Thang Trinh-Cao, Vinh Pham-An,… |
+| 2026-12-24 | `math.GR` | [Finite Groups have no Nontrivial Periodic Automorphism Towers](http://arxiv.org/abs/2612.41408v1) ([PDF](https://arxiv.org/pdf/2612.41408v1.pdf)) | Hazel Mak |
+| 2026-12-24 | `cs.AI` | [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) ([PDF](https://arxiv.org/pdf/2612.41406v1.pdf)) | Mehmet Iscan |
+| 2026-12-24 | `stat.ML` | [Distance based feature selection for microRNA-cancer classification](http://arxiv.org/abs/2612.41404v1) ([PDF](https://arxiv.org/pdf/2612.41404v1.pdf)) | Aljosa Marjanovic, Annika Betken, Catharina… |
+| 2026-12-24 | `cs.LG` | [Improved Analysis of Stein Variational Gradient Descent](http://arxiv.org/abs/2612.41400v1) ([PDF](https://arxiv.org/pdf/2612.41400v1.pdf)) | Zijian Liu, Soumyadip Ghosh, Yingdong Lu, To… |
+| 2026-12-24 | `cs.CR` | [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1) ([PDF](https://arxiv.org/pdf/2612.41397v1.pdf)) | Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao… |
+| 2026-12-24 | `cs.AI` | [Waterproof River: An AI Tutor for Waterproof](http://arxiv.org/abs/2612.41392v1) ([PDF](https://arxiv.org/pdf/2612.41392v1.pdf)) | Dick Arends, Pim Otte, Mikołaj Pujanek, Jim… |
 
 ## Highlights & Abstracts
 
-### [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)
-*`cs.LG` · 2026-12-22 · Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong et al.*
+### [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
+*`cs.CV` · 2026-12-24 · Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag*
 
-> Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained project…
+> Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated…
 
-### [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](http://arxiv.org/abs/2612.37740v1)
-*`quant-ph` · 2026-12-22 · Matthew Ding, Fangqi Dong, Qipeng Liu, Kewen Wu et al.*
+### [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)
+*`cs.RO` · 2026-12-24 · Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu et al.*
 
-> We prove that any quantum algorithm making \(T\) queries to a uniformly random function \(H:[N]\to[N]\) and using \(S\) qubits of workspace finds a collision with probability at most \(O(T^{5/2}S/N)\). From a standard reduction, this also gives a quantum time-space lower bound o…
+> Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B,…
 
-### [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](http://arxiv.org/abs/2612.37735v1)
-*`cs.CV` · 2026-12-22 · Adnan Faisal, Shiti Chowdhury, Ajwad Abrar*
+### [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)
+*`cs.CL` · 2026-12-24 · Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie et al.*
 
-> Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced repr…
+> Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term…
 
-### [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1)
-*`cs.PL` · 2026-12-22 · Zhiyang Chen, Fan Long, Zhendong Su*
+### [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)
+*`cs.CV` · 2026-12-24 · Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen et al.*
 
-> LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises…
+> World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity a…
 
-### [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1)
-*`cs.AI` · 2026-12-22 · Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick et al.*
+### [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)
+*`cs.RO` · 2026-12-24 · Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng et al.*
 
-> LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (probl…
+> Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulator…
 
-### [DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1)
-*`stat.ML` · 2026-12-22 · Mehrdad Mohammadi, Douglas G. Simpson*
+### [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1)
+*`cs.AI` · 2026-12-24 · Guanlin Mo, Kangke Cheng, Hu Ding*
 
-> Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age…
+> Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers onl…
 
-### [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](http://arxiv.org/abs/2612.37709v1)
-*`cs.LG` · 2026-12-22 · Marianne Arriola, Yonggan Fu, Nicolai Oswald, Jindong Jiang et al.*
+### [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)
+*`cs.LG` · 2026-12-24 · Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan et al.*
 
-> Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-r…
+> Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.…
 
-### [VoxWM: A Self-Evolving Voxel World Model](http://arxiv.org/abs/2612.37697v1)
-*`cs.CV` · 2026-12-22 · Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie et al.*
+### [Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1)
+*`cs.CL` · 2026-12-24 · Wanqiong Deng, Zixiang Xu, Yue Zhao*
 
-> Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxW…
+> Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a maj…
 
 ---
 *Data source: [arXiv Export API](https://info.arxiv.org/help/api/index.html).*
