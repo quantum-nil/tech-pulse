@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-26T16:09:58Z",
-  "updated_label": "2026-12-26 16:00 UTC",
+  "updated_at": "2026-12-26T20:43:05Z",
+  "updated_label": "2026-12-26 20:00 UTC",
   "lookback_days": 14,
-  "content_hash": "c73cc6580e4b7c14",
+  "content_hash": "d6d113e234bc5ba0",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -357,62 +357,11 @@
     ],
     "Security & Privacy": [
       {
-        "full_name": "Exploit-Garbage/Plumb",
-        "url": "https://github.com/Exploit-Garbage/Plumb",
-        "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification…",
-        "language": "Python",
-        "stars": 890,
-        "forks": 298,
-        "open_issues": 0,
-        "created_at": "2026-12-12",
-        "topics": [
-          "0day",
-          "ai-penetration-testing",
-          "ai-security",
-          "appsec",
-          "autonomous-agents"
-        ]
-      },
-      {
-        "full_name": "ur4ix/SolOS",
-        "url": "https://github.com/ur4ix/SolOS",
-        "description": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
-        "language": "Python",
-        "stars": 296,
-        "forks": 1,
-        "open_issues": 0,
-        "created_at": "2026-12-18",
-        "topics": [
-          "crypto",
-          "debian",
-          "kde-plasma",
-          "linux",
-          "live-iso"
-        ]
-      },
-      {
-        "full_name": "Falknat/VoxAuth",
-        "url": "https://github.com/Falknat/VoxAuth",
-        "description": "Confirm logins and actions on your site from your phone — with one swipe.",
-        "language": "Go",
-        "stars": 213,
-        "forks": 5,
-        "open_issues": 0,
-        "created_at": "2026-12-11",
-        "topics": [
-          "2fa",
-          "android",
-          "aunthentication",
-          "golang",
-          "ios"
-        ]
-      },
-      {
         "full_name": "antonaraujo28/gap",
         "url": "https://github.com/antonaraujo28/gap",
         "description": "For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and w…",
         "language": "Rust",
-        "stars": 193,
+        "stars": 514,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-13",
@@ -425,20 +374,54 @@
         ]
       },
       {
-        "full_name": "bearhawk2006/mikrotik-winbox",
-        "url": "https://github.com/bearhawk2006/mikrotik-winbox",
-        "description": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
+        "full_name": "craftkernelsouth/hopper-disassembler",
+        "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+        "description": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and sec…",
         "language": "Rust",
-        "stars": 192,
+        "stars": 511,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "beginner-hopper-disassembler",
+          "disassembler",
+          "hopper",
+          "hopper-disassembler",
+          "hopper-disassembler-basics"
+        ]
+      },
+      {
+        "full_name": "Eugenehenderson751/radare2",
+        "url": "https://github.com/Eugenehenderson751/radare2",
+        "description": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across man…",
+        "language": "Rust",
+        "stars": 511,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-13",
         "topics": [
-          "antivirus",
-          "mikrotik-winbox",
-          "mikrotik-winbox-2026",
-          "mikrotik-winbox-demo",
-          "mikrotik-winbox-desktop"
+          "android-security",
+          "ios",
+          "radare",
+          "radare2",
+          "radare2-demo"
+        ]
+      },
+      {
+        "full_name": "Hidayat-claudia/teleport",
+        "url": "https://github.com/Hidayat-claudia/teleport",
+        "description": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg…",
+        "language": "Rust",
+        "stars": 509,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "firewall",
+          "go",
+          "quantum-teleportation",
+          "rendering",
+          "security"
         ]
       },
       {
@@ -446,7 +429,7 @@
         "url": "https://github.com/commitweb63/rizin-cutter",
         "description": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
         "language": "Rust",
-        "stars": 191,
+        "stars": 508,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-13",
@@ -459,45 +442,11 @@
         ]
       },
       {
-        "full_name": "Hillblackide95/the-pixel-farm-pftrack",
-        "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
-        "description": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
-        "language": "Rust",
-        "stars": 190,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "farm-pftrack",
-          "farm-pftrack-installation",
-          "linux",
-          "macos",
-          "photogrammetry"
-        ]
-      },
-      {
-        "full_name": "dedimendoza/nsa-ghidra",
-        "url": "https://github.com/dedimendoza/nsa-ghidra",
-        "description": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collabora…",
-        "language": "Rust",
-        "stars": 190,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "beginner-nsa-ghidra",
-          "binary-analysis-and-reverse-engineering-framework",
-          "cybersecurity",
-          "ghidra",
-          "nsa"
-        ]
-      },
-      {
         "full_name": "franciscoonline6/hashicorp-vault",
         "url": "https://github.com/franciscoonline6/hashicorp-vault",
         "description": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging.…",
         "language": "Rust",
-        "stars": 189,
+        "stars": 507,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-13",
@@ -510,20 +459,71 @@
         ]
       },
       {
-        "full_name": "Hidayat-claudia/teleport",
-        "url": "https://github.com/Hidayat-claudia/teleport",
-        "description": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg…",
+        "full_name": "chli04/capstone",
+        "url": "https://github.com/chli04/capstone",
+        "description": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
         "language": "Rust",
-        "stars": 189,
+        "stars": 507,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-13",
         "topics": [
-          "firewall",
-          "go",
-          "quantum-teleportation",
-          "rendering",
-          "security"
+          "android",
+          "arm",
+          "capstone",
+          "capstone-comparison",
+          "capstone-desktop"
+        ]
+      },
+      {
+        "full_name": "Hillblackide95/the-pixel-farm-pftrack",
+        "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
+        "description": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
+        "language": "Rust",
+        "stars": 507,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "farm-pftrack",
+          "farm-pftrack-installation",
+          "linux",
+          "macos",
+          "photogrammetry"
+        ]
+      },
+      {
+        "full_name": "bearhawk2006/mikrotik-winbox",
+        "url": "https://github.com/bearhawk2006/mikrotik-winbox",
+        "description": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
+        "language": "Rust",
+        "stars": 506,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "antivirus",
+          "mikrotik-winbox",
+          "mikrotik-winbox-2026",
+          "mikrotik-winbox-demo",
+          "mikrotik-winbox-desktop"
+        ]
+      },
+      {
+        "full_name": "cache-cli-api/mitmproxy",
+        "url": "https://github.com/cache-cli-api/mitmproxy",
+        "description": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response r…",
+        "language": "Rust",
+        "stars": 506,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-12-13",
+        "topics": [
+          "alpine-mitmproxy",
+          "mitm",
+          "mitm-attacks",
+          "mitmproxy",
+          "mitmproxy-addons"
         ]
       }
     ],

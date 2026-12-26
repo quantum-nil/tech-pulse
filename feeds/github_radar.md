@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-26 16:00 UTC** (`2026-12-26T16:09:58Z`)
+> Last updated: **2026-12-26 20:00 UTC** (`2026-12-26T20:43:05Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -38,16 +38,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification… | `Python` | 890 | 298 | 2026-12-12 |
-| [ur4ix/SolOS](https://github.com/ur4ix/SolOS) | Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS. | `Python` | 296 | 1 | 2026-12-18 |
-| [Falknat/VoxAuth](https://github.com/Falknat/VoxAuth) | Confirm logins and actions on your site from your phone — with one swipe. | `Go` | 213 | 5 | 2026-12-11 |
-| [antonaraujo28/gap](https://github.com/antonaraujo28/gap) | For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and w… | `Rust` | 193 | 0 | 2026-12-13 |
-| [bearhawk2006/mikrotik-winbox](https://github.com/bearhawk2006/mikrotik-winbox) | Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox. | `Rust` | 192 | 0 | 2026-12-13 |
-| [commitweb63/rizin-cutter](https://github.com/commitweb63/rizin-cutter) | Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux. | `Rust` | 191 | 0 | 2026-12-13 |
-| [Hillblackide95/the-pixel-farm-pftrack](https://github.com/Hillblackide95/the-pixel-farm-pftrack) | Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack. | `Rust` | 190 | 0 | 2026-12-13 |
-| [dedimendoza/nsa-ghidra](https://github.com/dedimendoza/nsa-ghidra) | Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collabora… | `Rust` | 190 | 0 | 2026-12-13 |
-| [franciscoonline6/hashicorp-vault](https://github.com/franciscoonline6/hashicorp-vault) | HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging.… | `Rust` | 189 | 0 | 2026-12-13 |
-| [Hidayat-claudia/teleport](https://github.com/Hidayat-claudia/teleport) | Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg… | `Rust` | 189 | 0 | 2026-12-13 |
+| [antonaraujo28/gap](https://github.com/antonaraujo28/gap) | For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and w… | `Rust` | 514 | 0 | 2026-12-13 |
+| [craftkernelsouth/hopper-disassembler](https://github.com/craftkernelsouth/hopper-disassembler) | Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and sec… | `Rust` | 511 | 1 | 2026-12-13 |
+| [Eugenehenderson751/radare2](https://github.com/Eugenehenderson751/radare2) | For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across man… | `Rust` | 511 | 0 | 2026-12-13 |
+| [Hidayat-claudia/teleport](https://github.com/Hidayat-claudia/teleport) | Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg… | `Rust` | 509 | 0 | 2026-12-13 |
+| [commitweb63/rizin-cutter](https://github.com/commitweb63/rizin-cutter) | Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux. | `Rust` | 508 | 0 | 2026-12-13 |
+| [franciscoonline6/hashicorp-vault](https://github.com/franciscoonline6/hashicorp-vault) | HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging.… | `Rust` | 507 | 0 | 2026-12-13 |
+| [chli04/capstone](https://github.com/chli04/capstone) | Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file. | `Rust` | 507 | 0 | 2026-12-13 |
+| [Hillblackide95/the-pixel-farm-pftrack](https://github.com/Hillblackide95/the-pixel-farm-pftrack) | Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack. | `Rust` | 507 | 0 | 2026-12-13 |
+| [bearhawk2006/mikrotik-winbox](https://github.com/bearhawk2006/mikrotik-winbox) | Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox. | `Rust` | 506 | 0 | 2026-12-13 |
+| [cache-cli-api/mitmproxy](https://github.com/cache-cli-api/mitmproxy) | Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response r… | `Rust` | 506 | 0 | 2026-12-13 |
 
 ## Systems & Cloud
 
