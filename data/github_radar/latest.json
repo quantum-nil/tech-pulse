@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-26T02:50:42Z",
-  "updated_label": "2026-12-26 02:00 UTC",
+  "updated_at": "2026-12-26T16:09:58Z",
+  "updated_label": "2026-12-26 16:00 UTC",
   "lookback_days": 14,
-  "content_hash": "3d4f3451e4407268",
+  "content_hash": "c73cc6580e4b7c14",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -17,9 +17,9 @@
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 1071,
-        "forks": 121,
-        "open_issues": 3,
+        "stars": 1262,
+        "forks": 144,
+        "open_issues": 5,
         "created_at": "2026-12-16",
         "topics": [
           "ai",
@@ -30,12 +30,63 @@
         ]
       },
       {
+        "full_name": "bharinosha/espectre",
+        "url": "https://github.com/bharinosha/espectre",
+        "description": "espectre — adapted from a trending project",
+        "language": "Python",
+        "stars": 734,
+        "forks": 4,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "ai",
+          "cli",
+          "espectre",
+          "open-source",
+          "python"
+        ]
+      },
+      {
+        "full_name": "joranemla/reverse-api-engineer",
+        "url": "https://github.com/joranemla/reverse-api-engineer",
+        "description": "reverse-api-engineer — adapted from a trending project",
+        "language": "Python",
+        "stars": 688,
+        "forks": 19,
+        "open_issues": 0,
+        "created_at": "2026-12-14",
+        "topics": [
+          "ai",
+          "cli",
+          "open-source",
+          "python",
+          "reverse-api-engineer"
+        ]
+      },
+      {
+        "full_name": "zeeekh35k/deepseek-pojia",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "language": "Python",
+        "stars": 682,
+        "forks": 13,
+        "open_issues": 2,
+        "created_at": "2026-12-23",
+        "topics": [
+          "ai",
+          "deepseek",
+          "dsh",
+          "jailbreak",
+          "llm"
+        ]
+      },
+      {
         "full_name": "gmidave/ai-motion-studio",
         "url": "https://github.com/gmidave/ai-motion-studio",
         "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
         "language": "Shell",
-        "stars": 478,
-        "forks": 65,
+        "stars": 622,
+        "forks": 88,
         "open_issues": 0,
         "created_at": "2026-12-17",
         "topics": [
@@ -47,139 +98,88 @@
         ]
       },
       {
-        "full_name": "ftooling/fcode",
-        "url": "https://github.com/ftooling/fcode",
-        "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-        "language": "Rust",
-        "stars": 349,
-        "forks": 4,
-        "open_issues": 4,
-        "created_at": "2026-12-17",
-        "topics": [
-          "acp",
-          "agentic",
-          "ai",
-          "ai-agent",
-          "cli"
-        ]
-      },
-      {
-        "full_name": "OskarGroth/ZeroKit",
-        "url": "https://github.com/OskarGroth/ZeroKit",
-        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-        "language": "Swift",
-        "stars": 219,
-        "forks": 6,
-        "open_issues": 0,
-        "created_at": "2026-12-18",
-        "topics": [
-          "accessibility",
-          "ai",
-          "appkit",
-          "ios",
-          "macos"
-        ]
-      },
-      {
-        "full_name": "MANMAY01-bug/local-llm-chat-ui",
-        "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-        "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install…",
-        "language": "CMake",
-        "stars": 212,
-        "forks": 46,
-        "open_issues": 0,
-        "created_at": "2026-12-11",
-        "topics": [
-          "ai",
-          "artificial-intelligence",
-          "chatbot",
-          "desktop-ai",
-          "edge-ai"
-        ]
-      },
-      {
-        "full_name": "hawerjamon/ai-character",
-        "url": "https://github.com/hawerjamon/ai-character",
-        "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card previe…",
+        "full_name": "bharinosha/gnm",
+        "url": "https://github.com/bharinosha/gnm",
+        "description": "gnm — adapted from a trending project",
         "language": "Python",
-        "stars": 175,
-        "forks": 7,
-        "open_issues": 1,
-        "created_at": "2026-12-20",
-        "topics": [
-          "ai",
-          "ai-tools",
-          "automation",
-          "character",
-          "cli"
-        ]
-      },
-      {
-        "full_name": "kyegomez/Open-Neon",
-        "url": "https://github.com/kyegomez/Open-Neon",
-        "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper…",
-        "language": "Python",
-        "stars": 135,
-        "forks": 19,
-        "open_issues": 1,
+        "stars": 571,
+        "forks": 8,
+        "open_issues": 0,
         "created_at": "2026-12-15",
         "topics": [
           "ai",
-          "attention",
-          "gemma",
-          "google",
-          "googleai"
+          "cli",
+          "gnm",
+          "open-source",
+          "python"
         ]
       },
       {
-        "full_name": "STARMEXXX/rip-gpt-6.3-astra",
-        "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
-        "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
+        "full_name": "binkljinokef/strix",
+        "url": "https://github.com/binkljinokef/strix",
+        "description": "strix — adapted from a trending project",
         "language": "Python",
-        "stars": 112,
-        "forks": 15,
+        "stars": 558,
+        "forks": 12,
         "open_issues": 0,
-        "created_at": "2026-12-12",
+        "created_at": "2026-12-18",
         "topics": [
           "ai",
-          "astra",
-          "chatgpt-alternative",
-          "gpt-6",
-          "llm"
+          "cli",
+          "open-source",
+          "python",
+          "strix"
         ]
       },
       {
-        "full_name": "charles-grove/grove",
-        "url": "https://github.com/charles-grove/grove",
-        "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-        "language": "TypeScript",
-        "stars": 109,
-        "forks": 0,
+        "full_name": "zeeekh35k/firecrawl",
+        "url": "https://github.com/zeeekh35k/firecrawl",
+        "description": "firecrawl — adapted from a trending project",
+        "language": "Python",
+        "stars": 541,
+        "forks": 11,
+        "open_issues": 1,
+        "created_at": "2026-12-18",
+        "topics": [
+          "ai",
+          "cli",
+          "firecrawl",
+          "open-source",
+          "python"
+        ]
+      },
+      {
+        "full_name": "zeeekh35k/moli",
+        "url": "https://github.com/zeeekh35k/moli",
+        "description": "moli — adapted from a trending project",
+        "language": "Python",
+        "stars": 379,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2026-12-13",
+        "topics": [
+          "ai",
+          "cli",
+          "moli",
+          "open-source",
+          "python"
+        ]
+      },
+      {
+        "full_name": "bharinosha/deepseek-harness-pojia",
+        "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+        "description": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+        "language": "Python",
+        "stars": 352,
+        "forks": 8,
         "open_issues": 0,
         "created_at": "2026-12-23",
         "topics": [
           "ai",
-          "ai-agents",
-          "ai-assistant",
-          "mcp",
-          "nextjs"
-        ]
-      },
-      {
-        "full_name": "bimproxy/bimproxy-mcp",
-        "url": "https://github.com/bimproxy/bimproxy-mcp",
-        "description": "BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymiza…",
-        "language": "C#",
-        "stars": 98,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-10",
-        "topics": [
-          "aec",
-          "ai",
-          "ai-agents",
-          "autodesk-revit",
-          "bim"
+          "deepseek-harness",
+          "dsh",
+          "jailbreak",
+          "llm"
         ]
       }
     ],
