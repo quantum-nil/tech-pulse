@@ -1,43 +1,143 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-26T16:09:57Z",
-  "updated_label": "2026-12-26 16:00 UTC",
-  "content_hash": "872b9d9d7fb4ed54",
+  "updated_at": "2026-12-26T20:43:04Z",
+  "updated_label": "2026-12-26 20:00 UTC",
+  "content_hash": "85cedf9e13c8e55e",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 243.5,
-    "max_top_score": 1305,
-    "total_comments": 2481
+    "avg_top_score": 176.7,
+    "max_top_score": 876,
+    "total_comments": 1439
   },
   "keywords": {
-    "AI": 2,
+    "AI": 4,
+    "LLM": 1,
     "Rust": 1,
     "security": 1
   },
   "top": [
     {
-      "id": 51062125,
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "hn_url": "https://news.ycombinator.com/item?id=51062125",
-      "domain": "github.com",
-      "by": "Bluestein",
-      "score": 61,
-      "comments": 24,
-      "time": 1798298970
+      "id": 51062875,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=51062875",
+      "domain": "epoch.ai",
+      "by": "ksec",
+      "score": 505,
+      "comments": 199,
+      "time": 1798301959
     },
     {
-      "id": 51061402,
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51061402",
-      "domain": "status.gem.com",
-      "by": "jequals5",
-      "score": 43,
-      "comments": 31,
-      "time": 1798295287
+      "id": 51055663,
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "hn_url": "https://news.ycombinator.com/item?id=51055663",
+      "domain": "michiganmedicine.org",
+      "by": "geox",
+      "score": 146,
+      "comments": 22,
+      "time": 1798245097
+    },
+    {
+      "id": 51061881,
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn_url": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com",
+      "by": "thelamer",
+      "score": 876,
+      "comments": 648,
+      "time": 1798297846
+    },
+    {
+      "id": 51063954,
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "hn_url": "https://news.ycombinator.com/item?id=51063954",
+      "domain": "stepsecurity.io",
+      "by": "acossta",
+      "score": 88,
+      "comments": 21,
+      "time": 1798306531
+    },
+    {
+      "id": 51057952,
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "hn_url": "https://news.ycombinator.com/item?id=51057952",
+      "domain": "archaeologymag.com",
+      "by": "geox",
+      "score": 102,
+      "comments": 12,
+      "time": 1798265268
+    },
+    {
+      "id": 51032454,
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "hn_url": "https://news.ycombinator.com/item?id=51032454",
+      "domain": "smithsonianmag.com",
+      "by": "johnnyballgame",
+      "score": 36,
+      "comments": 15,
+      "time": 1798080785
+    },
+    {
+      "id": 51061657,
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "hn_url": "https://news.ycombinator.com/item?id=51061657",
+      "domain": "aaronfeller.substack.com",
+      "by": "JohnHammersley",
+      "score": 135,
+      "comments": 166,
+      "time": 1798296699
+    },
+    {
+      "id": 51053815,
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51053815",
+      "domain": "roughlyhere.com",
+      "by": "theanonymousone",
+      "score": 112,
+      "comments": 48,
+      "time": 1798232143
+    },
+    {
+      "id": 51063812,
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "hn_url": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com",
+      "by": "shakermaker83",
+      "score": 95,
+      "comments": 89,
+      "time": 1798305839
+    },
+    {
+      "id": 51052680,
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "hn_url": "https://news.ycombinator.com/item?id=51052680",
+      "domain": "github.com",
+      "by": "ejboy",
+      "score": 56,
+      "comments": 8,
+      "time": 1798225346
+    },
+    {
+      "id": 51054650,
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "url": "https://arxiv.org/abs/1507.05724",
+      "hn_url": "https://news.ycombinator.com/item?id=51054650",
+      "domain": "arxiv.org",
+      "by": "Bluestein",
+      "score": 40,
+      "comments": 4,
+      "time": 1798237995
     },
     {
       "id": 51060641,
@@ -46,141 +146,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51060641",
       "domain": "namios.dev",
       "by": "kunnbb",
-      "score": 162,
-      "comments": 83,
+      "score": 271,
+      "comments": 137,
       "time": 1798290490
     },
     {
-      "id": 51061881,
-      "title": "Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "hn_url": "https://news.ycombinator.com/item?id=51061881",
-      "domain": "news.ycombinator.com",
-      "by": "thelamer",
-      "score": 46,
-      "comments": 27,
-      "time": 1798297846
+      "id": 51059688,
+      "title": "Logic Theorist",
+      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+      "hn_url": "https://news.ycombinator.com/item?id=51059688",
+      "domain": "en.wikipedia.org",
+      "by": "nill0",
+      "score": 47,
+      "comments": 2,
+      "time": 1798282323
     },
     {
-      "id": 51062008,
-      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "hn_url": "https://news.ycombinator.com/item?id=51062008",
-      "domain": "futurism.com",
-      "by": "_tk_",
-      "score": 78,
-      "comments": 35,
-      "time": 1798298423
-    },
-    {
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "hn_url": "https://news.ycombinator.com/item?id=51059526",
-      "domain": "github.com",
-      "by": "tuct",
-      "score": 167,
-      "comments": 45,
-      "time": 1798280778
-    },
-    {
-      "id": 51062162,
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "hn_url": "https://news.ycombinator.com/item?id=51062162",
-      "domain": "reddit.com",
-      "by": "Betelbuddy",
-      "score": 42,
-      "comments": 7,
-      "time": 1798299182
-    },
-    {
-      "id": 51052051,
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "hn_url": "https://news.ycombinator.com/item?id=51052051",
-      "domain": "freenet.org",
-      "by": "theanonymousone",
-      "score": 1305,
-      "comments": 469,
-      "time": 1798221716
-    },
-    {
-      "id": 51061295,
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "hn_url": "https://news.ycombinator.com/item?id=51061295",
-      "domain": "tomshardware.com",
-      "by": "Brajeshwar",
-      "score": 61,
-      "comments": 15,
-      "time": 1798294742
-    },
-    {
-      "id": 51054158,
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "hn_url": "https://news.ycombinator.com/item?id=51054158",
-      "domain": "highcaffeinecontent.com",
-      "by": "czottmann",
-      "score": 765,
-      "comments": 643,
-      "time": 1798234197
-    },
-    {
-      "id": 51053147,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "hn_url": "https://news.ycombinator.com/item?id=51053147",
-      "domain": "news.ycombinator.com",
-      "by": "floweronthehill",
-      "score": 539,
-      "comments": 778,
-      "time": 1798228400
-    },
-    {
-      "id": 51060623,
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "hn_url": "https://news.ycombinator.com/item?id=51060623",
-      "domain": "twitter.com",
-      "by": "paulnpace",
-      "score": 205,
-      "comments": 188,
-      "time": 1798290359
-    },
-    {
-      "id": 51058181,
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "hn_url": "https://news.ycombinator.com/item?id=51058181",
-      "domain": "datatracker.ietf.org",
-      "by": "doodlesdev",
-      "score": 130,
-      "comments": 78,
-      "time": 1798267772
-    },
-    {
-      "id": 51060154,
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "url": "https://9mothers.com/careers",
-      "hn_url": "https://news.ycombinator.com/item?id=51060154",
-      "domain": "9mothers.com",
-      "by": "ukd1",
-      "score": 1,
-      "comments": 0,
-      "time": 1798286409
-    },
-    {
-      "id": 51061126,
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "hn_url": "https://news.ycombinator.com/item?id=51061126",
-      "domain": "news.ycombinator.com",
-      "by": "ilumanty",
+      "id": 51058779,
+      "title": "Moonotype: A font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51058779",
+      "domain": "moonotype.jross.dev",
+      "by": "namjh",
       "score": 48,
-      "comments": 58,
-      "time": 1798293894
+      "comments": 8,
+      "time": 1798273342
+    },
+    {
+      "id": 51061402,
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51061402",
+      "domain": "status.gem.com",
+      "by": "jequals5",
+      "score": 94,
+      "comments": 60,
+      "time": 1798295287
     }
   ],
   "show": [
@@ -191,9 +192,64 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059526",
       "domain": "github.com",
       "by": "tuct",
-      "score": 167,
-      "comments": 45,
+      "score": 200,
+      "comments": 60,
       "time": 1798280778
+    },
+    {
+      "id": 51065996,
+      "title": "Show HN: Monitoring My Happiness",
+      "url": "https://vanhunteradams.com/Math/Journal/Journal.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51065996",
+      "domain": "vanhunteradams.com",
+      "by": "vha3",
+      "score": 2,
+      "comments": 0,
+      "time": 1798315757
+    },
+    {
+      "id": 51065080,
+      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+      "url": "https://nycoverworld.volkopat.me",
+      "hn_url": "https://news.ycombinator.com/item?id=51065080",
+      "domain": "nycoverworld.volkopat.me",
+      "by": "volkopat2",
+      "score": 3,
+      "comments": 0,
+      "time": 1798311523
+    },
+    {
+      "id": 51061284,
+      "title": "Show HN: Last Page",
+      "url": "https://last-page-game.vercel.app",
+      "hn_url": "https://news.ycombinator.com/item?id=51061284",
+      "domain": "last-page-game.vercel.app",
+      "by": "Obi-",
+      "score": 24,
+      "comments": 17,
+      "time": 1798294695
+    },
+    {
+      "id": 51051890,
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "hn_url": "https://news.ycombinator.com/item?id=51051890",
+      "domain": "github.com",
+      "by": "johnnysilicio",
+      "score": 89,
+      "comments": 13,
+      "time": 1798220898
+    },
+    {
+      "id": 51051252,
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051252",
+      "domain": "rejigged.app",
+      "by": "watersb1323",
+      "score": 86,
+      "comments": 23,
+      "time": 1798217368
     },
     {
       "id": 51061879,
@@ -213,7 +269,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51061624",
       "domain": "github.com",
       "by": "047mark",
-      "score": 6,
+      "score": 7,
       "comments": 2,
       "time": 1798296503
     },
@@ -229,83 +285,39 @@
       "time": 1798295782
     },
     {
-      "id": 51061284,
-      "title": "Show HN: Last Page",
-      "url": "https://last-page-game.vercel.app",
-      "hn_url": "https://news.ycombinator.com/item?id=51061284",
-      "domain": "last-page-game.vercel.app",
-      "by": "Obi-",
-      "score": 3,
-      "comments": 0,
-      "time": 1798294695
-    },
-    {
-      "id": 51061019,
-      "title": "Show HN: Parallel grep, cat and stats for rotated gzip and plain logs, in Rust",
-      "url": "https://github.com/kanutocd/pipelane-tools",
-      "hn_url": "https://news.ycombinator.com/item?id=51061019",
+      "id": 51050915,
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://github.com/cr0sh/leo-public",
+      "hn_url": "https://news.ycombinator.com/item?id=51050915",
       "domain": "github.com",
-      "by": "kanutocd",
-      "score": 3,
-      "comments": 1,
-      "time": 1798293233
-    },
-    {
-      "id": 51060807,
-      "title": "Show HN: KidPrompt – Kids describe a game in plain English, play in seconds",
-      "url": "https://kidprompt.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=51060807",
-      "domain": "kidprompt.ai",
-      "by": "incontext",
-      "score": 2,
-      "comments": 0,
-      "time": 1798291598
-    },
-    {
-      "id": 51060530,
-      "title": "Show HN: Hammer Time – De-stress by breaking glassware",
-      "url": "https://muv.io/hammer",
-      "hn_url": "https://news.ycombinator.com/item?id=51060530",
-      "domain": "muv.io",
-      "by": "fivesigma",
-      "score": 4,
-      "comments": 2,
-      "time": 1798289666
-    },
-    {
-      "id": 51051890,
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "hn_url": "https://news.ycombinator.com/item?id=51051890",
-      "domain": "github.com",
-      "by": "johnnysilicio",
-      "score": 85,
-      "comments": 13,
-      "time": 1798220898
-    },
-    {
-      "id": 51051252,
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51051252",
-      "domain": "rejigged.app",
-      "by": "watersb1323",
-      "score": 86,
-      "comments": 23,
-      "time": 1798217368
+      "by": "namjh",
+      "score": 43,
+      "comments": 8,
+      "time": 1798215317
     }
   ],
   "ask": [
     {
       "id": 51061881,
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "hn_url": "https://news.ycombinator.com/item?id=51061881",
       "domain": "news.ycombinator.com",
       "by": "thelamer",
-      "score": 46,
-      "comments": 27,
+      "score": 876,
+      "comments": 648,
       "time": 1798297846
+    },
+    {
+      "id": 51063812,
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "hn_url": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com",
+      "by": "shakermaker83",
+      "score": 95,
+      "comments": 89,
+      "time": 1798305839
     },
     {
       "id": 51053147,
@@ -314,9 +326,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053147",
       "domain": "news.ycombinator.com",
       "by": "floweronthehill",
-      "score": 539,
-      "comments": 778,
+      "score": 590,
+      "comments": 872,
       "time": 1798228400
+    },
+    {
+      "id": 51063238,
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "hn_url": "https://news.ycombinator.com/item?id=51063238",
+      "domain": "news.ycombinator.com",
+      "by": "pacarvalho",
+      "score": 172,
+      "comments": 176,
+      "time": 1798303337
     },
     {
       "id": 51061126,
@@ -325,9 +348,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51061126",
       "domain": "news.ycombinator.com",
       "by": "ilumanty",
-      "score": 48,
-      "comments": 58,
+      "score": 140,
+      "comments": 128,
       "time": 1798293894
+    },
+    {
+      "id": 51066065,
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "url": "https://news.ycombinator.com/item?id=51066065",
+      "hn_url": "https://news.ycombinator.com/item?id=51066065",
+      "domain": "news.ycombinator.com",
+      "by": "amichail",
+      "score": 2,
+      "comments": 1,
+      "time": 1798316046
     },
     {
       "id": 51050528,
@@ -336,9 +370,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050528",
       "domain": "news.ycombinator.com",
       "by": "dmitriisn",
-      "score": 336,
-      "comments": 227,
+      "score": 345,
+      "comments": 233,
       "time": 1798212861
+    },
+    {
+      "id": 51062685,
+      "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51062685",
+      "hn_url": "https://news.ycombinator.com/item?id=51062685",
+      "domain": "news.ycombinator.com",
+      "by": "karakoram",
+      "score": 12,
+      "comments": 10,
+      "time": 1798301278
     },
     {
       "id": 51062079,
@@ -347,64 +392,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062079",
       "domain": "news.ycombinator.com",
       "by": "cornfieldlabs",
-      "score": 2,
-      "comments": 0,
+      "score": 11,
+      "comments": 2,
       "time": 1798298791
     },
     {
-      "id": 51060903,
-      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "url": "https://news.ycombinator.com/item?id=51060903",
-      "hn_url": "https://news.ycombinator.com/item?id=51060903",
+      "id": 51053043,
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "hn_url": "https://news.ycombinator.com/item?id=51053043",
       "domain": "news.ycombinator.com",
-      "by": "a_tsyganok",
-      "score": 44,
-      "comments": 88,
-      "time": 1798292266
-    },
-    {
-      "id": 51061446,
-      "title": "Ask HN: Why do online retailers block AI access?",
-      "url": "https://news.ycombinator.com/item?id=51061446",
-      "hn_url": "https://news.ycombinator.com/item?id=51061446",
-      "domain": "news.ycombinator.com",
-      "by": "wewewedxfgdf",
-      "score": 5,
-      "comments": 7,
-      "time": 1798295536
-    },
-    {
-      "id": 51050983,
-      "title": "Ask HN: Christmas HN Edition?",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "hn_url": "https://news.ycombinator.com/item?id=51050983",
-      "domain": "news.ycombinator.com",
-      "by": "hmokiguess",
-      "score": 156,
-      "comments": 62,
-      "time": 1798215703
-    },
-    {
-      "id": 51050386,
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "url": "https://news.ycombinator.com/item?id=51050386",
-      "hn_url": "https://news.ycombinator.com/item?id=51050386",
-      "domain": "news.ycombinator.com",
-      "by": "fandorin",
-      "score": 122,
-      "comments": 97,
-      "time": 1798211976
-    },
-    {
-      "id": 51039205,
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "hn_url": "https://news.ycombinator.com/item?id=51039205",
-      "domain": "news.ycombinator.com",
-      "by": "Bluestein",
-      "score": 1638,
-      "comments": 474,
-      "time": 1798127906
+      "by": "derfinn0501",
+      "score": 42,
+      "comments": 29,
+      "time": 1798227757
     }
   ]
 }
