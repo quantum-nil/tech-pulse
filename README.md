@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-26 22:00 UTC` · **Days Tracked:** `6` · **Total Snapshots:** `46`
+> **Last Refreshed:** `2026-12-27 06:00 UTC` · **Days Tracked:** `7` · **Total Snapshots:** `48`
 
 ## Live Trend Dashboard
 
@@ -17,26 +17,26 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-26 20:00 UTC` | Avg score `176.7` · `1439` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-26 20:00 UTC` | `40` repos · top `33244★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-27 00:00 UTC` | Avg score `229.9` · `1936` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-27 00:00 UTC` | `40` repos · top `33244★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-26 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
+**Recent Daily Digests:** [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — **505 pts**, 199 comments ([HN](https://news.ycombinator.com/item?id=51062875))
-- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) — **146 pts**, 22 comments ([HN](https://news.ycombinator.com/item?id=51055663))
-- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — **876 pts**, 648 comments ([HN](https://news.ycombinator.com/item?id=51061881))
-- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) — **88 pts**, 21 comments ([HN](https://news.ycombinator.com/item?id=51063954))
-- [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) — **102 pts**, 12 comments ([HN](https://news.ycombinator.com/item?id=51057952))
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — **735 pts**, 309 comments ([HN](https://news.ycombinator.com/item?id=51062875))
+- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) — **105 pts**, 19 comments ([HN](https://news.ycombinator.com/item?id=51066798))
+- [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) — **115 pts**, 35 comments ([HN](https://news.ycombinator.com/item?id=51066416))
+- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) — **240 pts**, 57 comments ([HN](https://news.ycombinator.com/item?id=51055663))
+- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — **1220 pts**, 895 comments ([HN](https://news.ycombinator.com/item?id=51061881))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1262★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
+- **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1263★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33244★, `Rust`) — No description provided.
