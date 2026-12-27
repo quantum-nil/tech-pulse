@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-26 20:00 UTC** (`2026-12-26T20:43:05Z`)
+> Last updated: **2026-12-27 00:00 UTC** (`2026-12-27T00:29:51Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -8,16 +8,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1262 | 144 | 2026-12-16 |
-| [bharinosha/espectre](https://github.com/bharinosha/espectre) | espectre — adapted from a trending project | `Python` | 734 | 4 | 2026-12-13 |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1263 | 144 | 2026-12-16 |
 | [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer) | reverse-api-engineer — adapted from a trending project | `Python` | 688 | 19 | 2026-12-14 |
-| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | `Python` | 682 | 13 | 2026-12-23 |
-| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave. | `Shell` | 622 | 88 | 2026-12-17 |
+| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | `Python` | 687 | 13 | 2026-12-23 |
+| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave | `Shell` | 633 | 88 | 2026-12-17 |
 | [bharinosha/gnm](https://github.com/bharinosha/gnm) | gnm — adapted from a trending project | `Python` | 571 | 8 | 2026-12-15 |
 | [binkljinokef/strix](https://github.com/binkljinokef/strix) | strix — adapted from a trending project | `Python` | 558 | 12 | 2026-12-18 |
 | [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `Python` | 541 | 11 | 2026-12-18 |
-| [zeeekh35k/moli](https://github.com/zeeekh35k/moli) | moli — adapted from a trending project | `Python` | 379 | 1 | 2026-12-13 |
 | [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia) | DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 | `Python` | 352 | 8 | 2026-12-23 |
+| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 301 | 9 | 2026-12-18 |
+| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 | `Python` | 288 | 10 | 2026-12-23 |
 
 ## Developer Tools
 
