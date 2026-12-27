@@ -1,31 +1,20 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-27T19:32:34Z",
-  "updated_label": "2026-12-27 19:00 UTC",
-  "content_hash": "d8ff6b0c2105ad10",
+  "updated_at": "2026-12-27T23:38:10Z",
+  "updated_label": "2026-12-27 23:00 UTC",
+  "content_hash": "7679601c0eede549",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 217.8,
-    "max_top_score": 521,
-    "total_comments": 1191
+    "avg_top_score": 240.6,
+    "max_top_score": 814,
+    "total_comments": 1466
   },
   "keywords": {
-    "AI": 4
+    "AI": 6
   },
   "top": [
-    {
-      "id": 51075712,
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "hn_url": "https://news.ycombinator.com/item?id=51075712",
-      "domain": "chunkofcoal.com",
-      "by": "matthewmatthew",
-      "score": 188,
-      "comments": 47,
-      "time": 1798390260
-    },
     {
       "id": 51074546,
       "title": "Pulling Up the Ladder, Locking Down the Future",
@@ -33,20 +22,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51074546",
       "domain": "joshstrange.com",
       "by": "joshstrange",
-      "score": 299,
-      "comments": 130,
+      "score": 814,
+      "comments": 386,
       "time": 1798383758
     },
     {
-      "id": 51073598,
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "hn_url": "https://news.ycombinator.com/item?id=51073598",
-      "domain": "epoch.ai",
-      "by": "acossta",
-      "score": 245,
-      "comments": 171,
-      "time": 1798378164
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn_url": "https://news.ycombinator.com/item?id=51075712",
+      "domain": "chunkofcoal.com",
+      "by": "matthewmatthew",
+      "score": 413,
+      "comments": 82,
+      "time": 1798390260
+    },
+    {
+      "id": 51045308,
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51045308",
+      "domain": "blog.sigfpe.com",
+      "by": "u1hcw9nx",
+      "score": 91,
+      "comments": 26,
+      "time": 1798164302
     },
     {
       "id": 51072633,
@@ -55,9 +55,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072633",
       "domain": "eprint.iacr.org",
       "by": "quantumauditlab",
-      "score": 425,
-      "comments": 142,
+      "score": 523,
+      "comments": 164,
       "time": 1798369856
+    },
+    {
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "hn_url": "https://news.ycombinator.com/item?id=51073598",
+      "domain": "epoch.ai",
+      "by": "acossta",
+      "score": 331,
+      "comments": 260,
+      "time": 1798378164
     },
     {
       "id": 51073734,
@@ -66,8 +77,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073734",
       "domain": "tinyapps.org",
       "by": "_mpn_",
-      "score": 217,
-      "comments": 29,
+      "score": 296,
+      "comments": 56,
       "time": 1798379112
     },
     {
@@ -77,9 +88,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51074580",
       "domain": "events.ccc.de",
       "by": "sebastian_z",
-      "score": 123,
-      "comments": 63,
+      "score": 203,
+      "comments": 97,
       "time": 1798383927
+    },
+    {
+      "id": 51078365,
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "hn_url": "https://news.ycombinator.com/item?id=51078365",
+      "domain": "apollo.com",
+      "by": "toomuchtodo",
+      "score": 42,
+      "comments": 36,
+      "time": 1798406668
+    },
+    {
+      "id": 51078422,
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "hn_url": "https://news.ycombinator.com/item?id=51078422",
+      "domain": "hackerdude.tech",
+      "by": "Tiberium",
+      "score": 27,
+      "comments": 4,
+      "time": 1798407103
     },
     {
       "id": 51072336,
@@ -88,42 +121,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072336",
       "domain": "asahilinux.org",
       "by": "hjun1052",
-      "score": 359,
-      "comments": 148,
+      "score": 435,
+      "comments": 179,
       "time": 1798366434
-    },
-    {
-      "id": 51024725,
-      "title": "Predictive store forwarding on Zen 3",
-      "url": "https://hexrat.cc/pages/blog/2026_12_23",
-      "hn_url": "https://news.ycombinator.com/item?id=51024725",
-      "domain": "hexrat.cc",
-      "by": "renehsz",
-      "score": 18,
-      "comments": 1,
-      "time": 1798041197
-    },
-    {
-      "id": 51035710,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "hn_url": "https://news.ycombinator.com/item?id=51035710",
-      "domain": "sylvestre.dev",
-      "by": "kugurerdem",
-      "score": 268,
-      "comments": 72,
-      "time": 1798108041
-    },
-    {
-      "id": 51036693,
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "hn_url": "https://news.ycombinator.com/item?id=51036693",
-      "domain": "github.com",
-      "by": "gigatexal",
-      "score": 77,
-      "comments": 26,
-      "time": 1798115274
     },
     {
       "id": 51076855,
@@ -132,56 +132,100 @@
       "hn_url": "https://news.ycombinator.com/item?id=51076855",
       "domain": "sciencedaily.com",
       "by": "brandonb",
-      "score": 22,
-      "comments": 3,
+      "score": 207,
+      "comments": 77,
       "time": 1798397194
     },
     {
-      "id": 51071146,
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "hn_url": "https://news.ycombinator.com/item?id=51071146",
+      "id": 51050428,
+      "title": "MASS: Music Assistant Shelf Selector",
+      "url": "https://beyondtheveg.co.uk/mass/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050428",
+      "domain": "beyondtheveg.co.uk",
+      "by": "zdw",
+      "score": 9,
+      "comments": 0,
+      "time": 1798212304
+    },
+    {
+      "id": 51076992,
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "hn_url": "https://news.ycombinator.com/item?id=51076992",
       "domain": "jbkempf.com",
-      "by": "ksec",
-      "score": 237,
-      "comments": 46,
-      "time": 1798354128
+      "by": "todsacerdoti",
+      "score": 36,
+      "comments": 6,
+      "time": 1798398175
     },
     {
-      "id": 51065904,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "hn_url": "https://news.ycombinator.com/item?id=51065904",
-      "domain": "media.mit.edu",
-      "by": "ndr",
-      "score": 521,
-      "comments": 42,
-      "time": 1798315282
+      "id": 51077249,
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "hn_url": "https://news.ycombinator.com/item?id=51077249",
+      "domain": "ft.com",
+      "by": "cs702",
+      "score": 141,
+      "comments": 75,
+      "time": 1798399729
     },
     {
-      "id": 51075346,
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "hn_url": "https://news.ycombinator.com/item?id=51075346",
-      "domain": "media.ccc.de",
-      "by": "freelaptops",
-      "score": 22,
-      "comments": 3,
-      "time": 1798388186
-    },
-    {
-      "id": 51073273,
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "url": "https://news.ycombinator.com/item?id=51073273",
-      "hn_url": "https://news.ycombinator.com/item?id=51073273",
-      "domain": "news.ycombinator.com",
-      "by": "joddystreet",
-      "score": 246,
-      "comments": 268,
-      "time": 1798375719
+      "id": 51079241,
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "hn_url": "https://news.ycombinator.com/item?id=51079241",
+      "domain": "x.com",
+      "by": "rot33",
+      "score": 41,
+      "comments": 18,
+      "time": 1798412755
     }
   ],
   "show": [
+    {
+      "id": 51079157,
+      "title": "Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away",
+      "url": "https://alfanick.github.io/FreeRDP/Web/",
+      "hn_url": "https://news.ycombinator.com/item?id=51079157",
+      "domain": "alfanick.github.io",
+      "by": "alfanick",
+      "score": 2,
+      "comments": 0,
+      "time": 1798412195
+    },
+    {
+      "id": 51077548,
+      "title": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+      "url": "https://onemilliontoken.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51077548",
+      "domain": "onemilliontoken.com",
+      "by": "apherio",
+      "score": 4,
+      "comments": 0,
+      "time": 1798401521
+    },
+    {
+      "id": 51077485,
+      "title": "Show HN: A font that styles Markdown as you type",
+      "url": "https://krzyzanowskim.com/notosans-markdown/",
+      "hn_url": "https://news.ycombinator.com/item?id=51077485",
+      "domain": "krzyzanowskim.com",
+      "by": "krzyzanowskim",
+      "score": 4,
+      "comments": 0,
+      "time": 1798401162
+    },
+    {
+      "id": 51073855,
+      "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
+      "url": "https://open-3d-london.maxharrison.me",
+      "hn_url": "https://news.ycombinator.com/item?id=51073855",
+      "domain": "open-3d-london.maxharrison.me",
+      "by": "maxharrison",
+      "score": 7,
+      "comments": 0,
+      "time": 1798379827
+    },
     {
       "id": 51076409,
       "title": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
@@ -189,20 +233,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51076409",
       "domain": "a.rno.tt",
       "by": "acorn221",
-      "score": 2,
-      "comments": 0,
-      "time": 1798394370
-    },
-    {
-      "id": 51075992,
-      "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
-      "url": "https://crewchief.cc/tools/warranty-extensions",
-      "hn_url": "https://news.ycombinator.com/item?id=51075992",
-      "domain": "crewchief.cc",
-      "by": "meandave",
       "score": 3,
       "comments": 0,
-      "time": 1798392000
+      "time": 1798394370
     },
     {
       "id": 51074360,
@@ -216,15 +249,26 @@
       "time": 1798382908
     },
     {
-      "id": 51073855,
-      "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
-      "url": "https://open-3d-london.maxharrison.me",
-      "hn_url": "https://news.ycombinator.com/item?id=51073855",
-      "domain": "open-3d-london.maxharrison.me",
-      "by": "maxharrison",
-      "score": 4,
+      "id": 51075992,
+      "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
+      "url": "https://crewchief.cc/tools/warranty-extensions",
+      "hn_url": "https://news.ycombinator.com/item?id=51075992",
+      "domain": "crewchief.cc",
+      "by": "meandave",
+      "score": 3,
       "comments": 0,
-      "time": 1798379827
+      "time": 1798392000
+    },
+    {
+      "id": 51073744,
+      "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
+      "url": "https://icon.cooking/demo",
+      "hn_url": "https://news.ycombinator.com/item?id=51073744",
+      "domain": "icon.cooking",
+      "by": "alxzw",
+      "score": 4,
+      "comments": 1,
+      "time": 1798379145
     },
     {
       "id": 51073713,
@@ -234,63 +278,19 @@
       "domain": "chess-in-the-park.crisp-rain-5916.chatgpt.site",
       "by": "coziestSoup",
       "score": 4,
-      "comments": 2,
+      "comments": 3,
       "time": 1798378989
     },
     {
-      "id": 51074654,
-      "title": "Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed",
-      "url": "https://github.com/karim852/KUMO-Domain-Recon-Tool",
-      "hn_url": "https://news.ycombinator.com/item?id=51074654",
+      "id": 51059526,
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "hn_url": "https://news.ycombinator.com/item?id=51059526",
       "domain": "github.com",
-      "by": "k0r1m",
-      "score": 4,
-      "comments": 0,
-      "time": 1798384518
-    },
-    {
-      "id": 51074572,
-      "title": "Show HN: Verified SectorLISP",
-      "url": "https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221",
-      "hn_url": "https://news.ycombinator.com/item?id=51074572",
-      "domain": "github.com",
-      "by": "jincg",
-      "score": 2,
-      "comments": 0,
-      "time": 1798383892
-    },
-    {
-      "id": 51074287,
-      "title": "Show HN: A FOSS professional video editor on Linux, Windows and macOS",
-      "url": "https://github.com/OakVideoEditorCommunity/oak-editor",
-      "hn_url": "https://news.ycombinator.com/item?id=51074287",
-      "domain": "github.com",
-      "by": "mikesolar0819",
-      "score": 4,
-      "comments": 0,
-      "time": 1798382438
-    },
-    {
-      "id": 51069573,
-      "title": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "hn_url": "https://news.ycombinator.com/item?id=51069573",
-      "domain": "github.com",
-      "by": "subtlemuffins",
-      "score": 68,
-      "comments": 30,
-      "time": 1798338948
-    },
-    {
-      "id": 51073744,
-      "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
-      "url": "https://icon.cooking/demo",
-      "hn_url": "https://news.ycombinator.com/item?id=51073744",
-      "domain": "icon.cooking",
-      "by": "alxzw",
-      "score": 3,
-      "comments": 0,
-      "time": 1798379145
+      "by": "tuct",
+      "score": 252,
+      "comments": 67,
+      "time": 1798280778
     }
   ],
   "ask": [
@@ -301,31 +301,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073273",
       "domain": "news.ycombinator.com",
       "by": "joddystreet",
-      "score": 246,
-      "comments": 268,
+      "score": 343,
+      "comments": 360,
       "time": 1798375719
     },
     {
-      "id": 51076681,
-      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
-      "url": "https://news.ycombinator.com/item?id=51076681",
-      "hn_url": "https://news.ycombinator.com/item?id=51076681",
+      "id": 51079117,
+      "title": "GitHub Won't Let Me Pay",
+      "url": "https://news.ycombinator.com/item?id=51079117",
+      "hn_url": "https://news.ycombinator.com/item?id=51079117",
       "domain": "news.ycombinator.com",
-      "by": "emilfihlman",
-      "score": 15,
-      "comments": 16,
-      "time": 1798395961
-    },
-    {
-      "id": 51076089,
-      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
-      "url": "https://news.ycombinator.com/item?id=51076089",
-      "hn_url": "https://news.ycombinator.com/item?id=51076089",
-      "domain": "news.ycombinator.com",
-      "by": "babytech",
-      "score": 8,
+      "by": "lukevp",
+      "score": 2,
       "comments": 0,
-      "time": 1798392532
+      "time": 1798411935
     },
     {
       "id": 51061881,
@@ -334,9 +323,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51061881",
       "domain": "news.ycombinator.com",
       "by": "thelamer",
-      "score": 1787,
-      "comments": 1290,
+      "score": 1815,
+      "comments": 1308,
       "time": 1798297846
+    },
+    {
+      "id": 51076089,
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "hn_url": "https://news.ycombinator.com/item?id=51076089",
+      "domain": "news.ycombinator.com",
+      "by": "babytech",
+      "score": 14,
+      "comments": 4,
+      "time": 1798392532
     },
     {
       "id": 51063812,
@@ -345,20 +345,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "domain": "news.ycombinator.com",
       "by": "shakermaker83",
-      "score": 211,
-      "comments": 340,
+      "score": 213,
+      "comments": 347,
       "time": 1798305839
-    },
-    {
-      "id": 51071910,
-      "title": "Ask HN: Writing a Book",
-      "url": "https://news.ycombinator.com/item?id=51071910",
-      "hn_url": "https://news.ycombinator.com/item?id=51071910",
-      "domain": "news.ycombinator.com",
-      "by": "roede",
-      "score": 36,
-      "comments": 39,
-      "time": 1798362001
     },
     {
       "id": 51053147,
@@ -367,8 +356,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053147",
       "domain": "news.ycombinator.com",
       "by": "floweronthehill",
-      "score": 633,
-      "comments": 930,
+      "score": 636,
+      "comments": 931,
       "time": 1798228400
     },
     {
@@ -378,8 +367,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51061126",
       "domain": "news.ycombinator.com",
       "by": "ilumanty",
-      "score": 183,
-      "comments": 157,
+      "score": 184,
+      "comments": 160,
       "time": 1798293894
     },
     {
@@ -389,20 +378,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51069669",
       "domain": "news.ycombinator.com",
       "by": "alexgyurov",
-      "score": 74,
-      "comments": 83,
+      "score": 75,
+      "comments": 87,
       "time": 1798339706
     },
     {
-      "id": 51073954,
-      "title": "Ask HN: What software is made by humans?",
-      "url": "https://news.ycombinator.com/item?id=51073954",
-      "hn_url": "https://news.ycombinator.com/item?id=51073954",
+      "id": 51063238,
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "hn_url": "https://news.ycombinator.com/item?id=51063238",
       "domain": "news.ycombinator.com",
-      "by": "noaiatallplease",
-      "score": 55,
-      "comments": 63,
-      "time": 1798380495
+      "by": "pacarvalho",
+      "score": 343,
+      "comments": 321,
+      "time": 1798303337
+    },
+    {
+      "id": 51077837,
+      "title": "Ideas ≥ Execution",
+      "url": "https://news.ycombinator.com/item?id=51077837",
+      "hn_url": "https://news.ycombinator.com/item?id=51077837",
+      "domain": "news.ycombinator.com",
+      "by": "j2bax",
+      "score": 3,
+      "comments": 4,
+      "time": 1798403186
     }
   ]
 }
