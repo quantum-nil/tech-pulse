@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-27 13:00 UTC` · **Days Tracked:** `7` · **Total Snapshots:** `50`
+> **Last Refreshed:** `2026-12-27 22:00 UTC` · **Days Tracked:** `7` · **Total Snapshots:** `53`
 
 ## Live Trend Dashboard
 
@@ -17,8 +17,8 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-27 06:00 UTC` | Avg score `244.3` · `1739` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-27 06:00 UTC` | `40` repos · top `33618★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-27 19:00 UTC` | Avg score `217.8` · `1191` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-27 14:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-26 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
@@ -28,18 +28,18 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — **949 pts**, 383 comments ([HN](https://news.ycombinator.com/item?id=51062875))
-- [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/) — **60 pts**, 9 comments ([HN](https://news.ycombinator.com/item?id=51070257))
-- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) — **186 pts**, 10 comments ([HN](https://news.ycombinator.com/item?id=51065904))
-- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/) — **47 pts**, 4 comments ([HN](https://news.ycombinator.com/item?id=51070142))
-- [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/) — **24 pts**, 1 comments ([HN](https://news.ycombinator.com/item?id=51033495))
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) — **188 pts**, 47 comments ([HN](https://news.ycombinator.com/item?id=51075712))
+- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — **299 pts**, 130 comments ([HN](https://news.ycombinator.com/item?id=51074546))
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — **245 pts**, 171 comments ([HN](https://news.ycombinator.com/item?id=51073598))
+- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) — **425 pts**, 142 comments ([HN](https://news.ycombinator.com/item?id=51072633))
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) — **217 pts**, 29 comments ([HN](https://news.ycombinator.com/item?id=51073734))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1263★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
-- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33618★, `Rust`) — No description provided.
+- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33697★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
