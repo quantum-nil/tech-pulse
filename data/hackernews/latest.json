@@ -1,30 +1,85 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-27T14:21:13Z",
-  "updated_label": "2026-12-27 14:00 UTC",
-  "content_hash": "2244307e622c1b26",
+  "updated_at": "2026-12-27T19:32:34Z",
+  "updated_label": "2026-12-27 19:00 UTC",
+  "content_hash": "d8ff6b0c2105ad10",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 122.3,
-    "max_top_score": 424,
-    "total_comments": 699
+    "avg_top_score": 217.8,
+    "max_top_score": 521,
+    "total_comments": 1191
   },
   "keywords": {
-    "AI": 3
+    "AI": 4
   },
   "top": [
     {
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn_url": "https://news.ycombinator.com/item?id=51075712",
+      "domain": "chunkofcoal.com",
+      "by": "matthewmatthew",
+      "score": 188,
+      "comments": 47,
+      "time": 1798390260
+    },
+    {
+      "id": 51074546,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn_url": "https://news.ycombinator.com/item?id=51074546",
+      "domain": "joshstrange.com",
+      "by": "joshstrange",
+      "score": 299,
+      "comments": 130,
+      "time": 1798383758
+    },
+    {
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "hn_url": "https://news.ycombinator.com/item?id=51073598",
+      "domain": "epoch.ai",
+      "by": "acossta",
+      "score": 245,
+      "comments": 171,
+      "time": 1798378164
+    },
+    {
       "id": 51072633,
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
       "hn_url": "https://news.ycombinator.com/item?id=51072633",
       "domain": "eprint.iacr.org",
       "by": "quantumauditlab",
-      "score": 191,
-      "comments": 53,
+      "score": 425,
+      "comments": 142,
       "time": 1798369856
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51073734",
+      "domain": "tinyapps.org",
+      "by": "_mpn_",
+      "score": 217,
+      "comments": 29,
+      "time": 1798379112
+    },
+    {
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51074580",
+      "domain": "events.ccc.de",
+      "by": "sebastian_z",
+      "score": 123,
+      "comments": 63,
+      "time": 1798383927
     },
     {
       "id": 51072336,
@@ -33,9 +88,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072336",
       "domain": "asahilinux.org",
       "by": "hjun1052",
-      "score": 169,
-      "comments": 72,
+      "score": 359,
+      "comments": 148,
       "time": 1798366434
+    },
+    {
+      "id": 51024725,
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "hn_url": "https://news.ycombinator.com/item?id=51024725",
+      "domain": "hexrat.cc",
+      "by": "renehsz",
+      "score": 18,
+      "comments": 1,
+      "time": 1798041197
+    },
+    {
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "hn_url": "https://news.ycombinator.com/item?id=51035710",
+      "domain": "sylvestre.dev",
+      "by": "kugurerdem",
+      "score": 268,
+      "comments": 72,
+      "time": 1798108041
+    },
+    {
+      "id": 51036693,
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "hn_url": "https://news.ycombinator.com/item?id=51036693",
+      "domain": "github.com",
+      "by": "gigatexal",
+      "score": 77,
+      "comments": 26,
+      "time": 1798115274
+    },
+    {
+      "id": 51076855,
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "hn_url": "https://news.ycombinator.com/item?id=51076855",
+      "domain": "sciencedaily.com",
+      "by": "brandonb",
+      "score": 22,
+      "comments": 3,
+      "time": 1798397194
     },
     {
       "id": 51071146,
@@ -44,8 +143,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51071146",
       "domain": "jbkempf.com",
       "by": "ksec",
-      "score": 187,
-      "comments": 39,
+      "score": 237,
+      "comments": 46,
       "time": 1798354128
     },
     {
@@ -55,20 +154,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51065904",
       "domain": "media.mit.edu",
       "by": "ndr",
-      "score": 424,
-      "comments": 31,
+      "score": 521,
+      "comments": 42,
       "time": 1798315282
     },
     {
-      "id": 51035710,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "hn_url": "https://news.ycombinator.com/item?id=51035710",
-      "domain": "sylvestre.dev",
-      "by": "kugurerdem",
-      "score": 90,
-      "comments": 37,
-      "time": 1798108041
+      "id": 51075346,
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "hn_url": "https://news.ycombinator.com/item?id=51075346",
+      "domain": "media.ccc.de",
+      "by": "freelaptops",
+      "score": 22,
+      "comments": 3,
+      "time": 1798388186
     },
     {
       "id": 51073273,
@@ -77,111 +176,45 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073273",
       "domain": "news.ycombinator.com",
       "by": "joddystreet",
-      "score": 24,
-      "comments": 25,
+      "score": 246,
+      "comments": 268,
       "time": 1798375719
-    },
-    {
-      "id": 51072509,
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "hn_url": "https://news.ycombinator.com/item?id=51072509",
-      "domain": "unwall.app",
-      "by": "bryanrasmussen",
-      "score": 45,
-      "comments": 13,
-      "time": 1798368526
-    },
-    {
-      "id": 51072023,
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "hn_url": "https://news.ycombinator.com/item?id=51072023",
-      "domain": "nippon.com",
-      "by": "DeepLogin",
-      "score": 235,
-      "comments": 159,
-      "time": 1798362999
-    },
-    {
-      "id": 51070087,
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "hn_url": "https://news.ycombinator.com/item?id=51070087",
-      "domain": "bsos.umd.edu",
-      "by": "gmays",
-      "score": 138,
-      "comments": 196,
-      "time": 1798343272
-    },
-    {
-      "id": 51034370,
-      "title": "Unraveling the Iridescence of Bird Feathers",
-      "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
-      "hn_url": "https://news.ycombinator.com/item?id=51034370",
-      "domain": "fau.eu",
-      "by": "1659447091",
-      "score": 11,
-      "comments": 1,
-      "time": 1798096097
-    },
-    {
-      "id": 51035138,
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "hn_url": "https://news.ycombinator.com/item?id=51035138",
-      "domain": "saasmag.com",
-      "by": "luu",
-      "score": 101,
-      "comments": 36,
-      "time": 1798103247
-    },
-    {
-      "id": 51070142,
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51070142",
-      "domain": "dither-lang.netlify.app",
-      "by": "droidjj",
-      "score": 128,
-      "comments": 27,
-      "time": 1798343854
-    },
-    {
-      "id": 51063422,
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "hn_url": "https://news.ycombinator.com/item?id=51063422",
-      "domain": "twitter.com",
-      "by": "msephton",
-      "score": 9,
-      "comments": 2,
-      "time": 1798304075
-    },
-    {
-      "id": 51072320,
-      "title": "Full Birch and Swinnerton-Dyer Conjecture",
-      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-      "hn_url": "https://news.ycombinator.com/item?id=51072320",
-      "domain": "github.com",
-      "by": "bananaflag",
-      "score": 30,
-      "comments": 4,
-      "time": 1798366221
-    },
-    {
-      "id": 51023882,
-      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "hn_url": "https://news.ycombinator.com/item?id=51023882",
-      "domain": "youtube.com",
-      "by": "NordStreamYacht",
-      "score": 52,
-      "comments": 4,
-      "time": 1798037585
     }
   ],
   "show": [
+    {
+      "id": 51076409,
+      "title": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
+      "url": "https://a.rno.tt/",
+      "hn_url": "https://news.ycombinator.com/item?id=51076409",
+      "domain": "a.rno.tt",
+      "by": "acorn221",
+      "score": 2,
+      "comments": 0,
+      "time": 1798394370
+    },
+    {
+      "id": 51075992,
+      "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
+      "url": "https://crewchief.cc/tools/warranty-extensions",
+      "hn_url": "https://news.ycombinator.com/item?id=51075992",
+      "domain": "crewchief.cc",
+      "by": "meandave",
+      "score": 3,
+      "comments": 0,
+      "time": 1798392000
+    },
+    {
+      "id": 51074360,
+      "title": "Show HN: Hourglass – Step into 60 living historical eras",
+      "url": "https://enterhourglass.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51074360",
+      "domain": "enterhourglass.com",
+      "by": "jfletcher64",
+      "score": 3,
+      "comments": 2,
+      "time": 1798382908
+    },
     {
       "id": 51073855,
       "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
@@ -189,31 +222,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073855",
       "domain": "open-3d-london.maxharrison.me",
       "by": "maxharrison",
-      "score": 2,
+      "score": 4,
       "comments": 0,
       "time": 1798379827
     },
     {
-      "id": 51073447,
-      "title": "Show HN: 1emit – Automatically post product updates across multiple platforms",
-      "url": "https://www.1emit.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51073447",
-      "domain": "1emit.com",
-      "by": "pchp",
-      "score": 2,
-      "comments": 0,
-      "time": 1798376987
+      "id": 51073713,
+      "title": "Show HN: A fun chess game I made for my kid",
+      "url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+      "hn_url": "https://news.ycombinator.com/item?id=51073713",
+      "domain": "chess-in-the-park.crisp-rain-5916.chatgpt.site",
+      "by": "coziestSoup",
+      "score": 4,
+      "comments": 2,
+      "time": 1798378989
     },
     {
-      "id": 51072976,
-      "title": "Show HN: Macbeth as Puppet Theater",
-      "url": "https://macbeth.10kilobyte.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51072976",
-      "domain": "macbeth.10kilobyte.com",
-      "by": "diversen7",
+      "id": 51074654,
+      "title": "Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed",
+      "url": "https://github.com/karim852/KUMO-Domain-Recon-Tool",
+      "hn_url": "https://news.ycombinator.com/item?id=51074654",
+      "domain": "github.com",
+      "by": "k0r1m",
+      "score": 4,
+      "comments": 0,
+      "time": 1798384518
+    },
+    {
+      "id": 51074572,
+      "title": "Show HN: Verified SectorLISP",
+      "url": "https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221",
+      "hn_url": "https://news.ycombinator.com/item?id=51074572",
+      "domain": "github.com",
+      "by": "jincg",
       "score": 2,
-      "comments": 1,
-      "time": 1798373271
+      "comments": 0,
+      "time": 1798383892
+    },
+    {
+      "id": 51074287,
+      "title": "Show HN: A FOSS professional video editor on Linux, Windows and macOS",
+      "url": "https://github.com/OakVideoEditorCommunity/oak-editor",
+      "hn_url": "https://news.ycombinator.com/item?id=51074287",
+      "domain": "github.com",
+      "by": "mikesolar0819",
+      "score": 4,
+      "comments": 0,
+      "time": 1798382438
     },
     {
       "id": 51069573,
@@ -222,75 +277,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51069573",
       "domain": "github.com",
       "by": "subtlemuffins",
-      "score": 65,
-      "comments": 25,
+      "score": 68,
+      "comments": 30,
       "time": 1798338948
     },
     {
-      "id": 51072426,
-      "title": "Show HN: Quartz Key Sounds",
-      "url": "https://onekeystroke.com/sounds/quartz",
-      "hn_url": "https://news.ycombinator.com/item?id=51072426",
-      "domain": "onekeystroke.com",
-      "by": "s-xyz",
-      "score": 4,
+      "id": 51073744,
+      "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
+      "url": "https://icon.cooking/demo",
+      "hn_url": "https://news.ycombinator.com/item?id=51073744",
+      "domain": "icon.cooking",
+      "by": "alxzw",
+      "score": 3,
       "comments": 0,
-      "time": 1798367589
-    },
-    {
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "hn_url": "https://news.ycombinator.com/item?id=51059526",
-      "domain": "github.com",
-      "by": "tuct",
-      "score": 246,
-      "comments": 66,
-      "time": 1798280778
-    },
-    {
-      "id": 51070096,
-      "title": "Show HN: LabStock – a marketplace for used and surplus lab equipment",
-      "url": "https://www.labstock.shop/",
-      "hn_url": "https://news.ycombinator.com/item?id=51070096",
-      "domain": "labstock.shop",
-      "by": "jaskirat16",
-      "score": 9,
-      "comments": 2,
-      "time": 1798343330
-    },
-    {
-      "id": 51071355,
-      "title": "Show HN: Hacker News with the missing slop button",
-      "url": "https://sloppy.news",
-      "hn_url": "https://news.ycombinator.com/item?id=51071355",
-      "domain": "sloppy.news",
-      "by": "remywang",
-      "score": 12,
-      "comments": 10,
-      "time": 1798355923
-    },
-    {
-      "id": 51065080,
-      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-      "url": "https://nycoverworld.volkopat.me",
-      "hn_url": "https://news.ycombinator.com/item?id=51065080",
-      "domain": "nycoverworld.volkopat.me",
-      "by": "volkopat2",
-      "score": 18,
-      "comments": 7,
-      "time": 1798311523
-    },
-    {
-      "id": 51066633,
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "hn_url": "https://news.ycombinator.com/item?id=51066633",
-      "domain": "github.com",
-      "by": "barnabycarter",
-      "score": 21,
-      "comments": 5,
-      "time": 1798318987
+      "time": 1798379145
     }
   ],
   "ask": [
@@ -301,9 +301,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073273",
       "domain": "news.ycombinator.com",
       "by": "joddystreet",
-      "score": 24,
-      "comments": 25,
+      "score": 246,
+      "comments": 268,
       "time": 1798375719
+    },
+    {
+      "id": 51076681,
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "url": "https://news.ycombinator.com/item?id=51076681",
+      "hn_url": "https://news.ycombinator.com/item?id=51076681",
+      "domain": "news.ycombinator.com",
+      "by": "emilfihlman",
+      "score": 15,
+      "comments": 16,
+      "time": 1798395961
+    },
+    {
+      "id": 51076089,
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "hn_url": "https://news.ycombinator.com/item?id=51076089",
+      "domain": "news.ycombinator.com",
+      "by": "babytech",
+      "score": 8,
+      "comments": 0,
+      "time": 1798392532
     },
     {
       "id": 51061881,
@@ -312,31 +334,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51061881",
       "domain": "news.ycombinator.com",
       "by": "thelamer",
-      "score": 1725,
-      "comments": 1244,
+      "score": 1787,
+      "comments": 1290,
       "time": 1798297846
-    },
-    {
-      "id": 51073954,
-      "title": "Ask HN: What software is made by humans?",
-      "url": "https://news.ycombinator.com/item?id=51073954",
-      "hn_url": "https://news.ycombinator.com/item?id=51073954",
-      "domain": "news.ycombinator.com",
-      "by": "noaiatallplease",
-      "score": 2,
-      "comments": 0,
-      "time": 1798380495
-    },
-    {
-      "id": 51071910,
-      "title": "Ask HN: Writing a Book",
-      "url": "https://news.ycombinator.com/item?id=51071910",
-      "hn_url": "https://news.ycombinator.com/item?id=51071910",
-      "domain": "news.ycombinator.com",
-      "by": "roede",
-      "score": 28,
-      "comments": 26,
-      "time": 1798362001
     },
     {
       "id": 51063812,
@@ -345,42 +345,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "domain": "news.ycombinator.com",
       "by": "shakermaker83",
-      "score": 197,
-      "comments": 302,
+      "score": 211,
+      "comments": 340,
       "time": 1798305839
     },
     {
-      "id": 51069669,
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "hn_url": "https://news.ycombinator.com/item?id=51069669",
+      "id": 51071910,
+      "title": "Ask HN: Writing a Book",
+      "url": "https://news.ycombinator.com/item?id=51071910",
+      "hn_url": "https://news.ycombinator.com/item?id=51071910",
       "domain": "news.ycombinator.com",
-      "by": "alexgyurov",
-      "score": 71,
-      "comments": 79,
-      "time": 1798339706
-    },
-    {
-      "id": 51073523,
-      "title": "Ask HN: How do you decide what not to build?",
-      "url": "https://news.ycombinator.com/item?id=51073523",
-      "hn_url": "https://news.ycombinator.com/item?id=51073523",
-      "domain": "news.ycombinator.com",
-      "by": "csverrhag",
-      "score": 3,
-      "comments": 1,
-      "time": 1798377567
-    },
-    {
-      "id": 51061126,
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "hn_url": "https://news.ycombinator.com/item?id=51061126",
-      "domain": "news.ycombinator.com",
-      "by": "ilumanty",
-      "score": 182,
-      "comments": 154,
-      "time": 1798293894
+      "by": "roede",
+      "score": 36,
+      "comments": 39,
+      "time": 1798362001
     },
     {
       "id": 51053147,
@@ -389,20 +367,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51053147",
       "domain": "news.ycombinator.com",
       "by": "floweronthehill",
-      "score": 625,
-      "comments": 921,
+      "score": 633,
+      "comments": 930,
       "time": 1798228400
     },
     {
-      "id": 51067585,
-      "title": "Ask HN: Is your 3D printer worth the time and money?",
-      "url": "https://news.ycombinator.com/item?id=51067585",
-      "hn_url": "https://news.ycombinator.com/item?id=51067585",
+      "id": 51061126,
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "hn_url": "https://news.ycombinator.com/item?id=51061126",
       "domain": "news.ycombinator.com",
-      "by": "sreekanth67",
-      "score": 56,
-      "comments": 98,
-      "time": 1798324305
+      "by": "ilumanty",
+      "score": 183,
+      "comments": 157,
+      "time": 1798293894
+    },
+    {
+      "id": 51069669,
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "hn_url": "https://news.ycombinator.com/item?id=51069669",
+      "domain": "news.ycombinator.com",
+      "by": "alexgyurov",
+      "score": 74,
+      "comments": 83,
+      "time": 1798339706
+    },
+    {
+      "id": 51073954,
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "hn_url": "https://news.ycombinator.com/item?id=51073954",
+      "domain": "news.ycombinator.com",
+      "by": "noaiatallplease",
+      "score": 55,
+      "comments": 63,
+      "time": 1798380495
     }
   ]
 }

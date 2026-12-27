@@ -24,3 +24,4 @@ timestamp,content_hash,top_count,avg_top_score,max_top_score,total_comments,top_
 2026-12-27T00:29:51Z,ddb0cea83c2ec663,15,229.9,1220,1936,51062875,Frontier AI arrives in laptop-sized open models approximately 11 months later,AI
 2026-12-27T06:57:43Z,013f27fd4deaa685,15,244.3,1583,1739,51062875,Frontier AI arrives in laptop-sized open models approximately 11 months later,AI
 2026-12-27T14:21:13Z,2244307e622c1b26,15,122.3,424,699,51072633,New Collision Attacks on SHA-512 (37- and 38-step practical collisions),AI
+2026-12-27T19:32:34Z,d8ff6b0c2105ad10,15,217.8,521,1191,51075712,JSON Huang: an algorithm for parsing JSON on GPUs,AI
