@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-27 06:00 UTC** (`2026-12-27T06:57:44Z`)
+> Last updated: **2026-12-27 14:00 UTC** (`2026-12-27T14:21:14Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -53,16 +53,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [anthropics/rattle](https://github.com/anthropics/rattle) | No description provided. | `Rust` | 33618 | 2861 | 2026-12-17 |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | `Rust` | 6847 | 688 | 2026-12-24 |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any mode… | `Rust` | 6575 | 747 | 2026-12-15 |
-| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1766 | 168 | 2026-12-14 |
-| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1244 | 188 | 2026-12-20 |
-| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | `Rust` | 1008 | 71 | 2026-12-20 |
-| [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth) | mathematically better textures | `Rust` | 934 | 49 | 2026-12-18 |
-| [openai/jillclimb](https://github.com/openai/jillclimb) | Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots. | `Rust` | 919 | 68 | 2026-12-16 |
-| [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | `Rust` | 864 | 66 | 2026-12-22 |
-| [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay) | NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryN… | `Rust` | 696 | 48 | 2026-12-16 |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | No description provided. | `Rust` | 33697 | 2877 | 2026-12-17 |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | `Rust` | 7771 | 800 | 2026-12-24 |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any mode… | `Rust` | 6627 | 753 | 2026-12-15 |
+| [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | `Rust` | 1800 | 172 | 2026-12-14 |
+| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1262 | 192 | 2026-12-20 |
+| [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth) | mathematically better textures | `Rust` | 1047 | 59 | 2026-12-18 |
+| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | `Rust` | 1028 | 75 | 2026-12-20 |
+| [openai/jillclimb](https://github.com/openai/jillclimb) | Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots. | `Rust` | 923 | 68 | 2026-12-16 |
+| [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | `Rust` | 903 | 69 | 2026-12-22 |
+| [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay) | NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryN… | `Rust` | 722 | 48 | 2026-12-16 |
 
 ---
 *Data source: Official [GitHub REST Search API](https://docs.github.com/en/rest/search/search).*
