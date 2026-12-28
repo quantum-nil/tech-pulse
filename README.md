@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-28 07:00 UTC` · **Days Tracked:** `8` · **Total Snapshots:** `55`
+> **Last Refreshed:** `2026-12-28 22:00 UTC` · **Days Tracked:** `8` · **Total Snapshots:** `57`
 
 ## Live Trend Dashboard
 
@@ -17,8 +17,8 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-28 05:00 UTC` | Avg score `268.2` · `1523` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-27 14:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-28 16:00 UTC` | Avg score `317.0` · `1694` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-28 16:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-26 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
@@ -28,15 +28,15 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) — **326 pts**, 169 comments ([HN](https://news.ycombinator.com/item?id=51080048))
-- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) — **105 pts**, 17 comments ([HN](https://news.ycombinator.com/item?id=51081074))
-- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — **1287 pts**, 574 comments ([HN](https://news.ycombinator.com/item?id=51074546))
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — **689 pts**, 188 comments ([HN](https://news.ycombinator.com/item?id=51080837))
-- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) — **26 pts**, 2 comments ([HN](https://news.ycombinator.com/item?id=51081476))
+- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html) — **231 pts**, 38 comments ([HN](https://news.ycombinator.com/item?id=51087429))
+- [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) — **226 pts**, 115 comments ([HN](https://news.ycombinator.com/item?id=51086663))
+- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) — **1714 pts**, 686 comments ([HN](https://news.ycombinator.com/item?id=51083345))
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) — **92 pts**, 10 comments ([HN](https://news.ycombinator.com/item?id=51086990))
+- [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211) — **552 pts**, 155 comments ([HN](https://news.ycombinator.com/item?id=51086611))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [xuliang2024/lowb](https://github.com/xuliang2024/lowb) (1263★, `TypeScript`) — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、…
+- **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3237★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33697★, `Rust`) — No description provided.
