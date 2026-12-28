@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-27 22:00 UTC` · **Days Tracked:** `7` · **Total Snapshots:** `53`
+> **Last Refreshed:** `2026-12-28 07:00 UTC` · **Days Tracked:** `8` · **Total Snapshots:** `55`
 
 ## Live Trend Dashboard
 
@@ -17,22 +17,22 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-27 19:00 UTC` | Avg score `217.8` · `1191` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-28 05:00 UTC` | Avg score `268.2` · `1523` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
 | [GitHub Radar](feeds/github_radar.md) | `2026-12-27 14:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-26 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md) · [2026-12-21](digests/2026-12-21.md)
+**Recent Daily Digests:** [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) — **188 pts**, 47 comments ([HN](https://news.ycombinator.com/item?id=51075712))
-- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — **299 pts**, 130 comments ([HN](https://news.ycombinator.com/item?id=51074546))
-- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — **245 pts**, 171 comments ([HN](https://news.ycombinator.com/item?id=51073598))
-- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) — **425 pts**, 142 comments ([HN](https://news.ycombinator.com/item?id=51072633))
-- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) — **217 pts**, 29 comments ([HN](https://news.ycombinator.com/item?id=51073734))
+- [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) — **326 pts**, 169 comments ([HN](https://news.ycombinator.com/item?id=51080048))
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) — **105 pts**, 17 comments ([HN](https://news.ycombinator.com/item?id=51081074))
+- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — **1287 pts**, 574 comments ([HN](https://news.ycombinator.com/item?id=51074546))
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — **689 pts**, 188 comments ([HN](https://news.ycombinator.com/item?id=51080837))
+- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) — **26 pts**, 2 comments ([HN](https://news.ycombinator.com/item?id=51081476))
 
 ### Rising GitHub Repositories
 
