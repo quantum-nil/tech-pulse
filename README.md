@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-29 07:00 UTC` · **Days Tracked:** `9` · **Total Snapshots:** `59`
+> **Last Refreshed:** `2026-12-29 20:00 UTC` · **Days Tracked:** `9` · **Total Snapshots:** `63`
 
 ## Live Trend Dashboard
 
@@ -17,9 +17,9 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-29 00:00 UTC` | Avg score `325.4` · `1421` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-29 00:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
-| [arXiv Research](feeds/arxiv.md) | `2026-12-26 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-29 16:00 UTC` | Avg score `256.1` · `1827` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-29 16:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [arXiv Research](feeds/arxiv.md) | `2026-12-29 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
 **Recent Daily Digests:** [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md)
@@ -28,26 +28,26 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Time to DeClaude](https://de-claude.net/) — **1003 pts**, 216 comments ([HN](https://news.ycombinator.com/item?id=51093837))
-- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) — **539 pts**, 255 comments ([HN](https://news.ycombinator.com/item?id=51093501))
-- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) — **571 pts**, 178 comments ([HN](https://news.ycombinator.com/item?id=51093851))
-- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike) — **101 pts**, 29 comments ([HN](https://news.ycombinator.com/item?id=51095595))
-- [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) — **317 pts**, 65 comments ([HN](https://news.ycombinator.com/item?id=51093899))
+- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — **559 pts**, 309 comments ([HN](https://news.ycombinator.com/item?id=51104011))
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — **440 pts**, 236 comments ([HN](https://news.ycombinator.com/item?id=51102198))
+- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) — **37 pts**, 4 comments ([HN](https://news.ycombinator.com/item?id=51105330))
+- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) — **138 pts**, 16 comments ([HN](https://news.ycombinator.com/item?id=51103319))
+- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) — **78 pts**, 31 comments ([HN](https://news.ycombinator.com/item?id=51104266))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3264★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
+- **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3305★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33697★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
-- `cs.CV` [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1) ([PDF](https://arxiv.org/pdf/2612.41455v1.pdf)) — 2026-12-24
-- `cs.RO` [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1) ([PDF](https://arxiv.org/pdf/2612.41454v1.pdf)) — 2026-12-24
-- `cs.CL` [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1) ([PDF](https://arxiv.org/pdf/2612.41450v1.pdf)) — 2026-12-24
-- `cs.CV` [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1) ([PDF](https://arxiv.org/pdf/2612.41447v1.pdf)) — 2026-12-24
-- `cs.RO` [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1) ([PDF](https://arxiv.org/pdf/2612.41437v1.pdf)) — 2026-12-24
+- `cs.AI` [Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1) ([PDF](https://arxiv.org/pdf/2612.45391v1.pdf)) — 2026-12-28
+- `cs.RO` [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulat…](http://arxiv.org/abs/2612.45387v1) ([PDF](https://arxiv.org/pdf/2612.45387v1.pdf)) — 2026-12-28
+- `cs.CL` [LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1) ([PDF](https://arxiv.org/pdf/2612.45385v1.pdf)) — 2026-12-28
+- `cs.CL` [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small…](http://arxiv.org/abs/2612.45380v1) ([PDF](https://arxiv.org/pdf/2612.45380v1.pdf)) — 2026-12-28
+- `cs.LG` [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](http://arxiv.org/abs/2612.45376v1) ([PDF](https://arxiv.org/pdf/2612.45376v1.pdf)) — 2026-12-28
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
