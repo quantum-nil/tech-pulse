@@ -1,59 +1,59 @@
 # Hacker News Pulse
 
-> Last updated: **2026-12-29 07:00 UTC** (`2026-12-29T07:59:43Z`)
+> Last updated: **2026-12-29 16:00 UTC** (`2026-12-29T16:22:19Z`)
 
-- **Top Stories:** 15 | **Avg Score:** 398.1 | **Max Score:** 1609 | **Total Comments:** 1885
-- **Trending Keywords:** `AI` (2), `compiler` (2), `GPU` (2), `inference` (1)
+- **Top Stories:** 15 | **Avg Score:** 256.1 | **Max Score:** 982 | **Total Comments:** 1827
+- **Trending Keywords:** `open source` (2), `WebAssembly` (2), `AI` (1), `compiler` (1), `GPU` (1)
 
 ## Top Stories
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) ([HN](https://news.ycombinator.com/item?id=51097445)) | `support.claude.com` | 454 | 314 |
-| 2 | [OpenRouter for Uncensored Models](https://openuncensored.com) ([HN](https://news.ycombinator.com/item?id=51097527)) | `openuncensored.com` | 176 | 79 |
-| 3 | [Claymation with Three.js](https://github.com/fournarin/claymation) ([HN](https://news.ycombinator.com/item?id=51090336)) | `github.com` | 793 | 136 |
-| 4 | [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123) ([HN](https://news.ycombinator.com/item?id=51099356)) | `github.com` | 55 | 10 |
-| 5 | [Humane](https://www.yanirnulman.com/humane) ([HN](https://news.ycombinator.com/item?id=51097400)) | `yanirnulman.com` | 183 | 72 |
-| 6 | [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) ([HN](https://news.ycombinator.com/item?id=51093131)) | `fredgao.com` | 520 | 261 |
-| 7 | [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) ([HN](https://news.ycombinator.com/item?id=51092981)) | `publicdomainreview.org` | 427 | 123 |
-| 8 | [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd) ([HN](https://news.ycombinator.com/item?id=51071582)) | `yespress.io` | 62 | 27 |
-| 9 | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) ([HN](https://news.ycombinator.com/item?id=51090466)) | `lava.security` | 542 | 139 |
-| 10 | [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ([HN](https://news.ycombinator.com/item?id=51095312)) | `stratosphereips.org` | 194 | 39 |
-| 11 | [Time to DeClaude](https://de-claude.net/) ([HN](https://news.ycombinator.com/item?id=51093837)) | `de-claude.net` | 1609 | 362 |
-| 12 | [Show HN: gpucc – A C compiler that runs on the GPU](https://github.com/kklemon/gpucc) ([HN](https://news.ycombinator.com/item?id=51079151)) | `github.com` | 23 | 6 |
-| 13 | [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/) ([HN](https://news.ycombinator.com/item?id=51100388)) | `lucassifoni.info` | 3 | 0 |
-| 14 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) ([HN](https://news.ycombinator.com/item?id=51093851)) | `github.com` | 911 | 317 |
-| 15 | [Milk and Cookies: An Abstract Algebra](https://xorvoid.com/milk_and_cookies.html) ([HN](https://news.ycombinator.com/item?id=51084377)) | `xorvoid.com` | 20 | 0 |
+| 1 | [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) ([HN](https://news.ycombinator.com/item?id=51104011)) | `blog.google` | 559 | 309 |
+| 2 | [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) ([HN](https://news.ycombinator.com/item?id=51102198)) | `notebookcheck.net` | 440 | 236 |
+| 3 | [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) ([HN](https://news.ycombinator.com/item?id=51105330)) | `github.com` | 37 | 4 |
+| 4 | [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) ([HN](https://news.ycombinator.com/item?id=51103319)) | `github.com` | 138 | 16 |
+| 5 | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) ([HN](https://news.ycombinator.com/item?id=51104266)) | `kantiai.com` | 78 | 31 |
+| 6 | [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) ([HN](https://news.ycombinator.com/item?id=51104148)) | `twitter.com` | 217 | 87 |
+| 7 | [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/) ([HN](https://news.ycombinator.com/item?id=51063549)) | `thinkingmachines.ai` | 104 | 14 |
+| 8 | [Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html) ([HN](https://news.ycombinator.com/item?id=51101836)) | `news.txst.edu` | 194 | 45 |
+| 9 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) ([HN](https://news.ycombinator.com/item?id=51097445)) | `support.claude.com` | 982 | 687 |
+| 10 | [PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT) ([HN](https://news.ycombinator.com/item?id=51069843)) | `github.com` | 26 | 5 |
+| 11 | [OpenRouter for Uncensored Models](https://openuncensored.com) ([HN](https://news.ycombinator.com/item?id=51097527)) | `openuncensored.com` | 570 | 195 |
+| 12 | [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) ([HN](https://news.ycombinator.com/item?id=51101985)) | `theverge.com` | 378 | 139 |
+| 13 | [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html) ([HN](https://news.ycombinator.com/item?id=51104927)) | `unixdigest.com` | 71 | 51 |
+| 14 | [Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%](https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/) ([HN](https://news.ycombinator.com/item?id=51064980)) | `nypost.com` | 10 | 2 |
+| 15 | [What is "Glistening Summit"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/) ([HN](https://news.ycombinator.com/item?id=51104907)) | `reddit.com` | 37 | 6 |
 
 ## Show HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Show HN: gpucc – A C compiler that runs on the GPU](https://github.com/kklemon/gpucc) ([HN](https://news.ycombinator.com/item?id=51079151)) | `github.com` | 23 | 6 |
-| 2 | [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission) ([HN](https://news.ycombinator.com/item?id=51094636)) | `github.com` | 106 | 31 |
-| 3 | [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app) ([HN](https://news.ycombinator.com/item?id=51093827)) | `yacht-simulator.up.railway.app` | 65 | 14 |
-| 4 | [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/) ([HN](https://news.ycombinator.com/item?id=51055323)) | `kerrick.blog` | 53 | 14 |
-| 5 | [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/) ([HN](https://news.ycombinator.com/item?id=51099219)) | `melb.now` | 4 | 0 |
-| 6 | [Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio](https://analogouscolor.com/) ([HN](https://news.ycombinator.com/item?id=51099014)) | `analogouscolor.com` | 2 | 1 |
-| 7 | [Show HN: Distributed AI Inference](https://teale.com/) ([HN](https://news.ycombinator.com/item?id=51098925)) | `teale.com` | 2 | 0 |
-| 8 | [Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive](https://github.com/anycua/kalino) ([HN](https://news.ycombinator.com/item?id=51093831)) | `github.com` | 17 | 2 |
-| 9 | [Show HN: Wordle2 – Free Wordle Unlimited with 5-letter puzzles](https://wordle2.org/) ([HN](https://news.ycombinator.com/item?id=51098405)) | `wordle2.org` | 2 | 0 |
-| 10 | [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) ([HN](https://news.ycombinator.com/item?id=51096951)) | `omalled.com` | 9 | 2 |
+| 1 | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) ([HN](https://news.ycombinator.com/item?id=51104266)) | `kantiai.com` | 78 | 31 |
+| 2 | [Show HN: Gamingcouch.com a year later, party games with phones as controllers](https://play.gamingcouch.com) ([HN](https://news.ycombinator.com/item?id=51105807)) | `play.gamingcouch.com` | 2 | 0 |
+| 3 | [Show HN: Leap, a Lean toolchain with faster wall time than AWS Doppio](https://github.com/zksecurity/leap) ([HN](https://news.ycombinator.com/item?id=51105057)) | `github.com` | 2 | 0 |
+| 4 | [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html) ([HN](https://news.ycombinator.com/item?id=51104864)) | `john-leitch.github.io` | 4 | 1 |
+| 5 | [Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab](https://github.com/michidk/browsernetes) ([HN](https://news.ycombinator.com/item?id=51104627)) | `github.com` | 2 | 0 |
+| 6 | [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc) ([HN](https://news.ycombinator.com/item?id=51079151)) | `github.com` | 94 | 53 |
+| 7 | [Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps](https://github.com/MorganDavid/describe-browser) ([HN](https://news.ycombinator.com/item?id=51104149)) | `github.com` | 3 | 0 |
+| 8 | [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission) ([HN](https://news.ycombinator.com/item?id=51094636)) | `github.com` | 139 | 39 |
+| 9 | [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/) ([HN](https://news.ycombinator.com/item?id=51103957)) | `foxmot.com` | 3 | 1 |
+| 10 | [Show HN: Hymen – an offline encrypted vault with no internet permission](https://simoesctt.github.io/hymen-virgin-sovereign-wallet/) ([HN](https://news.ycombinator.com/item?id=51103795)) | `simoesctt.github.io` | 2 | 0 |
 
 ## Ask HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230) ([HN](https://news.ycombinator.com/item?id=51100230)) | `news.ycombinator.com` | 5 | 2 |
-| 2 | [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184) ([HN](https://news.ycombinator.com/item?id=51093184)) | `news.ycombinator.com` | 85 | 28 |
-| 3 | [Ask HN: What's your optimistic take on software engineering going forward?](https://news.ycombinator.com/item?id=51088098) ([HN](https://news.ycombinator.com/item?id=51088098)) | `news.ycombinator.com` | 71 | 152 |
-| 4 | [Hit a Guardrail- File a Chargeback](https://news.ycombinator.com/item?id=51095831) ([HN](https://news.ycombinator.com/item?id=51095831)) | `news.ycombinator.com` | 23 | 13 |
-| 5 | [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) ([HN](https://news.ycombinator.com/item?id=51080177)) | `news.ycombinator.com` | 259 | 664 |
-| 6 | [Building a "real changelog" website for proprietary firmware, thoughts?](https://news.ycombinator.com/item?id=51099403) ([HN](https://news.ycombinator.com/item?id=51099403)) | `news.ycombinator.com` | 3 | 0 |
-| 7 | [Tell HN: I am still not convinced](https://news.ycombinator.com/item?id=51092820) ([HN](https://news.ycombinator.com/item?id=51092820)) | `news.ycombinator.com` | 281 | 235 |
-| 8 | [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273) ([HN](https://news.ycombinator.com/item?id=51073273)) | `news.ycombinator.com` | 449 | 476 |
-| 9 | [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) ([HN](https://news.ycombinator.com/item?id=51061881)) | `news.ycombinator.com` | 1891 | 1365 |
-| 10 | [Ask HN: User friendly'ish static site tools for blogs?](https://news.ycombinator.com/item?id=51097276) ([HN](https://news.ycombinator.com/item?id=51097276)) | `news.ycombinator.com` | 6 | 5 |
+| 1 | [Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172) ([HN](https://news.ycombinator.com/item?id=51104172)) | `news.ycombinator.com` | 24 | 31 |
+| 2 | [Ask HN: Why not just use the 3 laws for model alignment?](https://news.ycombinator.com/item?id=51103857) ([HN](https://news.ycombinator.com/item?id=51103857)) | `news.ycombinator.com` | 8 | 16 |
+| 3 | [Ask HN: Do you still compact the context early, by the end of 2026?](https://news.ycombinator.com/item?id=51105589) ([HN](https://news.ycombinator.com/item?id=51105589)) | `news.ycombinator.com` | 2 | 1 |
+| 4 | [Ask HN: Recent influx of Codex-authored PRs for small open source projects?](https://news.ycombinator.com/item?id=51105481) ([HN](https://news.ycombinator.com/item?id=51105481)) | `news.ycombinator.com` | 2 | 1 |
+| 5 | [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021) ([HN](https://news.ycombinator.com/item?id=51103021)) | `news.ycombinator.com` | 42 | 70 |
+| 6 | [Scientist of the Year 2026](https://news.ycombinator.com/item?id=51104611) ([HN](https://news.ycombinator.com/item?id=51104611)) | `news.ycombinator.com` | 3 | 1 |
+| 7 | [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184) ([HN](https://news.ycombinator.com/item?id=51093184)) | `news.ycombinator.com` | 92 | 28 |
+| 8 | [Ask HN: Help Me Switch from Claude](https://news.ycombinator.com/item?id=51101377) ([HN](https://news.ycombinator.com/item?id=51101377)) | `news.ycombinator.com` | 8 | 15 |
+| 9 | [Ask HN: What's your optimistic take on software engineering going forward?](https://news.ycombinator.com/item?id=51088098) ([HN](https://news.ycombinator.com/item?id=51088098)) | `news.ycombinator.com` | 81 | 168 |
+| 10 | [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) ([HN](https://news.ycombinator.com/item?id=51080177)) | `news.ycombinator.com` | 261 | 682 |
 
 ---
 *Data source: Official [Hacker News API](https://github.com/HackerNews/API).*
