@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-28 22:00 UTC` · **Days Tracked:** `8` · **Total Snapshots:** `57`
+> **Last Refreshed:** `2026-12-29 07:00 UTC` · **Days Tracked:** `9` · **Total Snapshots:** `59`
 
 ## Live Trend Dashboard
 
@@ -17,26 +17,26 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-28 16:00 UTC` | Avg score `317.0` · `1694` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-28 16:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-29 00:00 UTC` | Avg score `325.4` · `1421` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-29 00:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-26 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md) · [2026-12-22](digests/2026-12-22.md)
+**Recent Daily Digests:** [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html) — **231 pts**, 38 comments ([HN](https://news.ycombinator.com/item?id=51087429))
-- [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) — **226 pts**, 115 comments ([HN](https://news.ycombinator.com/item?id=51086663))
-- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) — **1714 pts**, 686 comments ([HN](https://news.ycombinator.com/item?id=51083345))
-- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) — **92 pts**, 10 comments ([HN](https://news.ycombinator.com/item?id=51086990))
-- [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211) — **552 pts**, 155 comments ([HN](https://news.ycombinator.com/item?id=51086611))
+- [Time to DeClaude](https://de-claude.net/) — **1003 pts**, 216 comments ([HN](https://news.ycombinator.com/item?id=51093837))
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) — **539 pts**, 255 comments ([HN](https://news.ycombinator.com/item?id=51093501))
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) — **571 pts**, 178 comments ([HN](https://news.ycombinator.com/item?id=51093851))
+- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike) — **101 pts**, 29 comments ([HN](https://news.ycombinator.com/item?id=51095595))
+- [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) — **317 pts**, 65 comments ([HN](https://news.ycombinator.com/item?id=51093899))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3237★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
+- **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3264★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
 - **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33697★, `Rust`) — No description provided.
