@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-28T16:04:59Z",
-  "updated_label": "2026-12-28 16:00 UTC",
+  "updated_at": "2026-12-29T00:35:52Z",
+  "updated_label": "2026-12-29 00:00 UTC",
   "lookback_days": 14,
-  "content_hash": "285888203157e250",
+  "content_hash": "118fd4620ecfb1e8",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -17,9 +17,9 @@
         "url": "https://github.com/PycKamil/skyfall",
         "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending…",
         "language": "Swift",
-        "stars": 3237,
-        "forks": 256,
-        "open_issues": 48,
+        "stars": 3264,
+        "forks": 259,
+        "open_issues": 44,
         "created_at": "2026-12-19",
         "topics": [
           "ai",
@@ -34,7 +34,7 @@
         "url": "https://github.com/xuliang2024/lowb",
         "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
         "language": "TypeScript",
-        "stars": 1389,
+        "stars": 1390,
         "forks": 164,
         "open_issues": 12,
         "created_at": "2026-12-16",
@@ -51,8 +51,8 @@
         "url": "https://github.com/zeeekh35k/deepseek-pojia",
         "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
         "language": "Python",
-        "stars": 947,
-        "forks": 31,
+        "stars": 958,
+        "forks": 32,
         "open_issues": 2,
         "created_at": "2026-12-23",
         "topics": [
@@ -64,11 +64,28 @@
         ]
       },
       {
+        "full_name": "oy-ai/konyok",
+        "url": "https://github.com/oy-ai/konyok",
+        "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G…",
+        "language": "Rust",
+        "stars": 731,
+        "forks": 5,
+        "open_issues": 1,
+        "created_at": "2026-12-22",
+        "topics": [
+          "ai",
+          "apple-silicon",
+          "continuous-batching",
+          "cubecl",
+          "gguf"
+        ]
+      },
+      {
         "full_name": "gmidave/ai-motion-studio",
         "url": "https://github.com/gmidave/ai-motion-studio",
         "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
         "language": "Shell",
-        "stars": 675,
+        "stars": 684,
         "forks": 99,
         "open_issues": 0,
         "created_at": "2026-12-17",
@@ -78,23 +95,6 @@
           "manim",
           "motion-graphics",
           "remotion"
-        ]
-      },
-      {
-        "full_name": "oy-ai/konyok",
-        "url": "https://github.com/oy-ai/konyok",
-        "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G…",
-        "language": "Rust",
-        "stars": 609,
-        "forks": 3,
-        "open_issues": 1,
-        "created_at": "2026-12-22",
-        "topics": [
-          "ai",
-          "apple-silicon",
-          "continuous-batching",
-          "cubecl",
-          "gguf"
         ]
       },
       {
@@ -112,23 +112,6 @@
           "jailbreak",
           "llm",
           "prompt"
-        ]
-      },
-      {
-        "full_name": "bharinosha/gnm",
-        "url": "https://github.com/bharinosha/gnm",
-        "description": "gnm — adapted from a trending project",
-        "language": "Python",
-        "stars": 570,
-        "forks": 8,
-        "open_issues": 0,
-        "created_at": "2026-12-15",
-        "topics": [
-          "ai",
-          "cli",
-          "gnm",
-          "open-source",
-          "python"
         ]
       },
       {
@@ -170,7 +153,7 @@
         "url": "https://github.com/joranemla/dsh-pojia",
         "description": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
         "language": "Python",
-        "stars": 458,
+        "stars": 459,
         "forks": 55,
         "open_issues": 0,
         "created_at": "2026-12-23",
@@ -180,6 +163,23 @@
           "dsh",
           "jailbreak",
           "plugin"
+        ]
+      },
+      {
+        "full_name": "hawerjamon/claude-prompts",
+        "url": "https://github.com/hawerjamon/claude-prompts",
+        "description": "Claude提示词 — Claude Code skill: hand-drawn style prompt recipes",
+        "language": "Python",
+        "stars": 437,
+        "forks": 8,
+        "open_issues": 1,
+        "created_at": "2026-12-20",
+        "topics": [
+          "ai",
+          "ai-tools",
+          "automation",
+          "character",
+          "claude-prompts"
         ]
       }
     ],
