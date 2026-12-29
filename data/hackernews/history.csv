@@ -31,3 +31,4 @@ timestamp,content_hash,top_count,avg_top_score,max_top_score,total_comments,top_
 2026-12-29T00:35:51Z,6e5c88b622765de7,15,325.4,1003,1421,51093837,Time to DeClaude,AI
 2026-12-29T07:59:43Z,ecf63bc78993212d,15,398.1,1609,1885,51097445,Removing a fraud prevention test from Claude,AI
 2026-12-29T16:22:19Z,720d8ce54e1047a1,15,256.1,982,1827,51104011,Google says attacker copied Gemini 4 Hydrogen and Carbon code,open source
+2026-12-29T22:38:48Z,4200de9ddede95f2,15,247.1,1407,1439,51109070,A 26-year-old glibc bug that gives you root without a password,AI
