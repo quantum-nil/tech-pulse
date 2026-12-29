@@ -1,75 +1,44 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-29T00:35:51Z",
-  "updated_label": "2026-12-29 00:00 UTC",
-  "content_hash": "6e5c88b622765de7",
+  "updated_at": "2026-12-29T07:59:43Z",
+  "updated_label": "2026-12-29 07:00 UTC",
+  "content_hash": "ecf63bc78993212d",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 325.4,
-    "max_top_score": 1003,
-    "total_comments": 1421
+    "avg_top_score": 398.1,
+    "max_top_score": 1609,
+    "total_comments": 1885
   },
   "keywords": {
     "AI": 2,
-    "LLM": 1
+    "compiler": 2,
+    "GPU": 2,
+    "inference": 1
   },
   "top": [
     {
-      "id": 51093837,
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "hn_url": "https://news.ycombinator.com/item?id=51093837",
-      "domain": "de-claude.net",
-      "by": "hdjY28",
-      "score": 1003,
-      "comments": 216,
-      "time": 1798490167
+      "id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51097445",
+      "domain": "support.claude.com",
+      "by": "matthieu_bl",
+      "score": 454,
+      "comments": 314,
+      "time": 1798507133
     },
     {
-      "id": 51093501,
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "hn_url": "https://news.ycombinator.com/item?id=51093501",
-      "domain": "lwn.net",
-      "by": "LawnGnome",
-      "score": 539,
-      "comments": 255,
-      "time": 1798488985
-    },
-    {
-      "id": 51093851,
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "hn_url": "https://news.ycombinator.com/item?id=51093851",
-      "domain": "github.com",
-      "by": "prototo3",
-      "score": 571,
-      "comments": 178,
-      "time": 1798490216
-    },
-    {
-      "id": 51095595,
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
-      "hn_url": "https://news.ycombinator.com/item?id=51095595",
-      "domain": "petervijeh.com",
-      "by": "p-s-v",
-      "score": 101,
-      "comments": 29,
-      "time": 1798497304
-    },
-    {
-      "id": 51093899,
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "hn_url": "https://news.ycombinator.com/item?id=51093899",
-      "domain": "edison-land.github.io",
-      "by": "hdjY28",
-      "score": 317,
-      "comments": 65,
-      "time": 1798490397
+      "id": 51097527,
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51097527",
+      "domain": "openuncensored.com",
+      "by": "mmh0000",
+      "score": 176,
+      "comments": 79,
+      "time": 1798507804
     },
     {
       "id": 51090336,
@@ -78,20 +47,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51090336",
       "domain": "github.com",
       "by": "_doctor_love",
-      "score": 567,
-      "comments": 100,
+      "score": 793,
+      "comments": 136,
       "time": 1798476769
     },
     {
-      "id": 51092981,
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "hn_url": "https://news.ycombinator.com/item?id=51092981",
-      "domain": "publicdomainreview.org",
-      "by": "ChrisArchitect",
-      "score": 252,
-      "comments": 73,
-      "time": 1798486772
+      "id": 51099356,
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "hn_url": "https://news.ycombinator.com/item?id=51099356",
+      "domain": "github.com",
+      "by": "frostbyte64",
+      "score": 55,
+      "comments": 10,
+      "time": 1798522092
+    },
+    {
+      "id": 51097400,
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "hn_url": "https://news.ycombinator.com/item?id=51097400",
+      "domain": "yanirnulman.com",
+      "by": "jxmorris12",
+      "score": 183,
+      "comments": 72,
+      "time": 1798506830
     },
     {
       "id": 51093131,
@@ -100,9 +80,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093131",
       "domain": "fredgao.com",
       "by": "airhangerf15",
-      "score": 245,
-      "comments": 123,
+      "score": 520,
+      "comments": 261,
       "time": 1798487519
+    },
+    {
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "hn_url": "https://news.ycombinator.com/item?id=51092981",
+      "domain": "publicdomainreview.org",
+      "by": "ChrisArchitect",
+      "score": 427,
+      "comments": 123,
+      "time": 1798486772
+    },
+    {
+      "id": 51071582,
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "hn_url": "https://news.ycombinator.com/item?id=51071582",
+      "domain": "yespress.io",
+      "by": "jaypatelani",
+      "score": 62,
+      "comments": 27,
+      "time": 1798358550
     },
     {
       "id": 51090466,
@@ -111,31 +113,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51090466",
       "domain": "lava.security",
       "by": "geerlingguy",
-      "score": 422,
-      "comments": 95,
+      "score": 542,
+      "comments": 139,
       "time": 1798477254
-    },
-    {
-      "id": 51093891,
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "hn_url": "https://news.ycombinator.com/item?id=51093891",
-      "domain": "lamaterial.com",
-      "by": "Jimmc414",
-      "score": 94,
-      "comments": 28,
-      "time": 1798490364
-    },
-    {
-      "id": 51095482,
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-      "hn_url": "https://news.ycombinator.com/item?id=51095482",
-      "domain": "nsarchive.gwu.edu",
-      "by": "Jimmc414",
-      "score": 40,
-      "comments": 36,
-      "time": 1798496755
     },
     {
       "id": 51095312,
@@ -144,45 +124,78 @@
       "hn_url": "https://news.ycombinator.com/item?id=51095312",
       "domain": "stratosphereips.org",
       "by": "WaluigiBSOD",
-      "score": 51,
-      "comments": 10,
+      "score": 194,
+      "comments": 39,
       "time": 1798496002
     },
     {
-      "id": 51087429,
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51087429",
-      "domain": "openssh.org",
-      "by": "hellcow",
-      "score": 498,
-      "comments": 130,
-      "time": 1798465303
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=51093837",
+      "domain": "de-claude.net",
+      "by": "hdjY28",
+      "score": 1609,
+      "comments": 362,
+      "time": 1798490167
     },
     {
-      "id": 51092939,
-      "title": "Mosquito biting preferences at a large music festival",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "hn_url": "https://news.ycombinator.com/item?id=51092939",
-      "domain": "journals.plos.org",
-      "by": "bookofjoe",
-      "score": 102,
-      "comments": 57,
-      "time": 1798486616
+      "id": 51079151,
+      "title": "Show HN: gpucc – A C compiler that runs on the GPU",
+      "url": "https://github.com/kklemon/gpucc",
+      "hn_url": "https://news.ycombinator.com/item?id=51079151",
+      "domain": "github.com",
+      "by": "kklemon",
+      "score": 23,
+      "comments": 6,
+      "time": 1798412172
     },
     {
-      "id": 51093092,
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
-      "url": "https://max.engineer/miyoo-flip-crpgs",
-      "hn_url": "https://news.ycombinator.com/item?id=51093092",
-      "domain": "max.engineer",
-      "by": "hakunin",
-      "score": 79,
-      "comments": 26,
-      "time": 1798487323
+      "id": 51100388,
+      "title": "Building a joyful and extensive font-testing machine",
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "hn_url": "https://news.ycombinator.com/item?id=51100388",
+      "domain": "lucassifoni.info",
+      "by": "chantepierre",
+      "score": 3,
+      "comments": 0,
+      "time": 1798529975
+    },
+    {
+      "id": 51093851,
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn_url": "https://news.ycombinator.com/item?id=51093851",
+      "domain": "github.com",
+      "by": "prototo3",
+      "score": 911,
+      "comments": 317,
+      "time": 1798490216
+    },
+    {
+      "id": 51084377,
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51084377",
+      "domain": "xorvoid.com",
+      "by": "oersted",
+      "score": 20,
+      "comments": 0,
+      "time": 1798449231
     }
   ],
   "show": [
+    {
+      "id": 51079151,
+      "title": "Show HN: gpucc – A C compiler that runs on the GPU",
+      "url": "https://github.com/kklemon/gpucc",
+      "hn_url": "https://news.ycombinator.com/item?id=51079151",
+      "domain": "github.com",
+      "by": "kklemon",
+      "score": 23,
+      "comments": 6,
+      "time": 1798412172
+    },
     {
       "id": 51094636,
       "title": "Show HN: Stem Fission, a new music source separation model",
@@ -190,8 +203,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51094636",
       "domain": "github.com",
       "by": "Reubend",
-      "score": 38,
-      "comments": 8,
+      "score": 106,
+      "comments": 31,
       "time": 1798493327
     },
     {
@@ -201,20 +214,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093827",
       "domain": "yacht-simulator.up.railway.app",
       "by": "Tomasmillar",
-      "score": 57,
-      "comments": 11,
+      "score": 65,
+      "comments": 14,
       "time": 1798490137
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "hn_url": "https://news.ycombinator.com/item?id=51096951",
-      "domain": "omalled.com",
-      "by": "omalled",
-      "score": 2,
-      "comments": 0,
-      "time": 1798504099
     },
     {
       "id": 51055323,
@@ -223,20 +225,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51055323",
       "domain": "kerrick.blog",
       "by": "Kerrick",
-      "score": 51,
-      "comments": 11,
+      "score": 53,
+      "comments": 14,
       "time": 1798242899
     },
     {
-      "id": 51095463,
-      "title": "Show HN: Callgeist – move your Artifacts out of Claude",
-      "url": "https://www.callgeist.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51095463",
-      "domain": "callgeist.com",
-      "by": "BrandiATMuhkuh",
-      "score": 3,
+      "id": 51099219,
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "hn_url": "https://news.ycombinator.com/item?id=51099219",
+      "domain": "melb.now",
+      "by": "imshuhao",
+      "score": 4,
+      "comments": 0,
+      "time": 1798521137
+    },
+    {
+      "id": 51099014,
+      "title": "Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio",
+      "url": "https://analogouscolor.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51099014",
+      "domain": "analogouscolor.com",
+      "by": "SudarshanAnand",
+      "score": 2,
       "comments": 1,
-      "time": 1798496633
+      "time": 1798519769
+    },
+    {
+      "id": 51098925,
+      "title": "Show HN: Distributed AI Inference",
+      "url": "https://teale.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098925",
+      "domain": "teale.com",
+      "by": "taylorhou",
+      "score": 2,
+      "comments": 0,
+      "time": 1798519157
     },
     {
       "id": 51093831,
@@ -245,56 +269,45 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093831",
       "domain": "github.com",
       "by": "unikcc",
-      "score": 5,
+      "score": 17,
       "comments": 2,
       "time": 1798490145
     },
     {
-      "id": 51094059,
-      "title": "Show HN: Conway's Game of Life as a small village",
-      "url": "https://maratmingazov.github.io/conway-village/",
-      "hn_url": "https://news.ycombinator.com/item?id=51094059",
-      "domain": "maratmingazov.github.io",
-      "by": "maratmingazov",
-      "score": 4,
+      "id": 51098405,
+      "title": "Show HN: Wordle2 – Free Wordle Unlimited with 5-letter puzzles",
+      "url": "https://wordle2.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098405",
+      "domain": "wordle2.org",
+      "by": "donaldxs",
+      "score": 2,
+      "comments": 0,
+      "time": 1798514466
+    },
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "hn_url": "https://news.ycombinator.com/item?id=51096951",
+      "domain": "omalled.com",
+      "by": "omalled",
+      "score": 9,
       "comments": 2,
-      "time": 1798491047
-    },
-    {
-      "id": 51093726,
-      "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
-      "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
-      "hn_url": "https://news.ycombinator.com/item?id=51093726",
-      "domain": "research.bioscope.ai",
-      "by": "shreyasfadnavis",
-      "score": 2,
-      "comments": 0,
-      "time": 1798489768
-    },
-    {
-      "id": 51093283,
-      "title": "Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents",
-      "url": "https://denkink.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51093283",
-      "domain": "denkink.app",
-      "by": "deemkeen",
-      "score": 2,
-      "comments": 0,
-      "time": 1798488144
-    },
-    {
-      "id": 51093199,
-      "title": "Show HN: Subcode – an electronic music studio where code and grid are the same",
-      "url": "https://www.subcode.studio/",
-      "hn_url": "https://news.ycombinator.com/item?id=51093199",
-      "domain": "subcode.studio",
-      "by": "speedpower",
-      "score": 4,
-      "comments": 1,
-      "time": 1798487785
+      "time": 1798504099
     }
   ],
   "ask": [
+    {
+      "id": 51100230,
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "hn_url": "https://news.ycombinator.com/item?id=51100230",
+      "domain": "news.ycombinator.com",
+      "by": "rawsyn",
+      "score": 5,
+      "comments": 2,
+      "time": 1798528657
+    },
     {
       "id": 51093184,
       "title": "Tell HN: Read more \"noob\" stories and comments",
@@ -302,20 +315,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093184",
       "domain": "news.ycombinator.com",
       "by": "Purplestein",
-      "score": 64,
-      "comments": 21,
+      "score": 85,
+      "comments": 28,
       "time": 1798487710
-    },
-    {
-      "id": 51095831,
-      "title": "Hit a Guardrail- File a Chargeback",
-      "url": "https://news.ycombinator.com/item?id=51095831",
-      "hn_url": "https://news.ycombinator.com/item?id=51095831",
-      "domain": "news.ycombinator.com",
-      "by": "solarpunk_enthu",
-      "score": 8,
-      "comments": 4,
-      "time": 1798498388
     },
     {
       "id": 51088098,
@@ -324,20 +326,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51088098",
       "domain": "news.ycombinator.com",
       "by": "entropicboot",
-      "score": 61,
-      "comments": 136,
+      "score": 71,
+      "comments": 152,
       "time": 1798468245
     },
     {
-      "id": 51092820,
-      "title": "Tell HN: I am still not convinced",
-      "url": "https://news.ycombinator.com/item?id=51092820",
-      "hn_url": "https://news.ycombinator.com/item?id=51092820",
+      "id": 51095831,
+      "title": "Hit a Guardrail- File a Chargeback",
+      "url": "https://news.ycombinator.com/item?id=51095831",
+      "hn_url": "https://news.ycombinator.com/item?id=51095831",
       "domain": "news.ycombinator.com",
-      "by": "Whazzzup",
-      "score": 248,
-      "comments": 210,
-      "time": 1798486124
+      "by": "solarpunk_enthu",
+      "score": 23,
+      "comments": 13,
+      "time": 1798498388
     },
     {
       "id": 51080177,
@@ -346,20 +348,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51080177",
       "domain": "news.ycombinator.com",
       "by": "cookiengineer",
-      "score": 251,
-      "comments": 651,
+      "score": 259,
+      "comments": 664,
       "time": 1798420496
     },
     {
-      "id": 51083345,
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "hn_url": "https://news.ycombinator.com/item?id=51083345",
+      "id": 51099403,
+      "title": "Building a \"real changelog\" website for proprietary firmware, thoughts?",
+      "url": "https://news.ycombinator.com/item?id=51099403",
+      "hn_url": "https://news.ycombinator.com/item?id=51099403",
       "domain": "news.ycombinator.com",
-      "by": "eayurt",
-      "score": 1995,
-      "comments": 830,
-      "time": 1798443527
+      "by": "mh0pe",
+      "score": 3,
+      "comments": 0,
+      "time": 1798522422
+    },
+    {
+      "id": 51092820,
+      "title": "Tell HN: I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "hn_url": "https://news.ycombinator.com/item?id=51092820",
+      "domain": "news.ycombinator.com",
+      "by": "Whazzzup",
+      "score": 281,
+      "comments": 235,
+      "time": 1798486124
     },
     {
       "id": 51073273,
@@ -368,42 +381,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073273",
       "domain": "news.ycombinator.com",
       "by": "joddystreet",
-      "score": 443,
-      "comments": 468,
+      "score": 449,
+      "comments": 476,
       "time": 1798375719
     },
     {
-      "id": 51095705,
-      "title": "I Am Energised",
-      "url": "https://news.ycombinator.com/item?id=51095705",
-      "hn_url": "https://news.ycombinator.com/item?id=51095705",
+      "id": 51061881,
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn_url": "https://news.ycombinator.com/item?id=51061881",
       "domain": "news.ycombinator.com",
-      "by": "dools",
-      "score": 5,
-      "comments": 2,
-      "time": 1798497783
+      "by": "thelamer",
+      "score": 1891,
+      "comments": 1365,
+      "time": 1798297846
     },
     {
-      "id": 51089923,
-      "title": "Erie Insurance Cyberattack",
-      "url": "https://news.ycombinator.com/item?id=51089923",
-      "hn_url": "https://news.ycombinator.com/item?id=51089923",
+      "id": 51097276,
+      "title": "Ask HN: User friendly'ish static site tools for blogs?",
+      "url": "https://news.ycombinator.com/item?id=51097276",
+      "hn_url": "https://news.ycombinator.com/item?id=51097276",
       "domain": "news.ycombinator.com",
-      "by": "rajanpatel625",
-      "score": 11,
-      "comments": 2,
-      "time": 1798475159
-    },
-    {
-      "id": 51095093,
-      "title": "Ask HN: What tools help with AI prompting?",
-      "url": "https://news.ycombinator.com/item?id=51095093",
-      "hn_url": "https://news.ycombinator.com/item?id=51095093",
-      "domain": "news.ycombinator.com",
-      "by": "thephyber",
-      "score": 3,
-      "comments": 3,
-      "time": 1798495156
+      "by": "iainctduncan",
+      "score": 6,
+      "comments": 5,
+      "time": 1798505882
     }
   ]
 }
