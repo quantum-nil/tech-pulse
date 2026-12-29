@@ -1,14 +1,14 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-29T16:22:20Z",
-  "updated_label": "2026-12-29 16:00 UTC",
+  "updated_at": "2026-12-29T22:38:49Z",
+  "updated_label": "2026-12-29 22:00 UTC",
   "lookback_days": 14,
-  "content_hash": "6392ae56901beeeb",
+  "content_hash": "907df6e36f77faa2",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
     "top_repo": "anthropics/rattle",
-    "top_repo_stars": 33697
+    "top_repo_stars": 34347
   },
   "categories": {
     "AI & ML": [
@@ -533,9 +533,9 @@
         "url": "https://github.com/anthropics/rattle",
         "description": "No description provided.",
         "language": "Rust",
-        "stars": 33697,
-        "forks": 2877,
-        "open_issues": 739,
+        "stars": 34347,
+        "forks": 2960,
+        "open_issues": 745,
         "created_at": "2026-12-17",
         "topics": []
       },
@@ -544,54 +544,31 @@
         "url": "https://github.com/fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "language": "Rust",
-        "stars": 7771,
-        "forks": 800,
-        "open_issues": 827,
+        "stars": 11976,
+        "forks": 1320,
+        "open_issues": 508,
         "created_at": "2026-12-24",
         "topics": []
       },
       {
-        "full_name": "lymvista/DeskDive",
-        "url": "https://github.com/lymvista/DeskDive",
-        "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any mode…",
+        "full_name": "xirtus/Mapsynth",
+        "url": "https://github.com/xirtus/Mapsynth",
+        "description": "mathematically better textures",
         "language": "Rust",
-        "stars": 6627,
-        "forks": 753,
-        "open_issues": 51,
-        "created_at": "2026-12-15",
-        "topics": [
-          "claude-code",
-          "codex",
-          "computer-use",
-          "computer-use-agent",
-          "deepseek"
-        ]
-      },
-      {
-        "full_name": "rustyardorg/rustyard",
-        "url": "https://github.com/rustyardorg/rustyard",
-        "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-        "language": "Rust",
-        "stars": 1800,
-        "forks": 172,
-        "open_issues": 56,
-        "created_at": "2026-12-14",
-        "topics": [
-          "ai-agents",
-          "app-store",
-          "cli",
-          "cross-platform",
-          "desktop-app"
-        ]
+        "stars": 1440,
+        "forks": 84,
+        "open_issues": 2,
+        "created_at": "2026-12-18",
+        "topics": []
       },
       {
         "full_name": "qybaihe/skyphone",
         "url": "https://github.com/qybaihe/skyphone",
         "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
         "language": "Rust",
-        "stars": 1262,
-        "forks": 192,
-        "open_issues": 18,
+        "stars": 1353,
+        "forks": 198,
+        "open_issues": 6,
         "created_at": "2026-12-20",
         "topics": [
           "adb",
@@ -602,24 +579,13 @@
         ]
       },
       {
-        "full_name": "xirtus/Mapsynth",
-        "url": "https://github.com/xirtus/Mapsynth",
-        "description": "mathematically better textures",
-        "language": "Rust",
-        "stars": 1047,
-        "forks": 59,
-        "open_issues": 0,
-        "created_at": "2026-12-18",
-        "topics": []
-      },
-      {
         "full_name": "Sujalx77/Rustyrar",
         "url": "https://github.com/Sujalx77/Rustyrar",
         "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
         "language": "Rust",
-        "stars": 1028,
-        "forks": 75,
-        "open_issues": 6,
+        "stars": 1210,
+        "forks": 89,
+        "open_issues": 1,
         "created_at": "2026-12-20",
         "topics": [
           "7zip",
@@ -630,24 +596,13 @@
         ]
       },
       {
-        "full_name": "openai/jillclimb",
-        "url": "https://github.com/openai/jillclimb",
-        "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
-        "language": "Rust",
-        "stars": 923,
-        "forks": 68,
-        "open_issues": 21,
-        "created_at": "2026-12-16",
-        "topics": []
-      },
-      {
         "full_name": "erfanzar/inferrax",
         "url": "https://github.com/erfanzar/inferrax",
         "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
         "language": "Rust",
-        "stars": 903,
-        "forks": 69,
-        "open_issues": 20,
+        "stars": 1102,
+        "forks": 90,
+        "open_issues": 31,
         "created_at": "2026-12-22",
         "topics": [
           "anthropic-api",
@@ -658,13 +613,52 @@
         ]
       },
       {
+        "full_name": "AliSharjeell/BUADive",
+        "url": "https://github.com/AliSharjeell/BUADive",
+        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "language": "Rust",
+        "stars": 979,
+        "forks": 154,
+        "open_issues": 15,
+        "created_at": "2026-12-25",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "computer-vision",
+          "desktop-automation",
+          "local-first"
+        ]
+      },
+      {
+        "full_name": "openai/jillclimb",
+        "url": "https://github.com/openai/jillclimb",
+        "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+        "language": "Rust",
+        "stars": 943,
+        "forks": 70,
+        "open_issues": 21,
+        "created_at": "2026-12-16",
+        "topics": []
+      },
+      {
+        "full_name": "perfree/deskglaze",
+        "url": "https://github.com/perfree/deskglaze",
+        "description": "No description provided.",
+        "language": "Rust",
+        "stars": 921,
+        "forks": 86,
+        "open_issues": 19,
+        "created_at": "2026-12-24",
+        "topics": []
+      },
+      {
         "full_name": "kdrcoding/bmw-headunit-carplay",
         "url": "https://github.com/kdrcoding/bmw-headunit-carplay",
         "description": "NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryN…",
         "language": "Rust",
-        "stars": 722,
-        "forks": 48,
-        "open_issues": 59,
+        "stars": 860,
+        "forks": 55,
+        "open_issues": 81,
         "created_at": "2026-12-16",
         "topics": [
           "android-auto",
