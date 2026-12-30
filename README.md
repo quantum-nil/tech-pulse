@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-29 20:00 UTC` · **Days Tracked:** `9` · **Total Snapshots:** `63`
+> **Last Refreshed:** `2026-12-30 07:00 UTC` · **Days Tracked:** `10` · **Total Snapshots:** `67`
 
 ## Live Trend Dashboard
 
@@ -17,29 +17,29 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-29 16:00 UTC` | Avg score `256.1` · `1827` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-29 16:00 UTC` | `40` repos · top `33697★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-30 03:00 UTC` | Avg score `373.5` · `2449` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-29 22:00 UTC` | `40` repos · top `34347★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-29 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
-| [Security Alerts](feeds/security.md) | `2026-12-24 02:00 UTC` | `1867` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
+| [Security Alerts](feeds/security.md) | `2026-12-29 22:00 UTC` | `1874` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md) · [2026-12-23](digests/2026-12-23.md)
+**Recent Daily Digests:** [2026-12-30](digests/2026-12-30.md) · [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md) · [2026-12-24](digests/2026-12-24.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — **559 pts**, 309 comments ([HN](https://news.ycombinator.com/item?id=51104011))
-- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — **440 pts**, 236 comments ([HN](https://news.ycombinator.com/item?id=51102198))
-- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) — **37 pts**, 4 comments ([HN](https://news.ycombinator.com/item?id=51105330))
-- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) — **138 pts**, 16 comments ([HN](https://news.ycombinator.com/item?id=51103319))
-- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) — **78 pts**, 31 comments ([HN](https://news.ycombinator.com/item?id=51104266))
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) — **812 pts**, 328 comments ([HN](https://news.ycombinator.com/item?id=51109070))
+- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — **161 pts**, 8 comments ([HN](https://news.ycombinator.com/item?id=51111927))
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) — **351 pts**, 266 comments ([HN](https://news.ycombinator.com/item?id=51109767))
+- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — **1566 pts**, 784 comments ([HN](https://news.ycombinator.com/item?id=51104011))
+- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) — **17 pts**, 11 comments ([HN](https://news.ycombinator.com/item?id=51113632))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3305★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
-- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (33697★, `Rust`) — No description provided.
+- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (34347★, `Rust`) — No description provided.
 
 ### Latest arXiv Preprints
 
@@ -51,11 +51,11 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
-- **[CVE-2026-156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)** (2026-12-23) — Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Comm…
-- **[CVE-2026-156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)** (2026-12-23) — Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
-- **[CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)** (2026-12-23) — Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability
-- **[CVE-2026-144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)** (2026-12-23) — Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability
-- **[CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)** (2026-12-22) — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability
+- **[CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)** (2026-12-29) — Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability
+- **[CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728)** (2026-12-29) — pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability
+- **[CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175)** (2026-12-29) — GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability
+- **[CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)** (2026-12-29) — CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability
+- **[CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)** (2026-12-28) — SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channe…
 
 ---
 
