@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-30 07:00 UTC` · **Days Tracked:** `10` · **Total Snapshots:** `67`
+> **Last Refreshed:** `2026-12-30 19:00 UTC` · **Days Tracked:** `10` · **Total Snapshots:** `69`
 
 ## Live Trend Dashboard
 
@@ -17,7 +17,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-30 03:00 UTC` | Avg score `373.5` · `2449` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2026-12-30 19:00 UTC` | Avg score `315.0` · `2309` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
 | [GitHub Radar](feeds/github_radar.md) | `2026-12-29 22:00 UTC` | `40` repos · top `34347★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-29 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-29 22:00 UTC` | `1874` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
@@ -28,11 +28,11 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) — **812 pts**, 328 comments ([HN](https://news.ycombinator.com/item?id=51109070))
-- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — **161 pts**, 8 comments ([HN](https://news.ycombinator.com/item?id=51111927))
-- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) — **351 pts**, 266 comments ([HN](https://news.ycombinator.com/item?id=51109767))
-- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — **1566 pts**, 784 comments ([HN](https://news.ycombinator.com/item?id=51104011))
-- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) — **17 pts**, 11 comments ([HN](https://news.ycombinator.com/item?id=51113632))
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) — **468 pts**, 192 comments ([HN](https://news.ycombinator.com/item?id=51120999))
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — **293 pts**, 44 comments ([HN](https://news.ycombinator.com/item?id=51120884))
+- [Embracing USB-C](https://chuck.is/usb-c/) — **143 pts**, 65 comments ([HN](https://news.ycombinator.com/item?id=51121362))
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) — **947 pts**, 653 comments ([HN](https://news.ycombinator.com/item?id=51090202))
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) — **126 pts**, 45 comments ([HN](https://news.ycombinator.com/item?id=51120843))
 
 ### Rising GitHub Repositories
 
