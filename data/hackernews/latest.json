@@ -1,24 +1,59 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-30T11:41:20Z",
-  "updated_label": "2026-12-30 11:00 UTC",
-  "content_hash": "316fd2d46fcb22f4",
+  "updated_at": "2026-12-30T19:18:03Z",
+  "updated_label": "2026-12-30 19:00 UTC",
+  "content_hash": "471c21103eacbc47",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 440.0,
-    "max_top_score": 1685,
-    "total_comments": 3119
+    "avg_top_score": 315.0,
+    "max_top_score": 1370,
+    "total_comments": 2309
   },
   "keywords": {
-    "AI": 2,
+    "AI": 5,
+    "agent": 2,
     "compiler": 2,
+    "Rust": 2,
     "security": 2,
     "GPU": 1,
     "WebAssembly": 1
   },
   "top": [
+    {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120999",
+      "domain": "ladybird.org",
+      "by": "frabjoused",
+      "score": 468,
+      "comments": 192,
+      "time": 1798649414
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120884",
+      "domain": "jonathanlhuang.com",
+      "by": "jonathanhuang",
+      "score": 293,
+      "comments": 44,
+      "time": 1798648709
+    },
+    {
+      "id": 51121362,
+      "title": "Embracing USB-C",
+      "url": "https://chuck.is/usb-c/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121362",
+      "domain": "chuck.is",
+      "by": "speckx",
+      "score": 143,
+      "comments": 65,
+      "time": 1798651288
+    },
     {
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -26,9 +61,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51090202",
       "domain": "news.ycombinator.com",
       "by": "amarlearning",
-      "score": 345,
-      "comments": 235,
+      "score": 947,
+      "comments": 653,
       "time": 1798476260
+    },
+    {
+      "id": 51120843,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "domain": "github.com",
+      "by": "idempotent_",
+      "score": 126,
+      "comments": 45,
+      "time": 1798648475
+    },
+    {
+      "id": 51121682,
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121682",
+      "domain": "money.bearblog.dev",
+      "by": "speckx",
+      "score": 48,
+      "comments": 36,
+      "time": 1798652831
+    },
+    {
+      "id": 51121955,
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51121955",
+      "domain": "nytimes.com",
+      "by": "mraniki",
+      "score": 65,
+      "comments": 27,
+      "time": 1798654174
     },
     {
       "id": 51117176,
@@ -37,130 +105,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51117176",
       "domain": "adriankrebs.ch",
       "by": "hubraumhugo",
-      "score": 46,
-      "comments": 16,
+      "score": 322,
+      "comments": 192,
       "time": 1798627065
-    },
-    {
-      "id": 51109070,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "hn_url": "https://news.ycombinator.com/item?id=51109070",
-      "domain": "wakefield.co",
-      "by": "MrFinch",
-      "score": 1170,
-      "comments": 499,
-      "time": 1798574490
-    },
-    {
-      "id": 51115843,
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "hn_url": "https://news.ycombinator.com/item?id=51115843",
-      "domain": "arxiv.org",
-      "by": "matt_d",
-      "score": 78,
-      "comments": 23,
-      "time": 1798617312
-    },
-    {
-      "id": 51115249,
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "hn_url": "https://news.ycombinator.com/item?id=51115249",
-      "domain": "trinkle23897.github.io",
-      "by": "piyh",
-      "score": 137,
-      "comments": 55,
-      "time": 1798612519
-    },
-    {
-      "id": 51109767,
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "hn_url": "https://news.ycombinator.com/item?id=51109767",
-      "domain": "news.ycombinator.com",
-      "by": "ex-aws-dude",
-      "score": 609,
-      "comments": 411,
-      "time": 1798577458
-    },
-    {
-      "id": 51114459,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "hn_url": "https://news.ycombinator.com/item?id=51114459",
-      "domain": "twitter.com",
-      "by": "fireflysentinel",
-      "score": 603,
-      "comments": 248,
-      "time": 1798605567
-    },
-    {
-      "id": 51073518,
-      "title": "Ttf.wtf – Lying with Ligatures",
-      "url": "https://ttf.wtf/",
-      "hn_url": "https://news.ycombinator.com/item?id=51073518",
-      "domain": "ttf.wtf",
-      "by": "beepp",
-      "score": 26,
-      "comments": 12,
-      "time": 1798377532
-    },
-    {
-      "id": 51106419,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "hn_url": "https://news.ycombinator.com/item?id=51106419",
-      "domain": "380kv.eu",
-      "by": "plurby",
-      "score": 769,
-      "comments": 345,
-      "time": 1798563377
-    },
-    {
-      "id": 51111927,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51111927",
-      "domain": "krebsonsecurity.com",
-      "by": "notfried",
-      "score": 296,
-      "comments": 24,
-      "time": 1798587218
-    },
-    {
-      "id": 51106581,
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "hn_url": "https://news.ycombinator.com/item?id=51106581",
-      "domain": "mainichi.jp",
-      "by": "giuliomagnifico",
-      "score": 325,
-      "comments": 47,
-      "time": 1798563992
-    },
-    {
-      "id": 51105149,
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "hn_url": "https://news.ycombinator.com/item?id=51105149",
-      "domain": "serce.me",
-      "by": "theanonymousone",
-      "score": 299,
-      "comments": 179,
-      "time": 1798558436
-    },
-    {
-      "id": 51094394,
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "hn_url": "https://news.ycombinator.com/item?id=51094394",
-      "domain": "reddit.com",
-      "by": "882542F3884314B",
-      "score": 189,
-      "comments": 174,
-      "time": 1798492322
     },
     {
       "id": 51076195,
@@ -169,20 +116,75 @@
       "hn_url": "https://news.ycombinator.com/item?id=51076195",
       "domain": "fractalfir.github.io",
       "by": "mands",
-      "score": 23,
-      "comments": 2,
+      "score": 125,
+      "comments": 38,
       "time": 1798393169
     },
     {
-      "id": 51104011,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51104011",
-      "domain": "blog.google",
-      "by": "acossta",
-      "score": 1685,
-      "comments": 849,
-      "time": 1798553795
+      "id": 51118740,
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "hn_url": "https://news.ycombinator.com/item?id=51118740",
+      "domain": "media.ccc.de",
+      "by": "ryan-c",
+      "score": 141,
+      "comments": 39,
+      "time": 1798637853
+    },
+    {
+      "id": 51121758,
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "hn_url": "https://news.ycombinator.com/item?id=51121758",
+      "domain": "lawcommentary.com",
+      "by": "duhast",
+      "score": 144,
+      "comments": 79,
+      "time": 1798653153
+    },
+    {
+      "id": 51121469,
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "hn_url": "https://news.ycombinator.com/item?id=51121469",
+      "domain": "support.withings.com",
+      "by": "privacyishuman",
+      "score": 73,
+      "comments": 16,
+      "time": 1798651817
+    },
+    {
+      "id": 51109070,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hn_url": "https://news.ycombinator.com/item?id=51109070",
+      "domain": "wakefield.co",
+      "by": "MrFinch",
+      "score": 1370,
+      "comments": 606,
+      "time": 1798574490
+    },
+    {
+      "id": 51077779,
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51077779",
+      "domain": "nytimes.com",
+      "by": "bookofjoe",
+      "score": 132,
+      "comments": 85,
+      "time": 1798402904
+    },
+    {
+      "id": 51119124,
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "hn_url": "https://news.ycombinator.com/item?id=51119124",
+      "domain": "washingtonpost.com",
+      "by": "cainxinth",
+      "score": 328,
+      "comments": 192,
+      "time": 1798640109
     }
   ],
   "show": [
@@ -193,9 +195,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51117176",
       "domain": "adriankrebs.ch",
       "by": "hubraumhugo",
-      "score": 46,
-      "comments": 16,
+      "score": 322,
+      "comments": 192,
       "time": 1798627065
+    },
+    {
+      "id": 51121230,
+      "title": "Show HN: Much Faster Rust Compiles",
+      "url": "https://github.com/eisbaw/rustc-brr",
+      "hn_url": "https://news.ycombinator.com/item?id=51121230",
+      "domain": "github.com",
+      "by": "eisbaw",
+      "score": 12,
+      "comments": 6,
+      "time": 1798650571
+    },
+    {
+      "id": 51122498,
+      "title": "Show HN: Interactive map of the global chip supply chain, 2005–2026",
+      "url": "https://chipsrc.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51122498",
+      "domain": "chipsrc.com",
+      "by": "0xscourgedev",
+      "score": 3,
+      "comments": 0,
+      "time": 1798656655
+    },
+    {
+      "id": 51122408,
+      "title": "Show HN: JASM, a 797 KB J2ME emulator in Blood WASM (down from 6.9 MB Rust)",
+      "url": "https://jasm.devfunsho.me/",
+      "hn_url": "https://news.ycombinator.com/item?id=51122408",
+      "domain": "jasm.devfunsho.me",
+      "by": "funabab",
+      "score": 3,
+      "comments": 0,
+      "time": 1798656265
+    },
+    {
+      "id": 51122214,
+      "title": "Show HN: 1200x TTS guy back with some more Neon hillclimbs",
+      "url": "https://mesmer.tools/blog/1mb-ai-models",
+      "hn_url": "https://news.ycombinator.com/item?id=51122214",
+      "domain": "mesmer.tools",
+      "by": "mesmertech",
+      "score": 4,
+      "comments": 0,
+      "time": 1798655493
     },
     {
       "id": 51104864,
@@ -204,9 +250,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104864",
       "domain": "john-leitch.github.io",
       "by": "JohnLeitch",
-      "score": 200,
-      "comments": 94,
+      "score": 277,
+      "comments": 114,
       "time": 1798557386
+    },
+    {
+      "id": 51121498,
+      "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+      "url": "https://news.ycombinator.com/item?id=51121498",
+      "hn_url": "https://news.ycombinator.com/item?id=51121498",
+      "domain": "news.ycombinator.com",
+      "by": "busymom0",
+      "score": 9,
+      "comments": 1,
+      "time": 1798651949
     },
     {
       "id": 51102137,
@@ -215,20 +272,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102137",
       "domain": "github.com",
       "by": "champike",
-      "score": 132,
-      "comments": 27,
+      "score": 176,
+      "comments": 47,
       "time": 1798543835
     },
     {
-      "id": 51099219,
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
-      "hn_url": "https://news.ycombinator.com/item?id=51099219",
-      "domain": "melb.now",
-      "by": "imshuhao",
-      "score": 128,
-      "comments": 58,
-      "time": 1798521137
+      "id": 51121110,
+      "title": "Show HN: A fake company network for your AI agent to break into",
+      "url": "https://agent-gym.olib.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121110",
+      "domain": "agent-gym.olib.dev",
+      "by": "olib_agent",
+      "score": 3,
+      "comments": 0,
+      "time": 1798650086
     },
     {
       "id": 51079151,
@@ -237,64 +294,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079151",
       "domain": "github.com",
       "by": "kklemon",
-      "score": 126,
-      "comments": 65,
+      "score": 130,
+      "comments": 67,
       "time": 1798412172
-    },
-    {
-      "id": 51117057,
-      "title": "Show HN: Free practice tool with visual song maps and an instrument mixer",
-      "url": "https://song-map.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51117057",
-      "domain": "song-map.com",
-      "by": "vladuxs1",
-      "score": 2,
-      "comments": 0,
-      "time": 1798626234
-    },
-    {
-      "id": 51115721,
-      "title": "Show HN:Immortal Chess",
-      "url": "https://trexgamestudio.com/games/immortal-rex-chess",
-      "hn_url": "https://news.ycombinator.com/item?id=51115721",
-      "domain": "trexgamestudio.com",
-      "by": "hadiaminiv",
-      "score": 5,
-      "comments": 0,
-      "time": 1798616523
-    },
-    {
-      "id": 51116731,
-      "title": "Show HN: A small image compressor that guesses and stores only its mistakes",
-      "url": "https://github.com/eran-str/blocks-and-guessing",
-      "hn_url": "https://news.ycombinator.com/item?id=51116731",
-      "domain": "github.com",
-      "by": "eran-str",
-      "score": 2,
-      "comments": 0,
-      "time": 1798623715
-    },
-    {
-      "id": 51104266,
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51104266",
-      "domain": "kantiai.com",
-      "by": "saretup",
-      "score": 232,
-      "comments": 80,
-      "time": 1798554896
-    },
-    {
-      "id": 51113247,
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "url": "https://github.com/Kaiyao-Ge/vg-api",
-      "hn_url": "https://news.ycombinator.com/item?id=51113247",
-      "domain": "github.com",
-      "by": "virtualkyrie",
-      "score": 15,
-      "comments": 0,
-      "time": 1798596008
     }
   ],
   "ask": [
@@ -305,9 +307,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109767",
       "domain": "news.ycombinator.com",
       "by": "ex-aws-dude",
-      "score": 609,
-      "comments": 411,
+      "score": 782,
+      "comments": 518,
       "time": 1798577458
+    },
+    {
+      "id": 51122825,
+      "title": "Claude 5.6 now bans genealogical research",
+      "url": "https://news.ycombinator.com/item?id=51122825",
+      "hn_url": "https://news.ycombinator.com/item?id=51122825",
+      "domain": "news.ycombinator.com",
+      "by": "bennydog224",
+      "score": 8,
+      "comments": 0,
+      "time": 1798658032
+    },
+    {
+      "id": 51119725,
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "hn_url": "https://news.ycombinator.com/item?id=51119725",
+      "domain": "news.ycombinator.com",
+      "by": "sundar_p",
+      "score": 24,
+      "comments": 24,
+      "time": 1798643252
+    },
+    {
+      "id": 51122197,
+      "title": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+      "url": "https://news.ycombinator.com/item?id=51122197",
+      "hn_url": "https://news.ycombinator.com/item?id=51122197",
+      "domain": "news.ycombinator.com",
+      "by": "sottol",
+      "score": 3,
+      "comments": 1,
+      "time": 1798655437
     },
     {
       "id": 51104172,
@@ -316,8 +351,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104172",
       "domain": "news.ycombinator.com",
       "by": "go_elmo",
-      "score": 81,
-      "comments": 69,
+      "score": 85,
+      "comments": 73,
       "time": 1798554489
     },
     {
@@ -327,9 +362,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51103021",
       "domain": "news.ycombinator.com",
       "by": "das_kraken",
-      "score": 85,
-      "comments": 107,
+      "score": 95,
+      "comments": 113,
       "time": 1798549288
+    },
+    {
+      "id": 51118980,
+      "title": "Ask HN: What do you think about machines that think?",
+      "url": "https://news.ycombinator.com/item?id=51118980",
+      "hn_url": "https://news.ycombinator.com/item?id=51118980",
+      "domain": "news.ycombinator.com",
+      "by": "joddystreet",
+      "score": 6,
+      "comments": 7,
+      "time": 1798639248
+    },
+    {
+      "id": 51119518,
+      "title": "Ask HN: Programming languages and projects that alter your mental state",
+      "url": "https://news.ycombinator.com/item?id=51119518",
+      "hn_url": "https://news.ycombinator.com/item?id=51119518",
+      "domain": "news.ycombinator.com",
+      "by": "NoelJacob",
+      "score": 4,
+      "comments": 5,
+      "time": 1798642379
     },
     {
       "id": 51108165,
@@ -338,75 +395,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108165",
       "domain": "news.ycombinator.com",
       "by": "atleastoptimal",
-      "score": 62,
-      "comments": 156,
+      "score": 66,
+      "comments": 167,
       "time": 1798570770
     },
     {
-      "id": 51115719,
-      "title": "Ask HN: What are some apps that put the user first?",
-      "url": "https://news.ycombinator.com/item?id=51115719",
-      "hn_url": "https://news.ycombinator.com/item?id=51115719",
+      "id": 51119526,
+      "title": "Google Antigravity Please Learn",
+      "url": "https://news.ycombinator.com/item?id=51119526",
+      "hn_url": "https://news.ycombinator.com/item?id=51119526",
       "domain": "news.ycombinator.com",
-      "by": "jmathai",
-      "score": 4,
-      "comments": 5,
-      "time": 1798616518
-    },
-    {
-      "id": 51114519,
-      "title": "Ask HN: How do you stop wanting to learn everything?",
-      "url": "https://news.ycombinator.com/item?id=51114519",
-      "hn_url": "https://news.ycombinator.com/item?id=51114519",
-      "domain": "news.ycombinator.com",
-      "by": "BOOSTERHIDROGEN",
-      "score": 7,
-      "comments": 11,
-      "time": 1798606131
-    },
-    {
-      "id": 51115934,
-      "title": "Ask HN: Will 2027 be the year of Robotics?",
-      "url": "https://news.ycombinator.com/item?id=51115934",
-      "hn_url": "https://news.ycombinator.com/item?id=51115934",
-      "domain": "news.ycombinator.com",
-      "by": "mjs06",
-      "score": 4,
-      "comments": 1,
-      "time": 1798617961
-    },
-    {
-      "id": 51080177,
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "hn_url": "https://news.ycombinator.com/item?id=51080177",
-      "domain": "news.ycombinator.com",
-      "by": "cookiengineer",
-      "score": 266,
-      "comments": 698,
-      "time": 1798420496
-    },
-    {
-      "id": 51093184,
-      "title": "Tell HN: Read more \"noob\" stories and comments",
-      "url": "https://news.ycombinator.com/item?id=51093184",
-      "hn_url": "https://news.ycombinator.com/item?id=51093184",
-      "domain": "news.ycombinator.com",
-      "by": "Purplestein",
-      "score": 94,
-      "comments": 28,
-      "time": 1798487710
-    },
-    {
-      "id": 51088098,
-      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
-      "url": "https://news.ycombinator.com/item?id=51088098",
-      "hn_url": "https://news.ycombinator.com/item?id=51088098",
-      "domain": "news.ycombinator.com",
-      "by": "entropicboot",
-      "score": 89,
-      "comments": 173,
-      "time": 1798468245
+      "by": "ghigginsreal",
+      "score": 3,
+      "comments": 2,
+      "time": 1798642415
     }
   ]
 }
