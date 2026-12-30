@@ -1,18 +1,18 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-29T22:38:48Z",
-  "updated_label": "2026-12-29 22:00 UTC",
-  "content_hash": "4200de9ddede95f2",
+  "updated_at": "2026-12-30T03:23:05Z",
+  "updated_label": "2026-12-30 03:00 UTC",
+  "content_hash": "d004852bae2651e1",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 247.1,
-    "max_top_score": 1407,
-    "total_comments": 1439
+    "avg_top_score": 373.5,
+    "max_top_score": 1566,
+    "total_comments": 2449
   },
   "keywords": {
-    "AI": 3,
+    "AI": 6,
     "compiler": 1,
     "GPU": 1,
     "WebAssembly": 1
@@ -25,9 +25,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109070",
       "domain": "wakefield.co",
       "by": "MrFinch",
-      "score": 410,
-      "comments": 118,
+      "score": 812,
+      "comments": 328,
       "time": 1798574490
+    },
+    {
+      "id": 51111927,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51111927",
+      "domain": "krebsonsecurity.com",
+      "by": "notfried",
+      "score": 161,
+      "comments": 8,
+      "time": 1798587218
     },
     {
       "id": 51109767,
@@ -36,8 +47,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109767",
       "domain": "news.ycombinator.com",
       "by": "ex-aws-dude",
-      "score": 108,
-      "comments": 74,
+      "score": 351,
+      "comments": 266,
       "time": 1798577458
     },
     {
@@ -47,31 +58,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104011",
       "domain": "blog.google",
       "by": "acossta",
-      "score": 1407,
-      "comments": 728,
+      "score": 1566,
+      "comments": 784,
       "time": 1798553795
     },
     {
-      "id": 51106419,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "hn_url": "https://news.ycombinator.com/item?id=51106419",
-      "domain": "380kv.eu",
-      "by": "plurby",
-      "score": 483,
-      "comments": 206,
-      "time": 1798563377
-    },
-    {
-      "id": 51109304,
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "hn_url": "https://news.ycombinator.com/item?id=51109304",
-      "domain": "openwall.com",
-      "by": "agusnicco",
-      "score": 90,
-      "comments": 15,
-      "time": 1798575467
+      "id": 51113632,
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=51113632",
+      "domain": "soullessmusic.com",
+      "by": "graylien",
+      "score": 17,
+      "comments": 11,
+      "time": 1798598826
     },
     {
       "id": 51106581,
@@ -80,42 +80,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51106581",
       "domain": "mainichi.jp",
       "by": "giuliomagnifico",
-      "score": 56,
-      "comments": 2,
+      "score": 198,
+      "comments": 24,
       "time": 1798563992
     },
     {
-      "id": 51108394,
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "hn_url": "https://news.ycombinator.com/item?id=51108394",
-      "domain": "media.ccc.de",
-      "by": "layer8",
-      "score": 101,
-      "comments": 34,
-      "time": 1798571649
+      "id": 51106419,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51106419",
+      "domain": "380kv.eu",
+      "by": "plurby",
+      "score": 613,
+      "comments": 250,
+      "time": 1798563377
     },
     {
-      "id": 51099258,
-      "title": "EWM – Emacs Wayland Manager",
-      "url": "https://codeberg.org/ezemtsov/ewm",
-      "hn_url": "https://news.ycombinator.com/item?id=51099258",
-      "domain": "codeberg.org",
-      "by": "long____cat",
-      "score": 59,
-      "comments": 0,
-      "time": 1798521372
+      "id": 51110905,
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "hn_url": "https://news.ycombinator.com/item?id=51110905",
+      "domain": "hkattelu.com",
+      "by": "chungusman",
+      "score": 358,
+      "comments": 243,
+      "time": 1798582148
     },
     {
-      "id": 51105330,
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "hn_url": "https://news.ycombinator.com/item?id=51105330",
-      "domain": "github.com",
-      "by": "CostasSarantino",
-      "score": 395,
-      "comments": 107,
-      "time": 1798559109
+      "id": 51105149,
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "hn_url": "https://news.ycombinator.com/item?id=51105149",
+      "domain": "serce.me",
+      "by": "theanonymousone",
+      "score": 146,
+      "comments": 63,
+      "time": 1798558436
     },
     {
       "id": 51098506,
@@ -124,20 +124,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51098506",
       "domain": "shkspr.mobi",
       "by": "titusblair",
-      "score": 13,
-      "comments": 2,
+      "score": 99,
+      "comments": 14,
       "time": 1798515419
     },
     {
-      "id": 51101111,
-      "title": "I have been working on P vs. NP for 35 years",
-      "url": "https://twitter.com/LH/status/2137695738570449094",
-      "hn_url": "https://news.ycombinator.com/item?id=51101111",
-      "domain": "twitter.com",
-      "by": "espeed",
-      "score": 41,
-      "comments": 13,
-      "time": 1798535800
+      "id": 51112813,
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51112813",
+      "domain": "schwitzsplinters.blogspot.com",
+      "by": "ykgoon",
+      "score": 98,
+      "comments": 104,
+      "time": 1798592968
+    },
+    {
+      "id": 51109304,
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "hn_url": "https://news.ycombinator.com/item?id=51109304",
+      "domain": "openwall.com",
+      "by": "agusnicco",
+      "score": 170,
+      "comments": 29,
+      "time": 1798575467
+    },
+    {
+      "id": 51108394,
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "hn_url": "https://news.ycombinator.com/item?id=51108394",
+      "domain": "media.ccc.de",
+      "by": "layer8",
+      "score": 160,
+      "comments": 82,
+      "time": 1798571649
     },
     {
       "id": 51104263,
@@ -146,67 +168,23 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104263",
       "domain": "boingboing.net",
       "by": "cainxinth",
-      "score": 277,
-      "comments": 92,
+      "score": 389,
+      "comments": 125,
       "time": 1798554890
     },
     {
-      "id": 51106023,
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "hn_url": "https://news.ycombinator.com/item?id=51106023",
-      "domain": "media.ccc.de",
-      "by": "freelaptops",
-      "score": 217,
-      "comments": 23,
-      "time": 1798561826
-    },
-    {
-      "id": 51099219,
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
-      "hn_url": "https://news.ycombinator.com/item?id=51099219",
-      "domain": "melb.now",
-      "by": "imshuhao",
-      "score": 37,
-      "comments": 24,
-      "time": 1798521137
-    },
-    {
-      "id": 51110347,
-      "title": "String operations are evil, pick a better data structure instead",
-      "url": "https://boppreh.com/strings",
-      "hn_url": "https://news.ycombinator.com/item?id=51110347",
-      "domain": "boppreh.com",
-      "by": "BoppreH",
-      "score": 12,
-      "comments": 1,
-      "time": 1798579752
+      "id": 51105330,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "hn_url": "https://news.ycombinator.com/item?id=51105330",
+      "domain": "github.com",
+      "by": "CostasSarantino",
+      "score": 464,
+      "comments": 118,
+      "time": 1798559109
     }
   ],
   "show": [
-    {
-      "id": 51099219,
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
-      "hn_url": "https://news.ycombinator.com/item?id=51099219",
-      "domain": "melb.now",
-      "by": "imshuhao",
-      "score": 37,
-      "comments": 24,
-      "time": 1798521137
-    },
-    {
-      "id": 51103957,
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "url": "https://foxmot.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51103957",
-      "domain": "foxmot.com",
-      "by": "pell",
-      "score": 6,
-      "comments": 2,
-      "time": 1798553480
-    },
     {
       "id": 51104864,
       "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
@@ -214,8 +192,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104864",
       "domain": "john-leitch.github.io",
       "by": "JohnLeitch",
-      "score": 12,
-      "comments": 2,
+      "score": 95,
+      "comments": 46,
       "time": 1798557386
     },
     {
@@ -225,20 +203,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102137",
       "domain": "github.com",
       "by": "champike",
-      "score": 10,
-      "comments": 3,
+      "score": 77,
+      "comments": 8,
       "time": 1798543835
     },
     {
-      "id": 51102057,
-      "title": "Show HN: Night Photography Planner",
-      "url": "https://starposure.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51102057",
-      "domain": "starposure.com",
-      "by": "brianhama",
-      "score": 8,
-      "comments": 1,
-      "time": 1798543288
+      "id": 51113247,
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "hn_url": "https://news.ycombinator.com/item?id=51113247",
+      "domain": "github.com",
+      "by": "virtualkyrie",
+      "score": 5,
+      "comments": 0,
+      "time": 1798596008
+    },
+    {
+      "id": 51099219,
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "hn_url": "https://news.ycombinator.com/item?id=51099219",
+      "domain": "melb.now",
+      "by": "imshuhao",
+      "score": 92,
+      "comments": 38,
+      "time": 1798521137
     },
     {
       "id": 51079151,
@@ -247,20 +236,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079151",
       "domain": "github.com",
       "by": "kklemon",
-      "score": 105,
-      "comments": 61,
+      "score": 114,
+      "comments": 64,
       "time": 1798412172
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "hn_url": "https://news.ycombinator.com/item?id=51096951",
-      "domain": "omalled.com",
-      "by": "omalled",
-      "score": 13,
-      "comments": 2,
-      "time": 1798504099
     },
     {
       "id": 51104266,
@@ -269,31 +247,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104266",
       "domain": "kantiai.com",
       "by": "saretup",
-      "score": 205,
-      "comments": 77,
+      "score": 215,
+      "comments": 78,
       "time": 1798554896
     },
     {
-      "id": 51111101,
-      "title": "Show HN: Who said C# has to be heavy? 1,579 bytes of WASM",
-      "url": "https://onurgumus.github.io/zero-csharp/beacon/",
-      "hn_url": "https://news.ycombinator.com/item?id=51111101",
-      "domain": "onurgumus.github.io",
-      "by": "reverseblade2",
-      "score": 2,
-      "comments": 0,
-      "time": 1798583058
+      "id": 51102057,
+      "title": "Show HN: Night Photography Planner",
+      "url": "https://starposure.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51102057",
+      "domain": "starposure.com",
+      "by": "brianhama",
+      "score": 16,
+      "comments": 1,
+      "time": 1798543288
     },
     {
-      "id": 51108021,
-      "title": "Show HN: 3D Ocean Atlas",
-      "url": "https://atlasoceani.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51108021",
-      "domain": "atlasoceani.com",
-      "by": "djordjejanjic",
-      "score": 5,
+      "id": 51103957,
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51103957",
+      "domain": "foxmot.com",
+      "by": "pell",
+      "score": 10,
+      "comments": 3,
+      "time": 1798553480
+    },
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "hn_url": "https://news.ycombinator.com/item?id=51096951",
+      "domain": "omalled.com",
+      "by": "omalled",
+      "score": 17,
+      "comments": 2,
+      "time": 1798504099
+    },
+    {
+      "id": 51111203,
+      "title": "Show HN: Live California utility outage scoreboard and 24h storm replay",
+      "url": "https://utilityscoreboard.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51111203",
+      "domain": "utilityscoreboard.com",
+      "by": "IntToDouble",
+      "score": 8,
       "comments": 0,
-      "time": 1798570051
+      "time": 1798583495
     }
   ],
   "ask": [
@@ -304,8 +304,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109767",
       "domain": "news.ycombinator.com",
       "by": "ex-aws-dude",
-      "score": 108,
-      "comments": 74,
+      "score": 351,
+      "comments": 266,
       "time": 1798577458
     },
     {
@@ -315,20 +315,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104172",
       "domain": "news.ycombinator.com",
       "by": "go_elmo",
-      "score": 63,
-      "comments": 59,
+      "score": 71,
+      "comments": 64,
       "time": 1798554489
-    },
-    {
-      "id": 51108165,
-      "title": "Ask HN: What is the end game of AI?",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "hn_url": "https://news.ycombinator.com/item?id=51108165",
-      "domain": "news.ycombinator.com",
-      "by": "atleastoptimal",
-      "score": 51,
-      "comments": 103,
-      "time": 1798570770
     },
     {
       "id": 51103021,
@@ -337,20 +326,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51103021",
       "domain": "news.ycombinator.com",
       "by": "das_kraken",
-      "score": 60,
-      "comments": 89,
+      "score": 71,
+      "comments": 94,
       "time": 1798549288
     },
     {
-      "id": 51103857,
-      "title": "Ask HN: Why not just use the 3 laws for model alignment?",
-      "url": "https://news.ycombinator.com/item?id=51103857",
-      "hn_url": "https://news.ycombinator.com/item?id=51103857",
+      "id": 51108165,
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "hn_url": "https://news.ycombinator.com/item?id=51108165",
       "domain": "news.ycombinator.com",
-      "by": "boppo1",
-      "score": 15,
-      "comments": 26,
-      "time": 1798552939
+      "by": "atleastoptimal",
+      "score": 59,
+      "comments": 136,
+      "time": 1798570770
+    },
+    {
+      "id": 51113067,
+      "title": "Tell HN: Don't host your bug bounty on HackerOne",
+      "url": "https://news.ycombinator.com/item?id=51113067",
+      "hn_url": "https://news.ycombinator.com/item?id=51113067",
+      "domain": "news.ycombinator.com",
+      "by": "asdfsa32",
+      "score": 5,
+      "comments": 0,
+      "time": 1798594815
+    },
+    {
+      "id": 51112642,
+      "title": "What's AI going to annihilate next? Your Christmas break",
+      "url": "https://news.ycombinator.com/item?id=51112642",
+      "hn_url": "https://news.ycombinator.com/item?id=51112642",
+      "domain": "news.ycombinator.com",
+      "by": "jawns",
+      "score": 3,
+      "comments": 2,
+      "time": 1798591734
+    },
+    {
+      "id": 51111955,
+      "title": "Predictions for 2027",
+      "url": "https://news.ycombinator.com/item?id=51111955",
+      "hn_url": "https://news.ycombinator.com/item?id=51111955",
+      "domain": "news.ycombinator.com",
+      "by": "code-delta-app",
+      "score": 4,
+      "comments": 1,
+      "time": 1798587388
     },
     {
       "id": 51093184,
@@ -359,31 +381,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093184",
       "domain": "news.ycombinator.com",
       "by": "Purplestein",
-      "score": 93,
+      "score": 94,
       "comments": 28,
       "time": 1798487710
-    },
-    {
-      "id": 51108579,
-      "title": "Archive.today(and alternate domains) is not loading",
-      "url": "https://news.ycombinator.com/item?id=51108579",
-      "hn_url": "https://news.ycombinator.com/item?id=51108579",
-      "domain": "news.ycombinator.com",
-      "by": "krunck",
-      "score": 6,
-      "comments": 2,
-      "time": 1798572505
-    },
-    {
-      "id": 51088098,
-      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
-      "url": "https://news.ycombinator.com/item?id=51088098",
-      "hn_url": "https://news.ycombinator.com/item?id=51088098",
-      "domain": "news.ycombinator.com",
-      "by": "entropicboot",
-      "score": 85,
-      "comments": 170,
-      "time": 1798468245
     },
     {
       "id": 51080177,
@@ -392,20 +392,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51080177",
       "domain": "news.ycombinator.com",
       "by": "cookiengineer",
-      "score": 264,
+      "score": 266,
       "comments": 694,
       "time": 1798420496
     },
     {
-      "id": 51101377,
-      "title": "Ask HN: Help Me Switch from Claude",
-      "url": "https://news.ycombinator.com/item?id=51101377",
-      "hn_url": "https://news.ycombinator.com/item?id=51101377",
+      "id": 51088098,
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "hn_url": "https://news.ycombinator.com/item?id=51088098",
       "domain": "news.ycombinator.com",
-      "by": "sctgrhm",
-      "score": 11,
-      "comments": 18,
-      "time": 1798537797
+      "by": "entropicboot",
+      "score": 88,
+      "comments": 170,
+      "time": 1798468245
     }
   ]
 }
