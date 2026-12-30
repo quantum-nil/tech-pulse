@@ -1,23 +1,46 @@
 {
   "source": "hackernews",
-  "updated_at": "2026-12-30T03:23:05Z",
-  "updated_label": "2026-12-30 03:00 UTC",
-  "content_hash": "d004852bae2651e1",
+  "updated_at": "2026-12-30T11:41:20Z",
+  "updated_label": "2026-12-30 11:00 UTC",
+  "content_hash": "316fd2d46fcb22f4",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 373.5,
-    "max_top_score": 1566,
-    "total_comments": 2449
+    "avg_top_score": 440.0,
+    "max_top_score": 1685,
+    "total_comments": 3119
   },
   "keywords": {
-    "AI": 6,
-    "compiler": 1,
+    "AI": 2,
+    "compiler": 2,
+    "security": 2,
     "GPU": 1,
     "WebAssembly": 1
   },
   "top": [
+    {
+      "id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "hn_url": "https://news.ycombinator.com/item?id=51090202",
+      "domain": "news.ycombinator.com",
+      "by": "amarlearning",
+      "score": 345,
+      "comments": 235,
+      "time": 1798476260
+    },
+    {
+      "id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "hn_url": "https://news.ycombinator.com/item?id=51117176",
+      "domain": "adriankrebs.ch",
+      "by": "hubraumhugo",
+      "score": 46,
+      "comments": 16,
+      "time": 1798627065
+    },
     {
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -25,20 +48,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109070",
       "domain": "wakefield.co",
       "by": "MrFinch",
-      "score": 812,
-      "comments": 328,
+      "score": 1170,
+      "comments": 499,
       "time": 1798574490
     },
     {
-      "id": 51111927,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51111927",
-      "domain": "krebsonsecurity.com",
-      "by": "notfried",
-      "score": 161,
-      "comments": 8,
-      "time": 1798587218
+      "id": 51115843,
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "hn_url": "https://news.ycombinator.com/item?id=51115843",
+      "domain": "arxiv.org",
+      "by": "matt_d",
+      "score": 78,
+      "comments": 23,
+      "time": 1798617312
+    },
+    {
+      "id": 51115249,
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "hn_url": "https://news.ycombinator.com/item?id=51115249",
+      "domain": "trinkle23897.github.io",
+      "by": "piyh",
+      "score": 137,
+      "comments": 55,
+      "time": 1798612519
     },
     {
       "id": 51109767,
@@ -47,42 +81,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109767",
       "domain": "news.ycombinator.com",
       "by": "ex-aws-dude",
-      "score": 351,
-      "comments": 266,
+      "score": 609,
+      "comments": 411,
       "time": 1798577458
     },
     {
-      "id": 51104011,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51104011",
-      "domain": "blog.google",
-      "by": "acossta",
-      "score": 1566,
-      "comments": 784,
-      "time": 1798553795
+      "id": 51114459,
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "hn_url": "https://news.ycombinator.com/item?id=51114459",
+      "domain": "twitter.com",
+      "by": "fireflysentinel",
+      "score": 603,
+      "comments": 248,
+      "time": 1798605567
     },
     {
-      "id": 51113632,
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "hn_url": "https://news.ycombinator.com/item?id=51113632",
-      "domain": "soullessmusic.com",
-      "by": "graylien",
-      "score": 17,
-      "comments": 11,
-      "time": 1798598826
-    },
-    {
-      "id": 51106581,
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "hn_url": "https://news.ycombinator.com/item?id=51106581",
-      "domain": "mainichi.jp",
-      "by": "giuliomagnifico",
-      "score": 198,
-      "comments": 24,
-      "time": 1798563992
+      "id": 51073518,
+      "title": "Ttf.wtf – Lying with Ligatures",
+      "url": "https://ttf.wtf/",
+      "hn_url": "https://news.ycombinator.com/item?id=51073518",
+      "domain": "ttf.wtf",
+      "by": "beepp",
+      "score": 26,
+      "comments": 12,
+      "time": 1798377532
     },
     {
       "id": 51106419,
@@ -91,20 +114,31 @@
       "hn_url": "https://news.ycombinator.com/item?id=51106419",
       "domain": "380kv.eu",
       "by": "plurby",
-      "score": 613,
-      "comments": 250,
+      "score": 769,
+      "comments": 345,
       "time": 1798563377
     },
     {
-      "id": 51110905,
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "hn_url": "https://news.ycombinator.com/item?id=51110905",
-      "domain": "hkattelu.com",
-      "by": "chungusman",
-      "score": 358,
-      "comments": 243,
-      "time": 1798582148
+      "id": 51111927,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51111927",
+      "domain": "krebsonsecurity.com",
+      "by": "notfried",
+      "score": 296,
+      "comments": 24,
+      "time": 1798587218
+    },
+    {
+      "id": 51106581,
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "hn_url": "https://news.ycombinator.com/item?id=51106581",
+      "domain": "mainichi.jp",
+      "by": "giuliomagnifico",
+      "score": 325,
+      "comments": 47,
+      "time": 1798563992
     },
     {
       "id": 51105149,
@@ -113,78 +147,56 @@
       "hn_url": "https://news.ycombinator.com/item?id=51105149",
       "domain": "serce.me",
       "by": "theanonymousone",
-      "score": 146,
-      "comments": 63,
+      "score": 299,
+      "comments": 179,
       "time": 1798558436
     },
     {
-      "id": 51098506,
-      "title": "A £6 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "hn_url": "https://news.ycombinator.com/item?id=51098506",
-      "domain": "shkspr.mobi",
-      "by": "titusblair",
-      "score": 99,
-      "comments": 14,
-      "time": 1798515419
+      "id": 51094394,
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "hn_url": "https://news.ycombinator.com/item?id=51094394",
+      "domain": "reddit.com",
+      "by": "882542F3884314B",
+      "score": 189,
+      "comments": 174,
+      "time": 1798492322
     },
     {
-      "id": 51112813,
-      "title": "ChatGPT is not your friend",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51112813",
-      "domain": "schwitzsplinters.blogspot.com",
-      "by": "ykgoon",
-      "score": 98,
-      "comments": 104,
-      "time": 1798592968
+      "id": 51076195,
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51076195",
+      "domain": "fractalfir.github.io",
+      "by": "mands",
+      "score": 23,
+      "comments": 2,
+      "time": 1798393169
     },
     {
-      "id": 51109304,
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "hn_url": "https://news.ycombinator.com/item?id=51109304",
-      "domain": "openwall.com",
-      "by": "agusnicco",
-      "score": 170,
-      "comments": 29,
-      "time": 1798575467
-    },
-    {
-      "id": 51108394,
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "hn_url": "https://news.ycombinator.com/item?id=51108394",
-      "domain": "media.ccc.de",
-      "by": "layer8",
-      "score": 160,
-      "comments": 82,
-      "time": 1798571649
-    },
-    {
-      "id": 51104263,
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51104263",
-      "domain": "boingboing.net",
-      "by": "cainxinth",
-      "score": 389,
-      "comments": 125,
-      "time": 1798554890
-    },
-    {
-      "id": 51105330,
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "hn_url": "https://news.ycombinator.com/item?id=51105330",
-      "domain": "github.com",
-      "by": "CostasSarantino",
-      "score": 464,
-      "comments": 118,
-      "time": 1798559109
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "domain": "blog.google",
+      "by": "acossta",
+      "score": 1685,
+      "comments": 849,
+      "time": 1798553795
     }
   ],
   "show": [
+    {
+      "id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "hn_url": "https://news.ycombinator.com/item?id=51117176",
+      "domain": "adriankrebs.ch",
+      "by": "hubraumhugo",
+      "score": 46,
+      "comments": 16,
+      "time": 1798627065
+    },
     {
       "id": 51104864,
       "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
@@ -192,8 +204,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104864",
       "domain": "john-leitch.github.io",
       "by": "JohnLeitch",
-      "score": 95,
-      "comments": 46,
+      "score": 200,
+      "comments": 94,
       "time": 1798557386
     },
     {
@@ -203,20 +215,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102137",
       "domain": "github.com",
       "by": "champike",
-      "score": 77,
-      "comments": 8,
+      "score": 132,
+      "comments": 27,
       "time": 1798543835
-    },
-    {
-      "id": 51113247,
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "url": "https://github.com/Kaiyao-Ge/vg-api",
-      "hn_url": "https://news.ycombinator.com/item?id=51113247",
-      "domain": "github.com",
-      "by": "virtualkyrie",
-      "score": 5,
-      "comments": 0,
-      "time": 1798596008
     },
     {
       "id": 51099219,
@@ -225,8 +226,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51099219",
       "domain": "melb.now",
       "by": "imshuhao",
-      "score": 92,
-      "comments": 38,
+      "score": 128,
+      "comments": 58,
       "time": 1798521137
     },
     {
@@ -236,9 +237,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079151",
       "domain": "github.com",
       "by": "kklemon",
-      "score": 114,
-      "comments": 64,
+      "score": 126,
+      "comments": 65,
       "time": 1798412172
+    },
+    {
+      "id": 51117057,
+      "title": "Show HN: Free practice tool with visual song maps and an instrument mixer",
+      "url": "https://song-map.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51117057",
+      "domain": "song-map.com",
+      "by": "vladuxs1",
+      "score": 2,
+      "comments": 0,
+      "time": 1798626234
+    },
+    {
+      "id": 51115721,
+      "title": "Show HN:Immortal Chess",
+      "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+      "hn_url": "https://news.ycombinator.com/item?id=51115721",
+      "domain": "trexgamestudio.com",
+      "by": "hadiaminiv",
+      "score": 5,
+      "comments": 0,
+      "time": 1798616523
+    },
+    {
+      "id": 51116731,
+      "title": "Show HN: A small image compressor that guesses and stores only its mistakes",
+      "url": "https://github.com/eran-str/blocks-and-guessing",
+      "hn_url": "https://news.ycombinator.com/item?id=51116731",
+      "domain": "github.com",
+      "by": "eran-str",
+      "score": 2,
+      "comments": 0,
+      "time": 1798623715
     },
     {
       "id": 51104266,
@@ -247,53 +281,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104266",
       "domain": "kantiai.com",
       "by": "saretup",
-      "score": 215,
-      "comments": 78,
+      "score": 232,
+      "comments": 80,
       "time": 1798554896
     },
     {
-      "id": 51102057,
-      "title": "Show HN: Night Photography Planner",
-      "url": "https://starposure.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51102057",
-      "domain": "starposure.com",
-      "by": "brianhama",
-      "score": 16,
-      "comments": 1,
-      "time": 1798543288
-    },
-    {
-      "id": 51103957,
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "url": "https://foxmot.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51103957",
-      "domain": "foxmot.com",
-      "by": "pell",
-      "score": 10,
-      "comments": 3,
-      "time": 1798553480
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "hn_url": "https://news.ycombinator.com/item?id=51096951",
-      "domain": "omalled.com",
-      "by": "omalled",
-      "score": 17,
-      "comments": 2,
-      "time": 1798504099
-    },
-    {
-      "id": 51111203,
-      "title": "Show HN: Live California utility outage scoreboard and 24h storm replay",
-      "url": "https://utilityscoreboard.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51111203",
-      "domain": "utilityscoreboard.com",
-      "by": "IntToDouble",
-      "score": 8,
+      "id": 51113247,
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "hn_url": "https://news.ycombinator.com/item?id=51113247",
+      "domain": "github.com",
+      "by": "virtualkyrie",
+      "score": 15,
       "comments": 0,
-      "time": 1798583495
+      "time": 1798596008
     }
   ],
   "ask": [
@@ -304,8 +305,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51109767",
       "domain": "news.ycombinator.com",
       "by": "ex-aws-dude",
-      "score": 351,
-      "comments": 266,
+      "score": 609,
+      "comments": 411,
       "time": 1798577458
     },
     {
@@ -315,8 +316,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104172",
       "domain": "news.ycombinator.com",
       "by": "go_elmo",
-      "score": 71,
-      "comments": 64,
+      "score": 81,
+      "comments": 69,
       "time": 1798554489
     },
     {
@@ -326,8 +327,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51103021",
       "domain": "news.ycombinator.com",
       "by": "das_kraken",
-      "score": 71,
-      "comments": 94,
+      "score": 85,
+      "comments": 107,
       "time": 1798549288
     },
     {
@@ -337,42 +338,53 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108165",
       "domain": "news.ycombinator.com",
       "by": "atleastoptimal",
-      "score": 59,
-      "comments": 136,
+      "score": 62,
+      "comments": 156,
       "time": 1798570770
     },
     {
-      "id": 51113067,
-      "title": "Tell HN: Don't host your bug bounty on HackerOne",
-      "url": "https://news.ycombinator.com/item?id=51113067",
-      "hn_url": "https://news.ycombinator.com/item?id=51113067",
+      "id": 51115719,
+      "title": "Ask HN: What are some apps that put the user first?",
+      "url": "https://news.ycombinator.com/item?id=51115719",
+      "hn_url": "https://news.ycombinator.com/item?id=51115719",
       "domain": "news.ycombinator.com",
-      "by": "asdfsa32",
-      "score": 5,
-      "comments": 0,
-      "time": 1798594815
+      "by": "jmathai",
+      "score": 4,
+      "comments": 5,
+      "time": 1798616518
     },
     {
-      "id": 51112642,
-      "title": "What's AI going to annihilate next? Your Christmas break",
-      "url": "https://news.ycombinator.com/item?id=51112642",
-      "hn_url": "https://news.ycombinator.com/item?id=51112642",
+      "id": 51114519,
+      "title": "Ask HN: How do you stop wanting to learn everything?",
+      "url": "https://news.ycombinator.com/item?id=51114519",
+      "hn_url": "https://news.ycombinator.com/item?id=51114519",
       "domain": "news.ycombinator.com",
-      "by": "jawns",
-      "score": 3,
-      "comments": 2,
-      "time": 1798591734
+      "by": "BOOSTERHIDROGEN",
+      "score": 7,
+      "comments": 11,
+      "time": 1798606131
     },
     {
-      "id": 51111955,
-      "title": "Predictions for 2027",
-      "url": "https://news.ycombinator.com/item?id=51111955",
-      "hn_url": "https://news.ycombinator.com/item?id=51111955",
+      "id": 51115934,
+      "title": "Ask HN: Will 2027 be the year of Robotics?",
+      "url": "https://news.ycombinator.com/item?id=51115934",
+      "hn_url": "https://news.ycombinator.com/item?id=51115934",
       "domain": "news.ycombinator.com",
-      "by": "code-delta-app",
+      "by": "mjs06",
       "score": 4,
       "comments": 1,
-      "time": 1798587388
+      "time": 1798617961
+    },
+    {
+      "id": 51080177,
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "hn_url": "https://news.ycombinator.com/item?id=51080177",
+      "domain": "news.ycombinator.com",
+      "by": "cookiengineer",
+      "score": 266,
+      "comments": 698,
+      "time": 1798420496
     },
     {
       "id": 51093184,
@@ -386,25 +398,14 @@
       "time": 1798487710
     },
     {
-      "id": 51080177,
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "hn_url": "https://news.ycombinator.com/item?id=51080177",
-      "domain": "news.ycombinator.com",
-      "by": "cookiengineer",
-      "score": 266,
-      "comments": 694,
-      "time": 1798420496
-    },
-    {
       "id": 51088098,
       "title": "Ask HN: What's your optimistic take on software engineering going forward?",
       "url": "https://news.ycombinator.com/item?id=51088098",
       "hn_url": "https://news.ycombinator.com/item?id=51088098",
       "domain": "news.ycombinator.com",
       "by": "entropicboot",
-      "score": 88,
-      "comments": 170,
+      "score": 89,
+      "comments": 173,
       "time": 1798468245
     }
   ]
