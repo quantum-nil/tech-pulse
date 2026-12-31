@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-29 22:00 UTC** (`2026-12-29T22:38:49Z`)
+> Last updated: **2026-12-31 00:00 UTC** (`2026-12-31T00:57:22Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -8,16 +8,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending… | `Swift` | 3305 | 265 | 2026-12-19 |
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API… | `TypeScript` | 1453 | 171 | 2026-12-16 |
-| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | `Python` | 960 | 33 | 2026-12-23 |
-| [oy-ai/konyok](https://github.com/oy-ai/konyok) | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G… | `Rust` | 799 | 9 | 2026-12-22 |
-| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave | `Shell` | 693 | 101 | 2026-12-17 |
-| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 | `Python` | 583 | 62 | 2026-12-23 |
-| [binkljinokef/strix](https://github.com/binkljinokef/strix) | strix — adapted from a trending project | `Python` | 574 | 32 | 2026-12-18 |
-| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `Python` | 539 | 11 | 2026-12-18 |
-| [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia) | DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。 | `Python` | 462 | 56 | 2026-12-23 |
-| [hawerjamon/claude-prompts](https://github.com/hawerjamon/claude-prompts) | Claude提示词 — Claude Code skill: hand-drawn style prompt recipes | `Python` | 436 | 8 | 2026-12-20 |
+| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending… | `Swift` | 3413 | 275 | 2026-12-19 |
+| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | `Python` | 969 | 33 | 2026-12-23 |
+| [oy-ai/konyok](https://github.com/oy-ai/konyok) | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G… | `Rust` | 814 | 11 | 2026-12-22 |
+| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 | `Python` | 582 | 62 | 2026-12-23 |
+| [binkljinokef/strix](https://github.com/binkljinokef/strix) | strix — adapted from a trending project | `Python` | 573 | 32 | 2026-12-18 |
+| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `Python` | 538 | 11 | 2026-12-18 |
+| [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia) | DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。 | `Python` | 467 | 57 | 2026-12-23 |
+| [hawerjamon/claude-prompts](https://github.com/hawerjamon/claude-prompts) | Claude提示词 — Claude Code skill: hand-drawn style prompt recipes | `Python` | 435 | 8 | 2026-12-20 |
+| [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) | Superintelligence 1: 72.9M SOTA frontier reasoning language model | `Python` | 431 | 37 | 2026-12-22 |
+| [casoukmilert/codex-pojia](https://github.com/casoukmilert/codex-pojia) | codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 | `Python` | 424 | 9 | 2026-12-23 |
 
 ## Developer Tools
 
