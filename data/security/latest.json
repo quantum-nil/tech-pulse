@@ -1,15 +1,105 @@
 {
   "source": "security",
-  "updated_at": "2026-12-29T22:38:49Z",
-  "updated_label": "2026-12-29 22:00 UTC",
-  "content_hash": "28491053f9ff9a2b",
+  "updated_at": "2026-12-31T22:34:07Z",
+  "updated_label": "2026-12-31 22:00 UTC",
+  "content_hash": "334d9c69c5d0a6fc",
   "stats": {
-    "kev_total_catalog": 1874,
+    "kev_total_catalog": 1883,
     "gh_advisories_count": 15,
-    "latest_kev_cve": "CVE-2026-161211",
-    "latest_ghsa_id": "GHSA-6946-mq52-g438"
+    "latest_kev_cve": "CVE-2026-160777",
+    "latest_ghsa_id": "GHSA-w4g8-mp59-hhc3"
   },
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-160777",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerabili…",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-107105",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-149566",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-13403",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-107101",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-94182",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-160616",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-160618",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-160619",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-161211",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
@@ -69,218 +159,128 @@
       "date_added": "2026-12-28",
       "due_date": "2026-12-31",
       "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-155261",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-      "vendor": "Rocket Software",
-      "product": "Rocket Terminal Emulator",
-      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-156442",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerabili…",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-156441",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-144980",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-138442",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-145459",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-152070",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup Improper Authorization Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-152079",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01",
-      "ransomware": "Unknown"
     }
   ],
   "gh_advisories": [
     {
-      "ghsa_id": "GHSA-6946-mq52-g438",
-      "cve_id": "CVE-2026-9147",
-      "severity": "HIGH",
-      "summary": "Uproot: Code Injection via TStreamerInfo Metadata",
-      "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-c6fm-453r-fqww",
-      "cve_id": "CVE-2026-161964",
-      "severity": "MEDIUM",
-      "summary": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
-      "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-qxp6-2fh7-hvwj",
-      "cve_id": "CVE-2026-162048",
-      "severity": "HIGH",
-      "summary": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits…",
-      "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-2h56-6pjq-xv8m",
-      "cve_id": "CVE-2026-162021",
+      "ghsa_id": "GHSA-w4g8-mp59-hhc3",
+      "cve_id": "CVE-2026-162268",
       "severity": "LOW",
-      "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers an…",
-      "url": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m",
-      "published_at": "2026-12-29"
+      "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Pref…",
+      "url": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+      "published_at": "2026-12-31"
     },
     {
-      "ghsa_id": "GHSA-5vw7-xqq4-x9hg",
-      "cve_id": "CVE-2026-162093",
+      "ghsa_id": "GHSA-69rp-mmxg-f33g",
+      "cve_id": "CVE-2026-162208",
       "severity": "MEDIUM",
-      "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplifica…",
-      "url": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg",
-      "published_at": "2026-12-29"
+      "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+      "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+      "published_at": "2026-12-31"
     },
     {
-      "ghsa_id": "GHSA-q6pp-gp3x-fc7h",
-      "cve_id": "CVE-2026-162092",
+      "ghsa_id": "GHSA-8862-65x6-997w",
+      "cve_id": "CVE-2026-162250",
       "severity": "HIGH",
-      "summary": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small e…",
-      "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h",
-      "published_at": "2026-12-29"
+      "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+      "published_at": "2026-12-31"
     },
     {
-      "ghsa_id": "GHSA-hjrx-998g-jwmr",
-      "cve_id": "CVE-2026-162095",
-      "severity": "LOW",
-      "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing diff…",
-      "url": "https://github.com/advisories/GHSA-hjrx-998g-jwmr",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-9pfw-68pj-348w",
-      "cve_id": "CVE-2026-162094",
-      "severity": "LOW",
-      "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an en…",
-      "url": "https://github.com/advisories/GHSA-9pfw-68pj-348w",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-c2f4-jhh5-6jxf",
-      "cve_id": "CVE-2026-161312",
-      "severity": "MEDIUM",
-      "summary": "Forge: Prototype pollution in forge.form.serialize() via form field names",
-      "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-7748-3pxh-4r6r",
-      "cve_id": "CVE-2026-161314",
-      "severity": "MEDIUM",
-      "summary": "Forge: TLS crash on resuming a session whose handshake did not complete",
-      "url": "https://github.com/advisories/GHSA-7748-3pxh-4r6r",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-mvv2-m5qf-cfcc",
-      "cve_id": "CVE-2026-161315",
-      "severity": "MEDIUM",
-      "summary": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-      "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-x728-49rf-gm68",
-      "cve_id": "CVE-2026-161316",
-      "severity": "MEDIUM",
-      "summary": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
-      "url": "https://github.com/advisories/GHSA-x728-49rf-gm68",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-fx9c-v7fv-x2gr",
-      "cve_id": "CVE-2026-161317",
-      "severity": "MEDIUM",
-      "summary": "Forge: X.509 name constraints bypass via directoryName string types",
-      "url": "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr",
-      "published_at": "2026-12-29"
-    },
-    {
-      "ghsa_id": "GHSA-3749-gxg9-4qm7",
-      "cve_id": "CVE-2026-161318",
+      "ghsa_id": "GHSA-25qv-j4h4-x525",
+      "cve_id": "CVE-2026-162251",
       "severity": "HIGH",
-      "summary": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
-      "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7",
-      "published_at": "2026-12-29"
+      "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+      "published_at": "2026-12-31"
     },
     {
-      "ghsa_id": "GHSA-m29p-c7xq-xwj3",
-      "cve_id": "CVE-2026-161319",
+      "ghsa_id": "GHSA-x3pc-7mcg-p4r2",
+      "cve_id": "CVE-2026-162209",
+      "severity": "MEDIUM",
+      "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern…",
+      "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+      "published_at": "2026-12-31"
+    },
+    {
+      "ghsa_id": "GHSA-4v6q-hvv7-49h9",
+      "cve_id": "CVE-2026-162783",
+      "severity": "MEDIUM",
+      "summary": "Puma: Memory exhaustion with SSL connections",
+      "url": "https://github.com/advisories/GHSA-4v6q-hvv7-49h9",
+      "published_at": "2026-12-31"
+    },
+    {
+      "ghsa_id": "GHSA-86xc-wrr9-xmmq",
+      "cve_id": "CVE-2026-162796",
       "severity": "HIGH",
-      "summary": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
-      "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3",
-      "published_at": "2026-12-29"
+      "summary": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+      "published_at": "2026-12-31"
+    },
+    {
+      "ghsa_id": "GHSA-cpqq-22v3-2wfm",
+      "cve_id": "CVE-2026-15978",
+      "severity": "CRITICAL",
+      "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints…",
+      "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-r8xv-p3w3-58q4",
+      "cve_id": "CVE-2026-15977",
+      "severity": "HIGH",
+      "summary": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+      "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-ph72-6qx5-m2gq",
+      "cve_id": "CVE-2026-162270",
+      "severity": "MEDIUM",
+      "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppres…",
+      "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-7r39-x8rp-x2hf",
+      "cve_id": "CVE-2026-162279",
+      "severity": "CRITICAL",
+      "summary": "debug: Remote debugger cookie is not checked for some kinds of clients",
+      "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-wg5r-4h8f-3w25",
+      "cve_id": "CVE-2026-162280",
+      "severity": "CRITICAL",
+      "summary": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+      "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-w7p6-25gg-jppr",
+      "cve_id": "CVE-2026-162252",
+      "severity": "HIGH",
+      "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+      "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-rx28-c24h-x234",
+      "cve_id": "CVE-2026-162253",
+      "severity": "HIGH",
+      "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+      "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
+      "published_at": "2026-12-30"
+    },
+    {
+      "ghsa_id": "GHSA-c2rc-mfgr-7g6v",
+      "cve_id": "CVE-2026-162274",
+      "severity": "MEDIUM",
+      "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+      "url": "https://github.com/advisories/GHSA-c2rc-mfgr-7g6v",
+      "published_at": "2026-12-30"
     }
   ]
 }
