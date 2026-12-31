@@ -1,73 +1,73 @@
 # arXiv CS & AI Research Pulse
 
-> Last updated: **2026-12-31 00:00 UTC** (`2026-12-31T00:57:23Z`)
+> Last updated: **2026-12-31 16:00 UTC** (`2026-12-31T16:12:25Z`)
 
 Tracked categories: `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, `cs.SE` · Showing **20** latest submissions.
 
 | Date | Cat | Paper | Authors |
 |---|---|---|---|
-| 2026-12-29 | `cs.LG` | [Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1) ([PDF](https://arxiv.org/pdf/2612.47187v1.pdf)) | Yuxuan Wu, Gus Xia |
-| 2026-12-29 | `cs.LG` | [Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1) ([PDF](https://arxiv.org/pdf/2612.47176v1.pdf)) | Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao W… |
-| 2026-12-29 | `cs.LG` | [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow…](http://arxiv.org/abs/2612.47173v1) ([PDF](https://arxiv.org/pdf/2612.47173v1.pdf)) | Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong |
-| 2026-12-29 | `cs.RO` | [Selection Regret: Validating Automatic Evaluators for Robot Policies](http://arxiv.org/abs/2612.47170v1) ([PDF](https://arxiv.org/pdf/2612.47170v1.pdf)) | Dongda Li, Senem Velipasalar |
-| 2026-12-29 | `cs.LG` | [Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervis…](http://arxiv.org/abs/2612.47169v1) ([PDF](https://arxiv.org/pdf/2612.47169v1.pdf)) | Egor Surkov, Andrey Savochkin, Grigorii Guli… |
-| 2026-12-29 | `stat.ML` | [Poisson Limits of Bernoulli Bandits](http://arxiv.org/abs/2612.47167v1) ([PDF](https://arxiv.org/pdf/2612.47167v1.pdf)) | Wenjia Ba, Lin Fan, Peter W. Glynn, J. Micha… |
-| 2026-12-29 | `cs.RO` | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](http://arxiv.org/abs/2612.47164v1) ([PDF](https://arxiv.org/pdf/2612.47164v1.pdf)) | Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woo… |
-| 2026-12-29 | `cs.LG` | [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](http://arxiv.org/abs/2612.47157v1) ([PDF](https://arxiv.org/pdf/2612.47157v1.pdf)) | Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujo… |
-| 2026-12-29 | `cs.LG` | [Trojan Workers in Decentralized LLM Inference](http://arxiv.org/abs/2612.47153v1) ([PDF](https://arxiv.org/pdf/2612.47153v1.pdf)) | Niccolò Ronchetti |
-| 2026-12-29 | `stat.ML` | [Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev…](http://arxiv.org/abs/2612.47148v1) ([PDF](https://arxiv.org/pdf/2612.47148v1.pdf)) | Yi Han, Hai-Xiao Wang |
-| 2026-12-29 | `cs.AI` | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](http://arxiv.org/abs/2612.47147v1) ([PDF](https://arxiv.org/pdf/2612.47147v1.pdf)) | Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn… |
-| 2026-12-29 | `cs.LG` | [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](http://arxiv.org/abs/2612.47137v1) ([PDF](https://arxiv.org/pdf/2612.47137v1.pdf)) | Yohannis Kifle Telila, Dumindu Tissera, Kata… |
-| 2026-12-29 | `cs.CV` | [Grounding Video Understanding in 4D Motion Evidence](http://arxiv.org/abs/2612.47136v1) ([PDF](https://arxiv.org/pdf/2612.47136v1.pdf)) | Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Ch… |
-| 2026-12-29 | `cs.LG` | [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on La…](http://arxiv.org/abs/2612.47121v1) ([PDF](https://arxiv.org/pdf/2612.47121v1.pdf)) | Akshit Srivastava, Pin-Yu Chen |
-| 2026-12-29 | `stat.ML` | [Neural networks in contact geometry](http://arxiv.org/abs/2612.47119v1) ([PDF](https://arxiv.org/pdf/2612.47119v1.pdf)) | Mark Lowell, Kevin Sackel, Michael G. Sulliv… |
-| 2026-12-29 | `cs.DC` | [Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems](http://arxiv.org/abs/2612.47113v1) ([PDF](https://arxiv.org/pdf/2612.47113v1.pdf)) | Hamid Saeedi, Ali Nouruzi |
-| 2026-12-29 | `math.HO` | [Widening Mathematics: On the Two Foci of Mathematics in the Age of AI](http://arxiv.org/abs/2612.47111v1) ([PDF](https://arxiv.org/pdf/2612.47111v1.pdf)) | Raffaele Marco Carbone, Marco D'Ambra |
-| 2026-12-29 | `cs.CL` | [EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots](http://arxiv.org/abs/2612.47105v1) ([PDF](https://arxiv.org/pdf/2612.47105v1.pdf)) | Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pan… |
-| 2026-12-29 | `cs.CL` | [Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models](http://arxiv.org/abs/2612.47103v1) ([PDF](https://arxiv.org/pdf/2612.47103v1.pdf)) | Yu Geng, Li Liu, William K. Cheung |
-| 2026-12-29 | `cs.LG` | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the Wor…](http://arxiv.org/abs/2612.47086v1) ([PDF](https://arxiv.org/pdf/2612.47086v1.pdf)) | Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang |
+| 2026-12-30 | `cs.CR` | [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1) ([PDF](https://arxiv.org/pdf/2612.49159v1.pdf)) | Antonio Guimarães, Chunlei Li, Pierrick Méaux |
+| 2026-12-30 | `cs.RO` | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1) ([PDF](https://arxiv.org/pdf/2612.49157v1.pdf)) | Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ru… |
+| 2026-12-30 | `q-bio.NC` | [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1) ([PDF](https://arxiv.org/pdf/2612.49156v1.pdf)) | Mu Nan, Changmin Chen, Chenghan Xie, Yujie S… |
+| 2026-12-30 | `cs.HC` | [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1) ([PDF](https://arxiv.org/pdf/2612.49152v1.pdf)) | Chao Zhang, Abe Davis |
+| 2026-12-30 | `cs.CV` | [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1) ([PDF](https://arxiv.org/pdf/2612.49149v1.pdf)) | Azeez Abdikarim, Simon Matern, Olaf Hellwich |
+| 2026-12-30 | `cs.LG` | [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1) ([PDF](https://arxiv.org/pdf/2612.49148v1.pdf)) | Akshay Balsubramani |
+| 2026-12-30 | `physics.ao-ph` | [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1) ([PDF](https://arxiv.org/pdf/2612.49145v1.pdf)) | Zhanxiang Hua, Chengqian Ma |
+| 2026-12-30 | `cs.AI` | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming ov…](http://arxiv.org/abs/2612.49141v1) ([PDF](https://arxiv.org/pdf/2612.49141v1.pdf)) | Jhojan Asdrubal Orozco Mompotes, Andres Feli… |
+| 2026-12-30 | `cs.SE` | [The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of For…](http://arxiv.org/abs/2612.49132v1) ([PDF](https://arxiv.org/pdf/2612.49132v1.pdf)) | Aditi Patodiya |
+| 2026-12-30 | `cs.LG` | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](http://arxiv.org/abs/2612.49125v1) ([PDF](https://arxiv.org/pdf/2612.49125v1.pdf)) | Renwei Deng, Yang He, Linyi Li |
+| 2026-12-30 | `math.ST` | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](http://arxiv.org/abs/2612.49124v1) ([PDF](https://arxiv.org/pdf/2612.49124v1.pdf)) | M. Amin Rahimian, Marios Papachristou, Yuxin… |
+| 2026-12-30 | `cs.CC` | [An Optimal Memory Lower Bound for Learning Parity with Noise](http://arxiv.org/abs/2612.49123v1) ([PDF](https://arxiv.org/pdf/2612.49123v1.pdf)) | Alexander A. Sherstov, Andrey A. Storozhenko |
+| 2026-12-30 | `cs.RO` | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](http://arxiv.org/abs/2612.49119v1) ([PDF](https://arxiv.org/pdf/2612.49119v1.pdf)) | Zongyao Yi, Joachim Hertzberg, Martin Atzmue… |
+| 2026-12-30 | `cs.RO` | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Lear…](http://arxiv.org/abs/2612.49114v1) ([PDF](https://arxiv.org/pdf/2612.49114v1.pdf)) | Thomas Bi, Carmelo Sferrazza, Raffaello D'An… |
+| 2026-12-30 | `cs.LG` | [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](http://arxiv.org/abs/2612.49111v1) ([PDF](https://arxiv.org/pdf/2612.49111v1.pdf)) | Tongyao Zhu, Wai Hong Teh, Timothy Baldwin,… |
+| 2026-12-30 | `cs.LG` | [Learning When to Forget at Long Contexts](http://arxiv.org/abs/2612.49109v1) ([PDF](https://arxiv.org/pdf/2612.49109v1.pdf)) | Jatin Prakash, Aviv Bick, Luke McDermott, Ra… |
+| 2026-12-30 | `cs.LG` | [When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing](http://arxiv.org/abs/2612.49105v1) ([PDF](https://arxiv.org/pdf/2612.49105v1.pdf)) | Kehan Liu, Zhaoyun Chen, Jingxi Wu, Xinqi Ch… |
+| 2026-12-30 | `cs.LG` | [Multiscale Label Manifolds for Label Distribution Learning](http://arxiv.org/abs/2612.49103v1) ([PDF](https://arxiv.org/pdf/2612.49103v1.pdf)) | Chuyi Dai, Suping Xu, Minglei Yuan, Ding Liu |
+| 2026-12-30 | `cs.AI` | [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](http://arxiv.org/abs/2612.49102v1) ([PDF](https://arxiv.org/pdf/2612.49102v1.pdf)) | Weibo Li, Xiyang Hu |
+| 2026-12-30 | `cs.CL` | [Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](http://arxiv.org/abs/2612.49090v1) ([PDF](https://arxiv.org/pdf/2612.49090v1.pdf)) | Zhen Yang |
 
 ## Highlights & Abstracts
 
-### [Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)
-*`cs.LG` · 2026-12-29 · Yuxuan Wu, Gus Xia*
+### [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1)
+*`cs.CR` · 2026-12-30 · Antonio Guimarães, Chunlei Li, Pierrick Méaux*
 
-> Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mappin…
+> Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering…
 
-### [Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1)
-*`cs.LG` · 2026-12-29 · Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li*
+### [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)
+*`cs.RO` · 2026-12-30 · Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu et al.*
 
-> In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pr…
+> Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spat…
 
-### [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1)
-*`cs.LG` · 2026-12-29 · Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong*
+### [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)
+*`q-bio.NC` · 2026-12-30 · Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun et al.*
 
-> For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation…
+> Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subje…
 
-### [Selection Regret: Validating Automatic Evaluators for Robot Policies](http://arxiv.org/abs/2612.47170v1)
-*`cs.RO` · 2026-12-29 · Dongda Li, Senem Velipasalar*
+### [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)
+*`cs.HC` · 2026-12-30 · Chao Zhang, Abe Davis*
 
-> Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce…
+> AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand wit…
 
-### [Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](http://arxiv.org/abs/2612.47169v1)
-*`cs.LG` · 2026-12-29 · Egor Surkov, Andrey Savochkin, Grigorii Gulii, Konstantin Sozykin et al.*
+### [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1)
+*`cs.CV` · 2026-12-30 · Azeez Abdikarim, Simon Matern, Olaf Hellwich*
 
-> Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains…
+> We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapte…
 
-### [Poisson Limits of Bernoulli Bandits](http://arxiv.org/abs/2612.47167v1)
-*`stat.ML` · 2026-12-29 · Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison*
+### [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1)
+*`cs.LG` · 2026-12-30 · Akshay Balsubramani*
 
-> We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad c…
+> Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brin…
 
-### [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](http://arxiv.org/abs/2612.47164v1)
-*`cs.RO` · 2026-12-29 · Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong et al.*
+### [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1)
+*`physics.ao-ph` · 2026-12-30 · Zhanxiang Hua, Chengqian Ma*
 
-> Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate.…
+> A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of…
 
-### [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](http://arxiv.org/abs/2612.47157v1)
-*`cs.LG` · 2026-12-29 · Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader et al.*
+### [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](http://arxiv.org/abs/2612.49141v1)
+*`cs.AI` · 2026-12-30 · Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga*
 
-> Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free…
+> Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian…
 
 ---
 *Data source: [arXiv Export API](https://info.arxiv.org/help/api/index.html).*

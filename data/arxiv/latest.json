@@ -1,8 +1,8 @@
 {
   "source": "arxiv",
-  "updated_at": "2026-12-31T00:57:23Z",
-  "updated_label": "2026-12-31 00:00 UTC",
-  "content_hash": "bf30743feb6b7370",
+  "updated_at": "2026-12-31T16:12:25Z",
+  "updated_label": "2026-12-31 16:00 UTC",
+  "content_hash": "df82bfaa231409e5",
   "tracked_categories": [
     "cs.AI",
     "cs.LG",
@@ -12,315 +12,313 @@
   ],
   "stats": {
     "paper_count": 20,
-    "latest_date": "2026-12-29",
-    "latest_paper_id": "2612.47187v1"
+    "latest_date": "2026-12-30",
+    "latest_paper_id": "2612.49159v1"
   },
   "papers": [
     {
-      "id": "2612.47187v1",
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "url": "http://arxiv.org/abs/2612.47187v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47187v1.pdf",
-      "authors": "Yuxuan Wu, Gus Xia",
-      "primary_category": "cs.LG",
+      "id": "2612.49159v1",
+      "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
+      "url": "http://arxiv.org/abs/2612.49159v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49159v1.pdf",
+      "authors": "Antonio Guimarães, Chunlei Li, Pierrick Méaux",
+      "primary_category": "cs.CR",
       "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mappin…"
-    },
-    {
-      "id": "2612.47176v1",
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "url": "http://arxiv.org/abs/2612.47176v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47176v1.pdf",
-      "authors": "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pr…"
-    },
-    {
-      "id": "2612.47173v1",
-      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-      "url": "http://arxiv.org/abs/2612.47173v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47173v1.pdf",
-      "authors": "Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "math.DS"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation…"
-    },
-    {
-      "id": "2612.47170v1",
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "url": "http://arxiv.org/abs/2612.47170v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47170v1.pdf",
-      "authors": "Dongda Li, Senem Velipasalar",
-      "primary_category": "cs.RO",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce…"
-    },
-    {
-      "id": "2612.47169v1",
-      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-      "url": "http://arxiv.org/abs/2612.47169v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47169v1.pdf",
-      "authors": "Egor Surkov, Andrey Savochkin, Grigorii Gulii, Konstantin Sozykin et al.",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains…"
-    },
-    {
-      "id": "2612.47167v1",
-      "title": "Poisson Limits of Bernoulli Bandits",
-      "url": "http://arxiv.org/abs/2612.47167v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47167v1.pdf",
-      "authors": "Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison",
-      "primary_category": "stat.ML",
-      "categories": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad c…"
-    },
-    {
-      "id": "2612.47164v1",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "url": "http://arxiv.org/abs/2612.47164v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47164v1.pdf",
-      "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong et al.",
-      "primary_category": "cs.RO",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate.…"
-    },
-    {
-      "id": "2612.47157v1",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "url": "http://arxiv.org/abs/2612.47157v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47157v1.pdf",
-      "authors": "Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader et al.",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free…"
-    },
-    {
-      "id": "2612.47153v1",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "url": "http://arxiv.org/abs/2612.47153v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47153v1.pdf",
-      "authors": "Niccolò Ronchetti",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
         "cs.CR"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worke…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering…"
     },
     {
-      "id": "2612.47148v1",
-      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
-      "url": "http://arxiv.org/abs/2612.47148v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47148v1.pdf",
-      "authors": "Yi Han, Hai-Xiao Wang",
-      "primary_category": "stat.ML",
+      "id": "2612.49157v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "http://arxiv.org/abs/2612.49157v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49157v1.pdf",
+      "authors": "Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu et al.",
+      "primary_category": "cs.RO",
       "categories": [
-        "stat.ML",
-        "cs.LG",
-        "math.PR",
-        "math.ST"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When sc…"
-    },
-    {
-      "id": "2612.47147v1",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "http://arxiv.org/abs/2612.47147v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47147v1.pdf",
-      "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang et al.",
-      "primary_category": "cs.AI",
-      "categories": [
+        "cs.RO",
         "cs.AI",
         "cs.CV"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusi…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spat…"
     },
     {
-      "id": "2612.47137v1",
-      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-      "url": "http://arxiv.org/abs/2612.47137v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47137v1.pdf",
-      "authors": "Yohannis Kifle Telila, Dumindu Tissera, Katarina Grolinger",
-      "primary_category": "cs.LG",
+      "id": "2612.49156v1",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "url": "http://arxiv.org/abs/2612.49156v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49156v1.pdf",
+      "authors": "Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun et al.",
+      "primary_category": "q-bio.NC",
       "categories": [
+        "q-bio.NC",
         "cs.LG"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subje…"
     },
     {
-      "id": "2612.47136v1",
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
-      "url": "http://arxiv.org/abs/2612.47136v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47136v1.pdf",
-      "authors": "Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian et al.",
+      "id": "2612.49152v1",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "url": "http://arxiv.org/abs/2612.49152v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49152v1.pdf",
+      "authors": "Chao Zhang, Abe Davis",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand wit…"
+    },
+    {
+      "id": "2612.49149v1",
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "url": "http://arxiv.org/abs/2612.49149v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49149v1.pdf",
+      "authors": "Azeez Abdikarim, Simon Matern, Olaf Hellwich",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
-        "cs.AI",
-        "cs.CL"
+        "cs.LG"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question.…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapte…"
     },
     {
-      "id": "2612.47121v1",
-      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-      "url": "http://arxiv.org/abs/2612.47121v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47121v1.pdf",
-      "authors": "Akshit Srivastava, Pin-Yu Chen",
+      "id": "2612.49148v1",
+      "title": "Steering and certified editing with nearest prototypes",
+      "url": "http://arxiv.org/abs/2612.49148v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49148v1.pdf",
+      "authors": "Akshay Balsubramani",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
         "cs.CL"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety g…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brin…"
     },
     {
-      "id": "2612.47119v1",
-      "title": "Neural networks in contact geometry",
-      "url": "http://arxiv.org/abs/2612.47119v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47119v1.pdf",
-      "authors": "Mark Lowell, Kevin Sackel, Michael G. Sullivan",
-      "primary_category": "stat.ML",
+      "id": "2612.49145v1",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "url": "http://arxiv.org/abs/2612.49145v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49145v1.pdf",
+      "authors": "Zhanxiang Hua, Chengqian Ma",
+      "primary_category": "physics.ao-ph",
       "categories": [
-        "stat.ML",
+        "physics.ao-ph",
+        "cs.LG"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of…"
+    },
+    {
+      "id": "2612.49141v1",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "url": "http://arxiv.org/abs/2612.49141v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49141v1.pdf",
+      "authors": "Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.NI",
+        "eess.IV"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian…"
+    },
+    {
+      "id": "2612.49132v1",
+      "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
+      "url": "http://arxiv.org/abs/2612.49132v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49132v1.pdf",
+      "authors": "Aditi Patodiya",
+      "primary_category": "cs.SE",
+      "categories": [
+        "cs.SE"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence. When they report cost, it is usually a total bill, not the price of an acc…"
+    },
+    {
+      "id": "2612.49125v1",
+      "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+      "url": "http://arxiv.org/abs/2612.49125v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49125v1.pdf",
+      "authors": "Renwei Deng, Yang He, Linyi Li",
+      "primary_category": "cs.LG",
+      "categories": [
         "cs.LG",
-        "math.SG"
+        "cs.LO",
+        "cs.SE"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixe…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-b…"
     },
     {
-      "id": "2612.47113v1",
-      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-      "url": "http://arxiv.org/abs/2612.47113v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47113v1.pdf",
-      "authors": "Hamid Saeedi, Ali Nouruzi",
-      "primary_category": "cs.DC",
+      "id": "2612.49124v1",
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "url": "http://arxiv.org/abs/2612.49124v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49124v1.pdf",
+      "authors": "M. Amin Rahimian, Marios Papachristou, Yuxin Liu",
+      "primary_category": "math.ST",
       "categories": [
-        "cs.DC",
+        "math.ST",
         "cs.AI",
-        "eess.SP"
+        "cs.SI",
+        "stat.ME"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed arc…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums boun…"
     },
     {
-      "id": "2612.47111v1",
-      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
-      "url": "http://arxiv.org/abs/2612.47111v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47111v1.pdf",
-      "authors": "Raffaele Marco Carbone, Marco D'Ambra",
-      "primary_category": "math.HO",
+      "id": "2612.49123v1",
+      "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+      "url": "http://arxiv.org/abs/2612.49123v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49123v1.pdf",
+      "authors": "Alexander A. Sherstov, Andrey A. Storozhenko",
+      "primary_category": "cs.CC",
       "categories": [
-        "math.HO",
-        "cs.AI",
-        "cs.CY"
+        "cs.CC",
+        "cs.CR",
+        "cs.LG"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transi…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu,…"
     },
     {
-      "id": "2612.47105v1",
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "url": "http://arxiv.org/abs/2612.47105v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47105v1.pdf",
-      "authors": "Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang et al.",
+      "id": "2612.49119v1",
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "url": "http://arxiv.org/abs/2612.49119v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49119v1.pdf",
+      "authors": "Zongyao Yi, Joachim Hertzberg, Martin Atzmueller",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as…"
+    },
+    {
+      "id": "2612.49114v1",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.49114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49114v1.pdf",
+      "authors": "Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinfo…"
+    },
+    {
+      "id": "2612.49111v1",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "url": "http://arxiv.org/abs/2612.49111v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49111v1.pdf",
+      "authors": "Tongyao Zhu, Wai Hong Teh, Timothy Baldwin, Min-Yen Kan",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (…"
+    },
+    {
+      "id": "2612.49109v1",
+      "title": "Learning When to Forget at Long Contexts",
+      "url": "http://arxiv.org/abs/2612.49109v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49109v1.pdf",
+      "authors": "Jatin Prakash, Aviv Bick, Luke McDermott, Rajesh Ranganath et al.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the mod…"
+    },
+    {
+      "id": "2612.49105v1",
+      "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+      "url": "http://arxiv.org/abs/2612.49105v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49105v1.pdf",
+      "authors": "Kehan Liu, Zhaoyun Chen, Jingxi Wu, Xinqi Chen et al.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under unifor…"
+    },
+    {
+      "id": "2612.49103v1",
+      "title": "Multiscale Label Manifolds for Label Distribution Learning",
+      "url": "http://arxiv.org/abs/2612.49103v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49103v1.pdf",
+      "authors": "Chuyi Dai, Suping Xu, Minglei Yuan, Ding Liu",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Label correlations are widely exploited in label distribution learning (LDL), yet the relationship between two labels can shift or even invert between broad sample groups and finer subgroups. Standard label manifolds fitted to raw label distributions cannot separate these patter…"
+    },
+    {
+      "id": "2612.49102v1",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "url": "http://arxiv.org/abs/2612.49102v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49102v1.pdf",
+      "authors": "Weibo Li, Xiyang Hu",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain uncle…"
+    },
+    {
+      "id": "2612.49090v1",
+      "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+      "url": "http://arxiv.org/abs/2612.49090v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49090v1.pdf",
+      "authors": "Zhen Yang",
       "primary_category": "cs.CL",
       "categories": [
         "cs.CL",
-        "cs.AI",
-        "cs.LG"
+        "cs.DL"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilize…"
-    },
-    {
-      "id": "2612.47103v1",
-      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
-      "url": "http://arxiv.org/abs/2612.47103v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47103v1.pdf",
-      "authors": "Yu Geng, Li Liu, William K. Cheung",
-      "primary_category": "cs.CL",
-      "categories": [
-        "cs.CL"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide mod…"
-    },
-    {
-      "id": "2612.47086v1",
-      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-      "url": "http://arxiv.org/abs/2612.47086v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47086v1.pdf",
-      "authors": "Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine re…"
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "summary": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we pla…"
     }
   ]
 }
