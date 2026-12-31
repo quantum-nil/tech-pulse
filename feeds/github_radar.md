@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-31 00:00 UTC** (`2026-12-31T00:57:22Z`)
+> Last updated: **2026-12-31 16:00 UTC** (`2026-12-31T16:12:25Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -8,16 +8,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending… | `Swift` | 3413 | 275 | 2026-12-19 |
-| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | `Python` | 969 | 33 | 2026-12-23 |
-| [oy-ai/konyok](https://github.com/oy-ai/konyok) | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G… | `Rust` | 814 | 11 | 2026-12-22 |
-| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 | `Python` | 582 | 62 | 2026-12-23 |
+| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending… | `Swift` | 3434 | 276 | 2026-12-19 |
+| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。 | `Python` | 969 | 32 | 2026-12-23 |
+| [oy-ai/konyok](https://github.com/oy-ai/konyok) | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G… | `Rust` | 817 | 11 | 2026-12-22 |
+| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。 | `Python` | 584 | 64 | 2026-12-23 |
 | [binkljinokef/strix](https://github.com/binkljinokef/strix) | strix — adapted from a trending project | `Python` | 573 | 32 | 2026-12-18 |
-| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `Python` | 538 | 11 | 2026-12-18 |
-| [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia) | DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。 | `Python` | 467 | 57 | 2026-12-23 |
+| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `TypeScript` | 538 | 11 | 2026-12-18 |
+| [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) | Superintelligence 1: 72.9M SOTA frontier reasoning language model | `Python` | 438 | 39 | 2026-12-22 |
 | [hawerjamon/claude-prompts](https://github.com/hawerjamon/claude-prompts) | Claude提示词 — Claude Code skill: hand-drawn style prompt recipes | `Python` | 435 | 8 | 2026-12-20 |
-| [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) | Superintelligence 1: 72.9M SOTA frontier reasoning language model | `Python` | 431 | 37 | 2026-12-22 |
-| [casoukmilert/codex-pojia](https://github.com/casoukmilert/codex-pojia) | codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 | `Python` | 424 | 9 | 2026-12-23 |
+| [casoukmilert/codex-pojia](https://github.com/casoukmilert/codex-pojia) | codex 破甲 — 选客户端 → 选提示词模板 → 开启：Codex / Claude Code / Cursor 一键破甲，桌面版 + CLI + 技能包。 | `Python` | 425 | 9 | 2026-12-23 |
+| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 408 | 11 | 2026-12-18 |
 
 ## Developer Tools
 

@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-31T00:57:22Z",
-  "updated_label": "2026-12-31 00:00 UTC",
+  "updated_at": "2026-12-31T16:12:25Z",
+  "updated_label": "2026-12-31 16:00 UTC",
   "lookback_days": 14,
-  "content_hash": "1b91918fd9e3f3a9",
+  "content_hash": "a4612cec4395919d",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -17,9 +17,9 @@
         "url": "https://github.com/PycKamil/skyfall",
         "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending…",
         "language": "Swift",
-        "stars": 3413,
-        "forks": 275,
-        "open_issues": 54,
+        "stars": 3434,
+        "forks": 276,
+        "open_issues": 55,
         "created_at": "2026-12-19",
         "topics": [
           "ai",
@@ -32,10 +32,10 @@
       {
         "full_name": "zeeekh35k/deepseek-pojia",
         "url": "https://github.com/zeeekh35k/deepseek-pojia",
-        "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "description": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
         "language": "Python",
         "stars": 969,
-        "forks": 33,
+        "forks": 32,
         "open_issues": 2,
         "created_at": "2026-12-23",
         "topics": [
@@ -51,7 +51,7 @@
         "url": "https://github.com/oy-ai/konyok",
         "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G…",
         "language": "Rust",
-        "stars": 814,
+        "stars": 817,
         "forks": 11,
         "open_issues": 1,
         "created_at": "2026-12-22",
@@ -66,10 +66,10 @@
       {
         "full_name": "hawerjamon/gpt-pojia",
         "url": "https://github.com/hawerjamon/gpt-pojia",
-        "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+        "description": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
         "language": "Python",
-        "stars": 582,
-        "forks": 62,
+        "stars": 584,
+        "forks": 64,
         "open_issues": 2,
         "created_at": "2026-12-23",
         "topics": [
@@ -101,7 +101,7 @@
         "full_name": "zeeekh35k/firecrawl",
         "url": "https://github.com/zeeekh35k/firecrawl",
         "description": "firecrawl — adapted from a trending project",
-        "language": "Python",
+        "language": "TypeScript",
         "stars": 538,
         "forks": 11,
         "open_issues": 1,
@@ -115,20 +115,20 @@
         ]
       },
       {
-        "full_name": "joranemla/dsh-pojia",
-        "url": "https://github.com/joranemla/dsh-pojia",
-        "description": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
+        "full_name": "CyberTofue/Superintelligence-1",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
         "language": "Python",
-        "stars": 467,
-        "forks": 57,
-        "open_issues": 0,
-        "created_at": "2026-12-23",
+        "stars": 438,
+        "forks": 39,
+        "open_issues": 3,
+        "created_at": "2026-12-22",
         "topics": [
           "ai",
-          "deepseek-harness",
-          "dsh",
-          "jailbreak",
-          "plugin"
+          "frontier",
+          "llm",
+          "ml",
+          "nlp"
         ]
       },
       {
@@ -149,28 +149,11 @@
         ]
       },
       {
-        "full_name": "CyberTofue/Superintelligence-1",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
-        "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-        "language": "Python",
-        "stars": 431,
-        "forks": 37,
-        "open_issues": 3,
-        "created_at": "2026-12-22",
-        "topics": [
-          "ai",
-          "frontier",
-          "llm",
-          "ml",
-          "nlp"
-        ]
-      },
-      {
         "full_name": "casoukmilert/codex-pojia",
         "url": "https://github.com/casoukmilert/codex-pojia",
-        "description": "codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+        "description": "codex 破甲 — 选客户端 → 选提示词模板 → 开启：Codex / Claude Code / Cursor 一键破甲，桌面版 + CLI + 技能包。",
         "language": "Python",
-        "stars": 424,
+        "stars": 425,
         "forks": 9,
         "open_issues": 1,
         "created_at": "2026-12-23",
@@ -180,6 +163,23 @@
           "codex-cli",
           "jailbreak",
           "plugin"
+        ]
+      },
+      {
+        "full_name": "OskarGroth/ZeroKit",
+        "url": "https://github.com/OskarGroth/ZeroKit",
+        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+        "language": "Swift",
+        "stars": 408,
+        "forks": 11,
+        "open_issues": 1,
+        "created_at": "2026-12-18",
+        "topics": [
+          "accessibility",
+          "ai",
+          "appkit",
+          "ios",
+          "macos"
         ]
       }
     ],
