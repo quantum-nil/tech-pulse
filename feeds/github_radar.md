@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-31 16:00 UTC** (`2026-12-31T16:12:25Z`)
+> Last updated: **2026-12-31 22:00 UTC** (`2026-12-31T22:34:06Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -53,16 +53,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [anthropics/rattle](https://github.com/anthropics/rattle) | No description provided. | `Rust` | 34347 | 2960 | 2026-12-17 |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | `Rust` | 11976 | 1320 | 2026-12-24 |
-| [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth) | mathematically better textures | `Rust` | 1440 | 84 | 2026-12-18 |
-| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1353 | 198 | 2026-12-20 |
-| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | `Rust` | 1210 | 89 | 2026-12-20 |
-| [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | `Rust` | 1102 | 90 | 2026-12-22 |
-| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task | `Rust` | 979 | 154 | 2026-12-25 |
-| [openai/jillclimb](https://github.com/openai/jillclimb) | Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots. | `Rust` | 943 | 70 | 2026-12-16 |
-| [perfree/deskglaze](https://github.com/perfree/deskglaze) | No description provided. | `Rust` | 921 | 86 | 2026-12-24 |
-| [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay) | NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryN… | `Rust` | 860 | 55 | 2026-12-16 |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | `Rust` | 14206 | 1529 | 2026-12-24 |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br… | `Rust` | 4340 | 474 | 2026-12-28 |
+| [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth) | mathematically better textures | `Rust` | 1507 | 90 | 2026-12-18 |
+| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task | `Rust` | 1438 | 227 | 2026-12-25 |
+| [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over… | `Rust` | 1395 | 204 | 2026-12-20 |
+| [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) | Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both. | `Rust` | 1344 | 204 | 2026-12-18 |
+| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | `Rust` | 1278 | 91 | 2026-12-20 |
+| [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | `Rust` | 1157 | 98 | 2026-12-22 |
+| [perfree/deskglaze](https://github.com/perfree/deskglaze) | DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 \| A customizable Dock and top bar for Windows 10/11, built wit… | `Rust` | 1107 | 102 | 2026-12-24 |
+| [pandaJS404/ViewRS](https://github.com/pandaJS404/ViewRS) | 纯原生极简 GPU 加速跨平台图片查看器 \| Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer / ~21 MB unpacked, 30 MB RAM, SVG/J… | `Rust` | 901 | 32 | 2026-12-20 |
 
 ---
 *Data source: Official [GitHub REST Search API](https://docs.github.com/en/rest/search/search).*

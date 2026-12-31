@@ -1,14 +1,14 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-31T16:12:25Z",
-  "updated_label": "2026-12-31 16:00 UTC",
+  "updated_at": "2026-12-31T22:34:06Z",
+  "updated_label": "2026-12-31 22:00 UTC",
   "lookback_days": 14,
-  "content_hash": "a4612cec4395919d",
+  "content_hash": "2683f4eff5ef34a1",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
-    "top_repo": "anthropics/rattle",
-    "top_repo_stars": 34347
+    "top_repo": "fursonek/smooth",
+    "top_repo_stars": 14206
   },
   "categories": {
     "AI & ML": [
@@ -529,46 +529,69 @@
     ],
     "Systems & Cloud": [
       {
-        "full_name": "anthropics/rattle",
-        "url": "https://github.com/anthropics/rattle",
-        "description": "No description provided.",
-        "language": "Rust",
-        "stars": 34347,
-        "forks": 2960,
-        "open_issues": 745,
-        "created_at": "2026-12-17",
-        "topics": []
-      },
-      {
         "full_name": "fursonek/smooth",
         "url": "https://github.com/fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "language": "Rust",
-        "stars": 11976,
-        "forks": 1320,
-        "open_issues": 508,
+        "stars": 14206,
+        "forks": 1529,
+        "open_issues": 1023,
         "created_at": "2026-12-24",
         "topics": []
+      },
+      {
+        "full_name": "zhinea/tinydroid",
+        "url": "https://github.com/zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br…",
+        "language": "Rust",
+        "stars": 4340,
+        "forks": 474,
+        "open_issues": 99,
+        "created_at": "2026-12-28",
+        "topics": [
+          "adb",
+          "android",
+          "android-emulator",
+          "arm64",
+          "emulator"
+        ]
       },
       {
         "full_name": "xirtus/Mapsynth",
         "url": "https://github.com/xirtus/Mapsynth",
         "description": "mathematically better textures",
         "language": "Rust",
-        "stars": 1440,
-        "forks": 84,
-        "open_issues": 2,
+        "stars": 1507,
+        "forks": 90,
+        "open_issues": 1,
         "created_at": "2026-12-18",
         "topics": []
+      },
+      {
+        "full_name": "AliSharjeell/BUADive",
+        "url": "https://github.com/AliSharjeell/BUADive",
+        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "language": "Rust",
+        "stars": 1438,
+        "forks": 227,
+        "open_issues": 31,
+        "created_at": "2026-12-25",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "computer-vision",
+          "desktop-automation",
+          "local-first"
+        ]
       },
       {
         "full_name": "qybaihe/skyphone",
         "url": "https://github.com/qybaihe/skyphone",
         "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over…",
         "language": "Rust",
-        "stars": 1353,
-        "forks": 198,
-        "open_issues": 6,
+        "stars": 1395,
+        "forks": 204,
+        "open_issues": 7,
         "created_at": "2026-12-20",
         "topics": [
           "adb",
@@ -579,13 +602,30 @@
         ]
       },
       {
+        "full_name": "nassim-arifette/mobile-runner",
+        "url": "https://github.com/nassim-arifette/mobile-runner",
+        "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+        "language": "Rust",
+        "stars": 1344,
+        "forks": 204,
+        "open_issues": 3,
+        "created_at": "2026-12-18",
+        "topics": [
+          "adb",
+          "ai-agents",
+          "android-emulator",
+          "appium",
+          "cross-platform"
+        ]
+      },
+      {
         "full_name": "Sujalx77/Rustyrar",
         "url": "https://github.com/Sujalx77/Rustyrar",
         "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
         "language": "Rust",
-        "stars": 1210,
-        "forks": 89,
-        "open_issues": 1,
+        "stars": 1278,
+        "forks": 91,
+        "open_issues": 2,
         "created_at": "2026-12-20",
         "topics": [
           "7zip",
@@ -600,9 +640,9 @@
         "url": "https://github.com/erfanzar/inferrax",
         "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
         "language": "Rust",
-        "stars": 1102,
-        "forks": 90,
-        "open_issues": 31,
+        "stars": 1157,
+        "forks": 98,
+        "open_issues": 36,
         "created_at": "2026-12-22",
         "topics": [
           "anthropic-api",
@@ -613,59 +653,37 @@
         ]
       },
       {
-        "full_name": "AliSharjeell/BUADive",
-        "url": "https://github.com/AliSharjeell/BUADive",
-        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "full_name": "perfree/deskglaze",
+        "url": "https://github.com/perfree/deskglaze",
+        "description": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built wit…",
         "language": "Rust",
-        "stars": 979,
-        "forks": 154,
-        "open_issues": 15,
-        "created_at": "2026-12-25",
+        "stars": 1107,
+        "forks": 102,
+        "open_issues": 12,
+        "created_at": "2026-12-24",
         "topics": [
-          "ai-agent",
-          "computer-use",
-          "computer-vision",
-          "desktop-automation",
-          "local-first"
+          "app-launcher",
+          "desktop-customization",
+          "desktop-widgets",
+          "dock",
+          "dynamic-island"
         ]
       },
       {
-        "full_name": "openai/jillclimb",
-        "url": "https://github.com/openai/jillclimb",
-        "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+        "full_name": "pandaJS404/ViewRS",
+        "url": "https://github.com/pandaJS404/ViewRS",
+        "description": "纯原生极简 GPU 加速跨平台图片查看器 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer / ~21 MB unpacked, 30 MB RAM, SVG/J…",
         "language": "Rust",
-        "stars": 943,
-        "forks": 70,
-        "open_issues": 21,
-        "created_at": "2026-12-16",
-        "topics": []
-      },
-      {
-        "full_name": "perfree/deskglaze",
-        "url": "https://github.com/perfree/deskglaze",
-        "description": "No description provided.",
-        "language": "Rust",
-        "stars": 921,
-        "forks": 86,
-        "open_issues": 19,
-        "created_at": "2026-12-24",
-        "topics": []
-      },
-      {
-        "full_name": "kdrcoding/bmw-headunit-carplay",
-        "url": "https://github.com/kdrcoding/bmw-headunit-carplay",
-        "description": "NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryN…",
-        "language": "Rust",
-        "stars": 860,
-        "forks": 55,
-        "open_issues": 81,
-        "created_at": "2026-12-16",
+        "stars": 901,
+        "forks": 32,
+        "open_issues": 7,
+        "created_at": "2026-12-20",
         "topics": [
-          "android-auto",
-          "apple-carplay",
-          "bmw",
-          "bmw-carplay",
-          "bmw-coding"
+          "ai-metadata",
+          "batch-convert",
+          "cross-platform",
+          "desktop-app",
+          "exif"
         ]
       }
     ]
