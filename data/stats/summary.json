@@ -1,33 +1,34 @@
 {
-  "updated_at": "2026-12-30T19:50:03Z",
-  "updated_label": "2026-12-30 19:00 UTC",
-  "digest_date": "2026-12-30",
-  "digest_hash": "8c923252a3b73740",
-  "days_tracked": 10,
-  "total_snapshots": 69,
+  "updated_at": "2026-12-31T07:04:55Z",
+  "updated_label": "2026-12-31 07:00 UTC",
+  "digest_date": "2026-12-31",
+  "digest_hash": "9a3aca63dcd42765",
+  "days_tracked": 11,
+  "total_snapshots": 72,
   "top_keywords": {
-    "AI": 15,
     "vulnerability": 14,
-    "Rust": 11,
-    "agent": 5,
-    "LLM": 4,
-    "GPU": 2,
-    "inference": 2,
-    "security": 2,
+    "AI": 13,
+    "Rust": 9,
+    "agent": 4,
+    "inference": 4,
+    "LLM": 3,
     "compiler": 1,
+    "diffusion": 1,
+    "GPU": 1,
     "MCP": 1,
-    "WebAssembly": 1
+    "transformer": 1,
+    "TypeScript": 1
   },
   "latest_metrics": {
-    "date": "2026-12-30",
-    "updated_at": "2026-12-30T19:50:03Z",
-    "hn_avg_score": 315.0,
-    "hn_total_comments": 2309,
+    "date": "2026-12-31",
+    "updated_at": "2026-12-31T07:04:55Z",
+    "hn_avg_score": 225.0,
+    "hn_total_comments": 1340,
     "gh_repos_tracked": 40,
     "gh_top_stars": 34347,
     "arxiv_papers": 20,
     "kev_total": 1874,
     "gh_advisories": 15,
-    "top_keyword": "AI"
+    "top_keyword": "vulnerability"
   }
 }
