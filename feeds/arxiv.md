@@ -1,73 +1,73 @@
 # arXiv CS & AI Research Pulse
 
-> Last updated: **2026-12-31 16:00 UTC** (`2026-12-31T16:12:25Z`)
+> Last updated: **2027-01-01 12:00 UTC** (`2027-01-01T12:27:31Z`)
 
 Tracked categories: `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, `cs.SE` · Showing **20** latest submissions.
 
 | Date | Cat | Paper | Authors |
 |---|---|---|---|
-| 2026-12-30 | `cs.CR` | [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1) ([PDF](https://arxiv.org/pdf/2612.49159v1.pdf)) | Antonio Guimarães, Chunlei Li, Pierrick Méaux |
-| 2026-12-30 | `cs.RO` | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1) ([PDF](https://arxiv.org/pdf/2612.49157v1.pdf)) | Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ru… |
-| 2026-12-30 | `q-bio.NC` | [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1) ([PDF](https://arxiv.org/pdf/2612.49156v1.pdf)) | Mu Nan, Changmin Chen, Chenghan Xie, Yujie S… |
-| 2026-12-30 | `cs.HC` | [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1) ([PDF](https://arxiv.org/pdf/2612.49152v1.pdf)) | Chao Zhang, Abe Davis |
-| 2026-12-30 | `cs.CV` | [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1) ([PDF](https://arxiv.org/pdf/2612.49149v1.pdf)) | Azeez Abdikarim, Simon Matern, Olaf Hellwich |
-| 2026-12-30 | `cs.LG` | [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1) ([PDF](https://arxiv.org/pdf/2612.49148v1.pdf)) | Akshay Balsubramani |
-| 2026-12-30 | `physics.ao-ph` | [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1) ([PDF](https://arxiv.org/pdf/2612.49145v1.pdf)) | Zhanxiang Hua, Chengqian Ma |
-| 2026-12-30 | `cs.AI` | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming ov…](http://arxiv.org/abs/2612.49141v1) ([PDF](https://arxiv.org/pdf/2612.49141v1.pdf)) | Jhojan Asdrubal Orozco Mompotes, Andres Feli… |
-| 2026-12-30 | `cs.SE` | [The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of For…](http://arxiv.org/abs/2612.49132v1) ([PDF](https://arxiv.org/pdf/2612.49132v1.pdf)) | Aditi Patodiya |
-| 2026-12-30 | `cs.LG` | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](http://arxiv.org/abs/2612.49125v1) ([PDF](https://arxiv.org/pdf/2612.49125v1.pdf)) | Renwei Deng, Yang He, Linyi Li |
-| 2026-12-30 | `math.ST` | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](http://arxiv.org/abs/2612.49124v1) ([PDF](https://arxiv.org/pdf/2612.49124v1.pdf)) | M. Amin Rahimian, Marios Papachristou, Yuxin… |
-| 2026-12-30 | `cs.CC` | [An Optimal Memory Lower Bound for Learning Parity with Noise](http://arxiv.org/abs/2612.49123v1) ([PDF](https://arxiv.org/pdf/2612.49123v1.pdf)) | Alexander A. Sherstov, Andrey A. Storozhenko |
-| 2026-12-30 | `cs.RO` | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](http://arxiv.org/abs/2612.49119v1) ([PDF](https://arxiv.org/pdf/2612.49119v1.pdf)) | Zongyao Yi, Joachim Hertzberg, Martin Atzmue… |
-| 2026-12-30 | `cs.RO` | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Lear…](http://arxiv.org/abs/2612.49114v1) ([PDF](https://arxiv.org/pdf/2612.49114v1.pdf)) | Thomas Bi, Carmelo Sferrazza, Raffaello D'An… |
-| 2026-12-30 | `cs.LG` | [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](http://arxiv.org/abs/2612.49111v1) ([PDF](https://arxiv.org/pdf/2612.49111v1.pdf)) | Tongyao Zhu, Wai Hong Teh, Timothy Baldwin,… |
-| 2026-12-30 | `cs.LG` | [Learning When to Forget at Long Contexts](http://arxiv.org/abs/2612.49109v1) ([PDF](https://arxiv.org/pdf/2612.49109v1.pdf)) | Jatin Prakash, Aviv Bick, Luke McDermott, Ra… |
-| 2026-12-30 | `cs.LG` | [When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing](http://arxiv.org/abs/2612.49105v1) ([PDF](https://arxiv.org/pdf/2612.49105v1.pdf)) | Kehan Liu, Zhaoyun Chen, Jingxi Wu, Xinqi Ch… |
-| 2026-12-30 | `cs.LG` | [Multiscale Label Manifolds for Label Distribution Learning](http://arxiv.org/abs/2612.49103v1) ([PDF](https://arxiv.org/pdf/2612.49103v1.pdf)) | Chuyi Dai, Suping Xu, Minglei Yuan, Ding Liu |
-| 2026-12-30 | `cs.AI` | [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](http://arxiv.org/abs/2612.49102v1) ([PDF](https://arxiv.org/pdf/2612.49102v1.pdf)) | Weibo Li, Xiyang Hu |
-| 2026-12-30 | `cs.CL` | [Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](http://arxiv.org/abs/2612.49090v1) ([PDF](https://arxiv.org/pdf/2612.49090v1.pdf)) | Zhen Yang |
+| 2026-12-31 | `cs.AI` | [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1) ([PDF](https://arxiv.org/pdf/2612.51184v1.pdf)) | Samarth Raina, Vidhi Bhutani, Raj Milind Taw… |
+| 2026-12-31 | `stat.ML` | [High-dimensional Bayesian Inversion with Black-box Simulators](http://arxiv.org/abs/2612.51164v1) ([PDF](https://arxiv.org/pdf/2612.51164v1.pdf)) | Dhruv V. Patel, Jonghyun Lee, Matthew W. Far… |
+| 2026-12-31 | `cs.SE` | [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing…](http://arxiv.org/abs/2612.51150v1) ([PDF](https://arxiv.org/pdf/2612.51150v1.pdf)) | Ruiyang Huang, Chenxi Wang, Lei Wei, Fengrui… |
+| 2026-12-31 | `cond-mat.str-el` | [Supervised extrapolation of quantum many-body eigenstates with neural networks](http://arxiv.org/abs/2612.51148v1) ([PDF](https://arxiv.org/pdf/2612.51148v1.pdf)) | Shouvik Sur, Sayan Mitra, Chandan Setty |
+| 2026-12-31 | `quant-ph` | [A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes](http://arxiv.org/abs/2612.51143v1) ([PDF](https://arxiv.org/pdf/2612.51143v1.pdf)) | Daniel Alabi, Lav R. Varshney |
+| 2026-12-31 | `cs.LG` | [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](http://arxiv.org/abs/2612.51130v1) ([PDF](https://arxiv.org/pdf/2612.51130v1.pdf)) | Oliver Zahn |
+| 2026-12-31 | `cs.CV` | [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1) ([PDF](https://arxiv.org/pdf/2612.51122v1.pdf)) | Ciem Cornelissen, Sam Leroux, Pieter Simoens |
+| 2026-12-31 | `cs.CL` | [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph R…](http://arxiv.org/abs/2612.51117v1) ([PDF](https://arxiv.org/pdf/2612.51117v1.pdf)) | Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate… |
+| 2026-12-31 | `cs.LG` | [Modeling Longitudinal Patient States with an EHR World Model](http://arxiv.org/abs/2612.51114v1) ([PDF](https://arxiv.org/pdf/2612.51114v1.pdf)) | Zikun Wan, Pengcheng Qiu, Jiaen You, Hanyong… |
+| 2026-12-31 | `cs.LG` | [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Wit…](http://arxiv.org/abs/2612.51113v1) ([PDF](https://arxiv.org/pdf/2612.51113v1.pdf)) | Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin… |
+| 2026-12-31 | `cs.LG` | [Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Sh…](http://arxiv.org/abs/2612.51103v1) ([PDF](https://arxiv.org/pdf/2612.51103v1.pdf)) | Oliver Zahn |
+| 2026-12-31 | `cs.CL` | [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable…](http://arxiv.org/abs/2612.51096v1) ([PDF](https://arxiv.org/pdf/2612.51096v1.pdf)) | Shivesh Rane |
+| 2026-12-31 | `cs.RO` | [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](http://arxiv.org/abs/2612.51095v1) ([PDF](https://arxiv.org/pdf/2612.51095v1.pdf)) | Qingxiang Zhu, Junjie Lu, Chuheng Zhang, Yao… |
+| 2026-12-31 | `cs.AI` | [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](http://arxiv.org/abs/2612.51092v1) ([PDF](https://arxiv.org/pdf/2612.51092v1.pdf)) | Haozheng Du, Emily Lu, Hangfeng He |
+| 2026-12-31 | `cs.LG` | [Understanding the Principles and Techniques of Efficient LLM Inference](http://arxiv.org/abs/2612.51084v1) ([PDF](https://arxiv.org/pdf/2612.51084v1.pdf)) | Zhenyu Wang, Shahriar Nirjon |
+| 2026-12-31 | `cs.CL` | [When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchroniz…](http://arxiv.org/abs/2612.51079v1) ([PDF](https://arxiv.org/pdf/2612.51079v1.pdf)) | Y. Santhosh Ashish, Ireddi Rakshitha, Yashwa… |
+| 2026-12-31 | `cs.CL` | [PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments](http://arxiv.org/abs/2612.51073v1) ([PDF](https://arxiv.org/pdf/2612.51073v1.pdf)) | Zheng Jiang, Fang Niu, Deyao Hong, Yong Yan… |
+| 2026-12-31 | `cs.AI` | [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](http://arxiv.org/abs/2612.51072v1) ([PDF](https://arxiv.org/pdf/2612.51072v1.pdf)) | Achira Lin, Chao Zhang |
+| 2026-12-31 | `cs.AI` | [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](http://arxiv.org/abs/2612.51061v1) ([PDF](https://arxiv.org/pdf/2612.51061v1.pdf)) | Lunjun Zhang, Jimmy Ba |
+| 2026-12-31 | `cs.LG` | [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](http://arxiv.org/abs/2612.51060v1) ([PDF](https://arxiv.org/pdf/2612.51060v1.pdf)) | Eyüpcan Çelik, Mehmet Kemal Güllü |
 
 ## Highlights & Abstracts
 
-### [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1)
-*`cs.CR` · 2026-12-30 · Antonio Guimarães, Chunlei Li, Pierrick Méaux*
+### [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)
+*`cs.AI` · 2026-12-31 · Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg et al.*
 
-> Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering…
+> Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effec…
 
-### [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)
-*`cs.RO` · 2026-12-30 · Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu et al.*
+### [High-dimensional Bayesian Inversion with Black-box Simulators](http://arxiv.org/abs/2612.51164v1)
+*`stat.ML` · 2026-12-31 · Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing, Peter K. Kitanidis et al.*
 
-> Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spat…
+> Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-…
 
-### [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)
-*`q-bio.NC` · 2026-12-30 · Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun et al.*
+### [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](http://arxiv.org/abs/2612.51150v1)
+*`cs.SE` · 2026-12-31 · Ruiyang Huang, Chenxi Wang, Lei Wei, Fengrui Liu et al.*
 
-> Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subje…
+> With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate int…
 
-### [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)
-*`cs.HC` · 2026-12-30 · Chao Zhang, Abe Davis*
+### [Supervised extrapolation of quantum many-body eigenstates with neural networks](http://arxiv.org/abs/2612.51148v1)
+*`cond-mat.str-el` · 2026-12-31 · Shouvik Sur, Sayan Mitra, Chandan Setty*
 
-> AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand wit…
+> Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum stat…
 
-### [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1)
-*`cs.CV` · 2026-12-30 · Azeez Abdikarim, Simon Matern, Olaf Hellwich*
+### [A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes](http://arxiv.org/abs/2612.51143v1)
+*`quant-ph` · 2026-12-31 · Daniel Alabi, Lav R. Varshney*
 
-> We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapte…
+> We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces. For normalized projectors of pure distance-two quantum maximum distance separable (MDS)…
 
-### [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1)
-*`cs.LG` · 2026-12-30 · Akshay Balsubramani*
+### [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](http://arxiv.org/abs/2612.51130v1)
+*`cs.LG` · 2026-12-31 · Oliver Zahn*
 
-> Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brin…
+> Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapien…
 
-### [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1)
-*`physics.ao-ph` · 2026-12-30 · Zhanxiang Hua, Chengqian Ma*
+### [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1)
+*`cs.CV` · 2026-12-31 · Ciem Cornelissen, Sam Leroux, Pieter Simoens*
 
-> A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of…
+> World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names t…
 
-### [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](http://arxiv.org/abs/2612.49141v1)
-*`cs.AI` · 2026-12-30 · Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga*
+### [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](http://arxiv.org/abs/2612.51117v1)
+*`cs.CL` · 2026-12-31 · Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li et al.*
 
-> Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian…
+> State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs betwee…
 
 ---
 *Data source: [arXiv Export API](https://info.arxiv.org/help/api/index.html).*
