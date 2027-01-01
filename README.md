@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2027-01-01 07:00 UTC` · **Days Tracked:** `12` · **Total Snapshots:** `80`
+> **Last Refreshed:** `2027-01-01 20:00 UTC` · **Days Tracked:** `12` · **Total Snapshots:** `83`
 
 ## Live Trend Dashboard
 
@@ -17,9 +17,9 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2027-01-01 03:00 UTC` | Avg score `242.1` · `2106` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-31 22:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
-| [arXiv Research](feeds/arxiv.md) | `2026-12-31 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2027-01-01 12:00 UTC` | Avg score `275.4` · `1505` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2027-01-01 12:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [arXiv Research](feeds/arxiv.md) | `2027-01-01 12:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-31 22:00 UTC` | `1883` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
 **Recent Daily Digests:** [2027-01-01](digests/2027-01-01.md) · [2026-12-31](digests/2026-12-31.md) · [2026-12-30](digests/2026-12-30.md) · [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md)
@@ -28,26 +28,26 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) — **53 pts**, 17 comments ([HN](https://news.ycombinator.com/item?id=51141937))
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) — **657 pts**, 161 comments ([HN](https://news.ycombinator.com/item?id=51136885))
-- [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses) — **36 pts**, 3 comments ([HN](https://news.ycombinator.com/item?id=51141956))
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — **718 pts**, 545 comments ([HN](https://news.ycombinator.com/item?id=51134890))
-- [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf) — **61 pts**, 22 comments ([HN](https://news.ycombinator.com/item?id=51140829))
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) — **498 pts**, 128 comments ([HN](https://news.ycombinator.com/item?id=51143884))
+- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) — **660 pts**, 132 comments ([HN](https://news.ycombinator.com/item?id=51137492))
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) — **243 pts**, 73 comments ([HN](https://news.ycombinator.com/item?id=51143406))
+- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) — **102 pts**, 30 comments ([HN](https://news.ycombinator.com/item?id=51144190))
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) — **898 pts**, 225 comments ([HN](https://news.ycombinator.com/item?id=51136885))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3434★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
-- **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
+- **Security & Privacy:** [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) (642★, `Rust`) — For developers using AI coding agents, Cursor Rules is the rules file collection that enc…
 - **Systems & Cloud:** [fursonek/smooth](https://github.com/fursonek/smooth) (14206★, `Rust`) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
 ### Latest arXiv Preprints
 
-- `cs.CR` [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1) ([PDF](https://arxiv.org/pdf/2612.49159v1.pdf)) — 2026-12-30
-- `cs.RO` [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1) ([PDF](https://arxiv.org/pdf/2612.49157v1.pdf)) — 2026-12-30
-- `q-bio.NC` [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1) ([PDF](https://arxiv.org/pdf/2612.49156v1.pdf)) — 2026-12-30
-- `cs.HC` [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1) ([PDF](https://arxiv.org/pdf/2612.49152v1.pdf)) — 2026-12-30
-- `cs.CV` [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1) ([PDF](https://arxiv.org/pdf/2612.49149v1.pdf)) — 2026-12-30
+- `cs.AI` [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1) ([PDF](https://arxiv.org/pdf/2612.51184v1.pdf)) — 2026-12-31
+- `stat.ML` [High-dimensional Bayesian Inversion with Black-box Simulators](http://arxiv.org/abs/2612.51164v1) ([PDF](https://arxiv.org/pdf/2612.51164v1.pdf)) — 2026-12-31
+- `cs.SE` [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing…](http://arxiv.org/abs/2612.51150v1) ([PDF](https://arxiv.org/pdf/2612.51150v1.pdf)) — 2026-12-31
+- `cond-mat.str-el` [Supervised extrapolation of quantum many-body eigenstates with neural networks](http://arxiv.org/abs/2612.51148v1) ([PDF](https://arxiv.org/pdf/2612.51148v1.pdf)) — 2026-12-31
+- `quant-ph` [A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes](http://arxiv.org/abs/2612.51143v1) ([PDF](https://arxiv.org/pdf/2612.51143v1.pdf)) — 2026-12-31
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
