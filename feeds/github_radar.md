@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2026-12-31 22:00 UTC** (`2026-12-31T22:34:06Z`)
+> Last updated: **2027-01-01 12:00 UTC** (`2027-01-01T12:27:31Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -38,16 +38,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [antonaraujo28/gap](https://github.com/antonaraujo28/gap) | For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and w… | `Rust` | 514 | 0 | 2026-12-13 |
-| [craftkernelsouth/hopper-disassembler](https://github.com/craftkernelsouth/hopper-disassembler) | Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and sec… | `Rust` | 511 | 1 | 2026-12-13 |
-| [Eugenehenderson751/radare2](https://github.com/Eugenehenderson751/radare2) | For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across man… | `Rust` | 511 | 0 | 2026-12-13 |
-| [Hidayat-claudia/teleport](https://github.com/Hidayat-claudia/teleport) | Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg… | `Rust` | 509 | 0 | 2026-12-13 |
-| [commitweb63/rizin-cutter](https://github.com/commitweb63/rizin-cutter) | Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux. | `Rust` | 508 | 0 | 2026-12-13 |
-| [franciscoonline6/hashicorp-vault](https://github.com/franciscoonline6/hashicorp-vault) | HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging.… | `Rust` | 507 | 0 | 2026-12-13 |
-| [chli04/capstone](https://github.com/chli04/capstone) | Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file. | `Rust` | 507 | 0 | 2026-12-13 |
-| [Hillblackide95/the-pixel-farm-pftrack](https://github.com/Hillblackide95/the-pixel-farm-pftrack) | Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack. | `Rust` | 507 | 0 | 2026-12-13 |
-| [bearhawk2006/mikrotik-winbox](https://github.com/bearhawk2006/mikrotik-winbox) | Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox. | `Rust` | 506 | 0 | 2026-12-13 |
-| [cache-cli-api/mitmproxy](https://github.com/cache-cli-api/mitmproxy) | Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response r… | `Rust` | 506 | 0 | 2026-12-13 |
+| [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) | For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consi… | `Rust` | 642 | 0 | 2026-12-22 |
+| [Forgta/guidance-ai](https://github.com/Forgta/guidance-ai) | For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them… | `Rust` | 633 | 0 | 2026-12-22 |
+| [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) | Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-… | `Rust` | 267 | 23 | 2026-12-21 |
+| [EynaExp/reva](https://github.com/EynaExp/reva) | REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain. | `JavaScript` | 241 | 40 | 2026-12-24 |
+| [putraxu/comodo-antivirus-free](https://github.com/putraxu/comodo-antivirus-free) | Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free. | `Rust` | 221 | 0 | 2026-12-27 |
+| [ikennaj0shi/kaspersky-antivirus-free-cloud](https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud) | Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time. | `Rust` | 219 | 0 | 2026-12-27 |
+| [redidedebug/keeper-security-family](https://github.com/redidedebug/keeper-security-family) | Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage… | `Rust` | 209 | 0 | 2026-12-27 |
+| [hemantpowell66/1password-individual-8](https://github.com/hemantpowell66/1password-individual-8) | 1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small… | `Rust` | 208 | 0 | 2026-12-27 |
+| [app-hub-studio/lastpass-premium](https://github.com/app-hub-studio/lastpass-premium) | Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium. | `Rust` | 208 | 0 | 2026-12-27 |
+| [tatianat40/iobit-malware-fighter-pro-11](https://github.com/tatianat40/iobit-malware-fighter-pro-11) | IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ran… | `Rust` | 207 | 0 | 2026-12-27 |
 
 ## Systems & Cloud
 

@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2026-12-31T22:34:06Z",
-  "updated_label": "2026-12-31 22:00 UTC",
+  "updated_at": "2027-01-01T12:27:31Z",
+  "updated_label": "2027-01-01 12:00 UTC",
   "lookback_days": 14,
-  "content_hash": "2683f4eff5ef34a1",
+  "content_hash": "d9b8a3ea4e973c01",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -357,173 +357,173 @@
     ],
     "Security & Privacy": [
       {
-        "full_name": "antonaraujo28/gap",
-        "url": "https://github.com/antonaraujo28/gap",
-        "description": "For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and w…",
+        "full_name": "Moreiramarilyn/cursor-rules",
+        "url": "https://github.com/Moreiramarilyn/cursor-rules",
+        "description": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consi…",
         "language": "Rust",
-        "stars": 514,
+        "stars": 642,
         "forks": 0,
         "open_issues": 0,
-        "created_at": "2026-12-13",
+        "created_at": "2026-12-22",
         "topics": [
-          "air-gap",
-          "air-gapped",
-          "android",
-          "gap",
-          "gap-analysis"
+          "agent",
+          "beginner-cursor-rules",
+          "cursor",
+          "cursor-chinese-tutorial",
+          "cursor-pro"
         ]
       },
       {
-        "full_name": "craftkernelsouth/hopper-disassembler",
-        "url": "https://github.com/craftkernelsouth/hopper-disassembler",
-        "description": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and sec…",
+        "full_name": "Forgta/guidance-ai",
+        "url": "https://github.com/Forgta/guidance-ai",
+        "description": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them…",
         "language": "Rust",
-        "stars": 511,
-        "forks": 1,
+        "stars": 633,
+        "forks": 0,
         "open_issues": 0,
-        "created_at": "2026-12-13",
+        "created_at": "2026-12-22",
         "topics": [
-          "beginner-hopper-disassembler",
-          "disassembler",
-          "hopper",
-          "hopper-disassembler",
-          "hopper-disassembler-basics"
+          "agent-skills",
+          "copilot",
+          "fintech",
+          "gemini-cli",
+          "guidance"
         ]
       },
       {
-        "full_name": "Eugenehenderson751/radare2",
-        "url": "https://github.com/Eugenehenderson751/radare2",
-        "description": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across man…",
+        "full_name": "abdelrahmanwesamgad/agentaudit",
+        "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+        "description": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-…",
         "language": "Rust",
-        "stars": 511,
-        "forks": 0,
+        "stars": 267,
+        "forks": 23,
         "open_issues": 0,
-        "created_at": "2026-12-13",
+        "created_at": "2026-12-21",
         "topics": [
-          "android-security",
-          "ios",
-          "radare",
-          "radare2",
-          "radare2-demo"
+          "ai-agents",
+          "claude-code",
+          "cli",
+          "malware-detection",
+          "mcp"
         ]
       },
       {
-        "full_name": "Hidayat-claudia/teleport",
-        "url": "https://github.com/Hidayat-claudia/teleport",
-        "description": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logg…",
-        "language": "Rust",
-        "stars": 509,
-        "forks": 0,
+        "full_name": "EynaExp/reva",
+        "url": "https://github.com/EynaExp/reva",
+        "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+        "language": "JavaScript",
+        "stars": 241,
+        "forks": 40,
         "open_issues": 0,
-        "created_at": "2026-12-13",
+        "created_at": "2026-12-24",
         "topics": [
-          "firewall",
-          "go",
-          "quantum-teleportation",
-          "rendering",
-          "security"
+          "ai",
+          "binary-analysis",
+          "docker",
+          "ghidra",
+          "mcp"
         ]
       },
       {
-        "full_name": "commitweb63/rizin-cutter",
-        "url": "https://github.com/commitweb63/rizin-cutter",
-        "description": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
+        "full_name": "putraxu/comodo-antivirus-free",
+        "url": "https://github.com/putraxu/comodo-antivirus-free",
+        "description": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
         "language": "Rust",
-        "stars": 508,
+        "stars": 221,
         "forks": 0,
         "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "beginner-rizin-cutter",
-          "cutter",
-          "cutter-plugin",
-          "portable",
-          "reverse-engineering"
-        ]
-      },
-      {
-        "full_name": "franciscoonline6/hashicorp-vault",
-        "url": "https://github.com/franciscoonline6/hashicorp-vault",
-        "description": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging.…",
-        "language": "Rust",
-        "stars": 507,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "beginner-hashicorp-vault",
-          "client",
-          "hashicorp",
-          "hashicorp-consul",
-          "hashicorp-nomad"
-        ]
-      },
-      {
-        "full_name": "chli04/capstone",
-        "url": "https://github.com/chli04/capstone",
-        "description": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
-        "language": "Rust",
-        "stars": 507,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "android",
-          "arm",
-          "capstone",
-          "capstone-comparison",
-          "capstone-desktop"
-        ]
-      },
-      {
-        "full_name": "Hillblackide95/the-pixel-farm-pftrack",
-        "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
-        "description": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
-        "language": "Rust",
-        "stars": 507,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
-        "topics": [
-          "farm-pftrack",
-          "farm-pftrack-installation",
-          "linux",
-          "macos",
-          "photogrammetry"
-        ]
-      },
-      {
-        "full_name": "bearhawk2006/mikrotik-winbox",
-        "url": "https://github.com/bearhawk2006/mikrotik-winbox",
-        "description": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
-        "language": "Rust",
-        "stars": 506,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-13",
+        "created_at": "2026-12-27",
         "topics": [
           "antivirus",
-          "mikrotik-winbox",
-          "mikrotik-winbox-2026",
-          "mikrotik-winbox-demo",
-          "mikrotik-winbox-desktop"
+          "comodo-antivirus",
+          "comodo-antivirus-free",
+          "comodo-antivirus-free-guide",
+          "comodo-antivirus-free-tips"
         ]
       },
       {
-        "full_name": "cache-cli-api/mitmproxy",
-        "url": "https://github.com/cache-cli-api/mitmproxy",
-        "description": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response r…",
+        "full_name": "ikennaj0shi/kaspersky-antivirus-free-cloud",
+        "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
+        "description": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
         "language": "Rust",
-        "stars": 506,
+        "stars": 219,
         "forks": 0,
-        "open_issues": 1,
-        "created_at": "2026-12-13",
+        "open_issues": 0,
+        "created_at": "2026-12-27",
         "topics": [
-          "alpine-mitmproxy",
-          "mitm",
-          "mitm-attacks",
-          "mitmproxy",
-          "mitmproxy-addons"
+          "antivirus",
+          "cybersecurity",
+          "desktop-app",
+          "kaspersky-antivirus",
+          "kaspersky-antivirus-free-cloud"
+        ]
+      },
+      {
+        "full_name": "redidedebug/keeper-security-family",
+        "url": "https://github.com/redidedebug/keeper-security-family",
+        "description": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage…",
+        "language": "Rust",
+        "stars": 209,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "antivirus",
+          "cybersecurity",
+          "desktop-app",
+          "dungeon-keeper",
+          "keeper"
+        ]
+      },
+      {
+        "full_name": "hemantpowell66/1password-individual-8",
+        "url": "https://github.com/hemantpowell66/1password-individual-8",
+        "description": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small…",
+        "language": "Rust",
+        "stars": 208,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "1password",
+          "1password-8",
+          "1password-cli",
+          "1password-individual-8",
+          "desktop-app"
+        ]
+      },
+      {
+        "full_name": "app-hub-studio/lastpass-premium",
+        "url": "https://github.com/app-hub-studio/lastpass-premium",
+        "description": "Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium.",
+        "language": "Rust",
+        "stars": 208,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "desktop-app",
+          "emacs-lastpass",
+          "lastpass",
+          "lastpass-cli",
+          "lastpass-premium"
+        ]
+      },
+      {
+        "full_name": "tatianat40/iobit-malware-fighter-pro-11",
+        "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
+        "description": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ran…",
+        "language": "Rust",
+        "stars": 207,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "antivirus",
+          "cybersecurity",
+          "desktop-app",
+          "iobit-malware-fighter-pro-11",
+          "iobit-malware-fighter-pro-5"
         ]
       }
     ],
