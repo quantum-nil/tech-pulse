@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2026-12-31 20:00 UTC` · **Days Tracked:** `11` · **Total Snapshots:** `76`
+> **Last Refreshed:** `2027-01-01 07:00 UTC` · **Days Tracked:** `12` · **Total Snapshots:** `80`
 
 ## Live Trend Dashboard
 
@@ -17,29 +17,29 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2026-12-31 16:00 UTC` | Avg score `164.3` · `1000` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2026-12-31 16:00 UTC` | `40` repos · top `34347★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2027-01-01 03:00 UTC` | Avg score `242.1` · `2106` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2026-12-31 22:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2026-12-31 16:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
-| [Security Alerts](feeds/security.md) | `2026-12-29 22:00 UTC` | `1874` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
+| [Security Alerts](feeds/security.md) | `2026-12-31 22:00 UTC` | `1883` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2026-12-31](digests/2026-12-31.md) · [2026-12-30](digests/2026-12-30.md) · [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md) · [2026-12-25](digests/2026-12-25.md)
+**Recent Daily Digests:** [2027-01-01](digests/2027-01-01.md) · [2026-12-31](digests/2026-12-31.md) · [2026-12-30](digests/2026-12-30.md) · [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — **311 pts**, 117 comments ([HN](https://news.ycombinator.com/item?id=51133672))
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — **985 pts**, 374 comments ([HN](https://news.ycombinator.com/item?id=51130170))
-- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) — **74 pts**, 40 comments ([HN](https://news.ycombinator.com/item?id=51132881))
-- [Niri 26.12 Released](https://lwn.net/Articles/1117144/) — **35 pts**, 11 comments ([HN](https://news.ycombinator.com/item?id=51133629))
-- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) — **128 pts**, 24 comments ([HN](https://news.ycombinator.com/item?id=51131787))
+- [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) — **53 pts**, 17 comments ([HN](https://news.ycombinator.com/item?id=51141937))
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) — **657 pts**, 161 comments ([HN](https://news.ycombinator.com/item?id=51136885))
+- [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses) — **36 pts**, 3 comments ([HN](https://news.ycombinator.com/item?id=51141956))
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — **718 pts**, 545 comments ([HN](https://news.ycombinator.com/item?id=51134890))
+- [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf) — **61 pts**, 22 comments ([HN](https://news.ycombinator.com/item?id=51140829))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3434★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [antonaraujo28/gap](https://github.com/antonaraujo28/gap) (514★, `Rust`) — For developers comparing package versions, Gap is a Windows tool that diffs two releases…
-- **Systems & Cloud:** [anthropics/rattle](https://github.com/anthropics/rattle) (34347★, `Rust`) — No description provided.
+- **Systems & Cloud:** [fursonek/smooth](https://github.com/fursonek/smooth) (14206★, `Rust`) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
 ### Latest arXiv Preprints
 
@@ -51,11 +51,11 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Latest Exploited Vulnerabilities (CISA KEV)
 
-- **[CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)** (2026-12-29) — Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability
-- **[CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728)** (2026-12-29) — pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability
-- **[CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175)** (2026-12-29) — GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability
-- **[CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)** (2026-12-29) — CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability
-- **[CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)** (2026-12-28) — SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channe…
+- **[CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)** (2026-12-31) — Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Chan…
+- **[CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105)** (2026-12-30) — Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerab…
+- **[CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)** (2026-12-30) — Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability
+- **[CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)** (2026-12-30) — Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability
+- **[CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101)** (2026-12-30) — Trellix Trellix HX Console: Trellix HX Console Authentication Bypass by Spoofing Vulnerability
 
 ---
 
