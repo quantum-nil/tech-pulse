@@ -1,59 +1,59 @@
 # Hacker News Pulse
 
-> Last updated: **2027-01-01 03:00 UTC** (`2027-01-01T03:40:33Z`)
+> Last updated: **2027-01-01 12:00 UTC** (`2027-01-01T12:27:30Z`)
 
-- **Top Stories:** 15 | **Avg Score:** 242.1 | **Max Score:** 775 | **Total Comments:** 2106
-- **Trending Keywords:** `AI` (4), `agent` (1), `Rust` (1)
+- **Top Stories:** 15 | **Avg Score:** 275.4 | **Max Score:** 898 | **Total Comments:** 1505
+- **Trending Keywords:** `AI` (1)
 
 ## Top Stories
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) ([HN](https://news.ycombinator.com/item?id=51141937)) | `support.claude.com` | 53 | 17 |
-| 2 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) ([HN](https://news.ycombinator.com/item?id=51136885)) | `river.ai` | 657 | 161 |
-| 3 | [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses) ([HN](https://news.ycombinator.com/item?id=51141956)) | `pathguided.com` | 36 | 3 |
-| 4 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) ([HN](https://news.ycombinator.com/item?id=51134890)) | `github.com` | 718 | 545 |
-| 5 | [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf) ([HN](https://news.ycombinator.com/item?id=51140829)) | `rose-hulman.edu` | 61 | 22 |
-| 6 | [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) ([HN](https://news.ycombinator.com/item?id=51139671)) | `news.ycombinator.com` | 335 | 253 |
-| 7 | [Open Problems in History](https://historyproblems.com/about) ([HN](https://news.ycombinator.com/item?id=51139625)) | `historyproblems.com` | 101 | 37 |
-| 8 | [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125) ([HN](https://news.ycombinator.com/item?id=51142125)) | `news.ycombinator.com` | 32 | 10 |
-| 9 | [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) ([HN](https://news.ycombinator.com/item?id=51140320)) | `simonwillison.net` | 99 | 24 |
-| 10 | [Grok 5](https://spacexsi.com/news/grok-5) ([HN](https://news.ycombinator.com/item?id=51138528)) | `spacexsi.com` | 775 | 559 |
-| 11 | [Fil-C Forks](https://fil-c.org/forks) ([HN](https://news.ycombinator.com/item?id=51139180)) | `fil-c.org` | 109 | 4 |
-| 12 | [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/) ([HN](https://news.ycombinator.com/item?id=51140369)) | `bcantrill.dtrace.org` | 256 | 217 |
-| 13 | [Ask HN: Good Alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) ([HN](https://news.ycombinator.com/item?id=51139409)) | `news.ycombinator.com` | 182 | 130 |
-| 14 | [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) ([HN](https://news.ycombinator.com/item?id=51139415)) | `science.org` | 143 | 108 |
-| 15 | [Cavity-fighting kisses inspire a toothpaste made with dead bacteria](https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html) ([HN](https://news.ycombinator.com/item?id=51110311)) | `english.elpais.com` | 74 | 16 |
+| 1 | [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) ([HN](https://news.ycombinator.com/item?id=51143884)) | `github.com` | 498 | 128 |
+| 2 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) ([HN](https://news.ycombinator.com/item?id=51137492)) | `thelastshelf.org` | 660 | 132 |
+| 3 | [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) ([HN](https://news.ycombinator.com/item?id=51143406)) | `floodlightnews.org` | 243 | 73 |
+| 4 | [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) ([HN](https://news.ycombinator.com/item?id=51144190)) | `aaddrick.com` | 102 | 30 |
+| 5 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) ([HN](https://news.ycombinator.com/item?id=51136885)) | `river.ai` | 898 | 225 |
+| 6 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) ([HN](https://news.ycombinator.com/item?id=51139671)) | `news.ycombinator.com` | 695 | 509 |
+| 7 | [Another jaguar spotted in Arizona, raising hope for species in US](https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91) ([HN](https://news.ycombinator.com/item?id=51114427)) | `apnews.com` | 93 | 27 |
+| 8 | [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence) ([HN](https://news.ycombinator.com/item?id=51145206)) | `github.com` | 14 | 2 |
+| 9 | [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) ([HN](https://news.ycombinator.com/item?id=51139122)) | `scitechdaily.com` | 126 | 20 |
+| 10 | [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom) ([HN](https://news.ycombinator.com/item?id=51136895)) | `henrikkarlsson.xyz` | 161 | 24 |
+| 11 | [Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg) ([HN](https://news.ycombinator.com/item?id=51137210)) | `youtube.com` | 173 | 199 |
+| 12 | [Espix: A small Unix-like operating system for the ESP32](https://github.com/RoanBrand/espix) ([HN](https://news.ycombinator.com/item?id=51128948)) | `github.com` | 94 | 20 |
+| 13 | ["Read Kierkegaard. And Flush."](https://oldster.substack.com/p/read-kierkegaard-and-flush) ([HN](https://news.ycombinator.com/item?id=51108697)) | `oldster.substack.com` | 47 | 11 |
+| 14 | [Open Problems in History](https://historyproblems.com/about) ([HN](https://news.ycombinator.com/item?id=51139625)) | `historyproblems.com` | 181 | 51 |
+| 15 | [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/) ([HN](https://news.ycombinator.com/item?id=51141224)) | `gavin.carothers.name` | 146 | 54 |
 
 ## Show HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser](https://stephenwil.github.io/voxel-viewer/?demo=gcode) ([HN](https://news.ycombinator.com/item?id=51141279)) | `stephenwil.github.io` | 5 | 1 |
-| 2 | [Show HN: I Made an Application Development Framework for Rust](https://github.com/xuckless/parallax) ([HN](https://news.ycombinator.com/item?id=51142241)) | `github.com` | 2 | 0 |
-| 3 | [Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit](https://off-by-some.github.io/VectorRabbit/) ([HN](https://news.ycombinator.com/item?id=51141609)) | `off-by-some.github.io` | 7 | 0 |
-| 4 | [Show HN: Creating lean proofs for more minor theories with public agents](https://github.com/rubberduckmaths/octonary-cubic) ([HN](https://news.ycombinator.com/item?id=51141439)) | `github.com` | 3 | 0 |
-| 5 | [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep) ([HN](https://news.ycombinator.com/item?id=51129845)) | `github.com` | 209 | 40 |
-| 6 | [Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked](https://cozec.github.io/silentdiff/) ([HN](https://news.ycombinator.com/item?id=51141737)) | `cozec.github.io` | 2 | 0 |
-| 7 | [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis) ([HN](https://news.ycombinator.com/item?id=51119028)) | `github.com` | 49 | 2 |
-| 8 | [Show HN: Viz to show DNSSEC validation chains](https://viz.evilbit.de/) ([HN](https://news.ycombinator.com/item?id=51140372)) | `viz.evilbit.de` | 4 | 0 |
-| 9 | [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/) ([HN](https://news.ycombinator.com/item?id=51103957)) | `foxmot.com` | 42 | 17 |
-| 10 | [Show HN: AI still sucks at editing long form. We Fixed that](https://www.autoeditor.app/) ([HN](https://news.ycombinator.com/item?id=51141164)) | `autoeditor.app` | 3 | 0 |
+| 1 | [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence) ([HN](https://news.ycombinator.com/item?id=51145206)) | `github.com` | 14 | 2 |
+| 2 | [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) ([HN](https://news.ycombinator.com/item?id=51096951)) | `omalled.com` | 25 | 3 |
+| 3 | [Show HN: I built a local-first typesetting studio, Manicule](https://vnymay.github.io/Manicule/) ([HN](https://news.ycombinator.com/item?id=51145721)) | `vnymay.github.io` | 2 | 0 |
+| 4 | [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/) ([HN](https://news.ycombinator.com/item?id=51143447)) | `henrygetz.github.io` | 40 | 5 |
+| 5 | [Show HN: F1 News – HN Style Site for F1 Fans](https://f1news.fyi/) ([HN](https://news.ycombinator.com/item?id=51145040)) | `f1news.fyi` | 2 | 0 |
+| 6 | [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep) ([HN](https://news.ycombinator.com/item?id=51129845)) | `github.com` | 214 | 42 |
+| 7 | [Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit](https://off-by-some.github.io/VectorRabbit/) ([HN](https://news.ycombinator.com/item?id=51141609)) | `off-by-some.github.io` | 17 | 2 |
+| 8 | [Show HN: Turn any product URL or GitHub release into a 7-day launch sprint](https://marketmindhq.pages.dev/tools/url-to-campaign/) ([HN](https://news.ycombinator.com/item?id=51144434)) | `marketmindhq.pages.dev` | 2 | 0 |
+| 9 | [Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated](https://www.adashape.com) ([HN](https://news.ycombinator.com/item?id=51130642)) | `adashape.com` | 11 | 3 |
+| 10 | [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis) ([HN](https://news.ycombinator.com/item?id=51119028)) | `github.com` | 52 | 2 |
 
 ## Ask HN
 
 | # | Story | Source | Points | Comments |
 |---:|---|---|---:|---:|
-| 1 | [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) ([HN](https://news.ycombinator.com/item?id=51139671)) | `news.ycombinator.com` | 335 | 253 |
-| 2 | [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125) ([HN](https://news.ycombinator.com/item?id=51142125)) | `news.ycombinator.com` | 32 | 10 |
-| 3 | [Ask HN: Good Alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) ([HN](https://news.ycombinator.com/item?id=51139409)) | `news.ycombinator.com` | 182 | 130 |
-| 4 | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) ([HN](https://news.ycombinator.com/item?id=51140488)) | `news.ycombinator.com` | 96 | 109 |
-| 5 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) ([HN](https://news.ycombinator.com/item?id=51130763)) | `news.ycombinator.com` | 737 | 251 |
-| 6 | [Free AI Recommendations](https://news.ycombinator.com/item?id=51141577) ([HN](https://news.ycombinator.com/item?id=51141577)) | `news.ycombinator.com` | 4 | 2 |
-| 7 | [40k ChatGPT credits vanished eight hours before the end of 2026](https://news.ycombinator.com/item?id=51140704) ([HN](https://news.ycombinator.com/item?id=51140704)) | `news.ycombinator.com` | 11 | 8 |
-| 8 | [Saltpeter in 1230 & Happy New Year fwks](https://news.ycombinator.com/item?id=51142238) ([HN](https://news.ycombinator.com/item?id=51142238)) | `news.ycombinator.com` | 2 | 0 |
-| 9 | [Ask HN: About Those Codex Resets](https://news.ycombinator.com/item?id=51141818) ([HN](https://news.ycombinator.com/item?id=51141818)) | `news.ycombinator.com` | 2 | 3 |
-| 10 | [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916) ([HN](https://news.ycombinator.com/item?id=51131916)) | `news.ycombinator.com` | 455 | 734 |
+| 1 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) ([HN](https://news.ycombinator.com/item?id=51139671)) | `news.ycombinator.com` | 695 | 509 |
+| 2 | [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) ([HN](https://news.ycombinator.com/item?id=51139409)) | `news.ycombinator.com` | 401 | 254 |
+| 3 | [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) ([HN](https://news.ycombinator.com/item?id=51145835)) | `news.ycombinator.com` | 4 | 0 |
+| 4 | [Ask HN: What hidden gems did you ship in 2026?](https://news.ycombinator.com/item?id=51144935) ([HN](https://news.ycombinator.com/item?id=51144935)) | `news.ycombinator.com` | 9 | 10 |
+| 5 | [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125) ([HN](https://news.ycombinator.com/item?id=51142125)) | `news.ycombinator.com` | 134 | 64 |
+| 6 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) ([HN](https://news.ycombinator.com/item?id=51130763)) | `news.ycombinator.com` | 747 | 257 |
+| 7 | [RGraph now 100% free using the MIT license](https://news.ycombinator.com/item?id=51145338) ([HN](https://news.ycombinator.com/item?id=51145338)) | `news.ycombinator.com` | 3 | 1 |
+| 8 | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) ([HN](https://news.ycombinator.com/item?id=51140488)) | `news.ycombinator.com` | 139 | 129 |
+| 9 | [Claude Fable refused deep research on Peptides, Cell engineering and mRNA](https://news.ycombinator.com/item?id=51143507) ([HN](https://news.ycombinator.com/item?id=51143507)) | `news.ycombinator.com` | 6 | 1 |
+| 10 | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) ([HN](https://news.ycombinator.com/item?id=51109767)) | `news.ycombinator.com` | 859 | 552 |
 
 ---
 *Data source: Official [Hacker News API](https://github.com/HackerNews/API).*
