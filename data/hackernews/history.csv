@@ -39,3 +39,4 @@ timestamp,content_hash,top_count,avg_top_score,max_top_score,total_comments,top_
 2026-12-31T07:49:03Z,cde20abc971208c3,15,351.3,1092,2110,51125724,Cryptographic Algorithm Transitions,AI
 2026-12-31T16:12:24Z,0719452c92bd2db9,15,164.3,985,1000,51133672,ChatGPT Desktop uploads local code with training and analytics off,AI
 2026-12-31T22:34:05Z,edd74db468a9c3d8,15,279.0,1217,1917,51136885,River-1-Base: 2.66T-parameter open-weight model,AI
+2027-01-01T03:40:33Z,18a6e0458f66e1bc,15,242.1,775,2106,51141937,Chat titles and location data erroneously shared with fraud prevention provider,AI
