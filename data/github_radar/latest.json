@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2027-01-01T12:27:31Z",
-  "updated_label": "2027-01-01 12:00 UTC",
+  "updated_at": "2027-01-01T20:45:12Z",
+  "updated_label": "2027-01-01 20:00 UTC",
   "lookback_days": 14,
-  "content_hash": "d9b8a3ea4e973c01",
+  "content_hash": "c2049c0dad8a5e2b",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -361,7 +361,7 @@
         "url": "https://github.com/Moreiramarilyn/cursor-rules",
         "description": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consi…",
         "language": "Rust",
-        "stars": 642,
+        "stars": 681,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-22",
@@ -378,7 +378,7 @@
         "url": "https://github.com/Forgta/guidance-ai",
         "description": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them…",
         "language": "Rust",
-        "stars": 633,
+        "stars": 662,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-22",
@@ -408,28 +408,11 @@
         ]
       },
       {
-        "full_name": "EynaExp/reva",
-        "url": "https://github.com/EynaExp/reva",
-        "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-        "language": "JavaScript",
-        "stars": 241,
-        "forks": 40,
-        "open_issues": 0,
-        "created_at": "2026-12-24",
-        "topics": [
-          "ai",
-          "binary-analysis",
-          "docker",
-          "ghidra",
-          "mcp"
-        ]
-      },
-      {
         "full_name": "putraxu/comodo-antivirus-free",
         "url": "https://github.com/putraxu/comodo-antivirus-free",
         "description": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
         "language": "Rust",
-        "stars": 221,
+        "stars": 255,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-27",
@@ -442,45 +425,11 @@
         ]
       },
       {
-        "full_name": "ikennaj0shi/kaspersky-antivirus-free-cloud",
-        "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
-        "description": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
-        "language": "Rust",
-        "stars": 219,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-27",
-        "topics": [
-          "antivirus",
-          "cybersecurity",
-          "desktop-app",
-          "kaspersky-antivirus",
-          "kaspersky-antivirus-free-cloud"
-        ]
-      },
-      {
-        "full_name": "redidedebug/keeper-security-family",
-        "url": "https://github.com/redidedebug/keeper-security-family",
-        "description": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage…",
-        "language": "Rust",
-        "stars": 209,
-        "forks": 0,
-        "open_issues": 0,
-        "created_at": "2026-12-27",
-        "topics": [
-          "antivirus",
-          "cybersecurity",
-          "desktop-app",
-          "dungeon-keeper",
-          "keeper"
-        ]
-      },
-      {
         "full_name": "hemantpowell66/1password-individual-8",
         "url": "https://github.com/hemantpowell66/1password-individual-8",
         "description": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small…",
         "language": "Rust",
-        "stars": 208,
+        "stars": 252,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-27",
@@ -493,20 +442,20 @@
         ]
       },
       {
-        "full_name": "app-hub-studio/lastpass-premium",
-        "url": "https://github.com/app-hub-studio/lastpass-premium",
-        "description": "Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium.",
-        "language": "Rust",
-        "stars": 208,
-        "forks": 0,
+        "full_name": "EynaExp/reva",
+        "url": "https://github.com/EynaExp/reva",
+        "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+        "language": "JavaScript",
+        "stars": 243,
+        "forks": 40,
         "open_issues": 0,
-        "created_at": "2026-12-27",
+        "created_at": "2026-12-24",
         "topics": [
-          "desktop-app",
-          "emacs-lastpass",
-          "lastpass",
-          "lastpass-cli",
-          "lastpass-premium"
+          "ai",
+          "binary-analysis",
+          "docker",
+          "ghidra",
+          "mcp"
         ]
       },
       {
@@ -514,7 +463,7 @@
         "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
         "description": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ran…",
         "language": "Rust",
-        "stars": 207,
+        "stars": 241,
         "forks": 0,
         "open_issues": 0,
         "created_at": "2026-12-27",
@@ -524,6 +473,57 @@
           "desktop-app",
           "iobit-malware-fighter-pro-11",
           "iobit-malware-fighter-pro-5"
+        ]
+      },
+      {
+        "full_name": "vadim-ozcan/f-secure-id-protection-pro",
+        "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
+        "description": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
+        "language": "Rust",
+        "stars": 241,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "antivirus",
+          "cybersecurity",
+          "desktop-app",
+          "f-secure-id-protection-pro",
+          "secure"
+        ]
+      },
+      {
+        "full_name": "ikennaj0shi/kaspersky-antivirus-free-cloud",
+        "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
+        "description": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
+        "language": "Rust",
+        "stars": 240,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "antivirus",
+          "cybersecurity",
+          "desktop-app",
+          "kaspersky-antivirus",
+          "kaspersky-antivirus-free-cloud"
+        ]
+      },
+      {
+        "full_name": "app-hub-studio/lastpass-premium",
+        "url": "https://github.com/app-hub-studio/lastpass-premium",
+        "description": "Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium.",
+        "language": "Rust",
+        "stars": 239,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27",
+        "topics": [
+          "desktop-app",
+          "emacs-lastpass",
+          "lastpass",
+          "lastpass-cli",
+          "lastpass-premium"
         ]
       }
     ],

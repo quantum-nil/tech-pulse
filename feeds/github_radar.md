@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2027-01-01 12:00 UTC** (`2027-01-01T12:27:31Z`)
+> Last updated: **2027-01-01 20:00 UTC** (`2027-01-01T20:45:12Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -38,16 +38,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) | For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consi… | `Rust` | 642 | 0 | 2026-12-22 |
-| [Forgta/guidance-ai](https://github.com/Forgta/guidance-ai) | For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them… | `Rust` | 633 | 0 | 2026-12-22 |
+| [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) | For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consi… | `Rust` | 681 | 0 | 2026-12-22 |
+| [Forgta/guidance-ai](https://github.com/Forgta/guidance-ai) | For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them… | `Rust` | 662 | 0 | 2026-12-22 |
 | [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) | Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-… | `Rust` | 267 | 23 | 2026-12-21 |
-| [EynaExp/reva](https://github.com/EynaExp/reva) | REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain. | `JavaScript` | 241 | 40 | 2026-12-24 |
-| [putraxu/comodo-antivirus-free](https://github.com/putraxu/comodo-antivirus-free) | Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free. | `Rust` | 221 | 0 | 2026-12-27 |
-| [ikennaj0shi/kaspersky-antivirus-free-cloud](https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud) | Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time. | `Rust` | 219 | 0 | 2026-12-27 |
-| [redidedebug/keeper-security-family](https://github.com/redidedebug/keeper-security-family) | Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage… | `Rust` | 209 | 0 | 2026-12-27 |
-| [hemantpowell66/1password-individual-8](https://github.com/hemantpowell66/1password-individual-8) | 1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small… | `Rust` | 208 | 0 | 2026-12-27 |
-| [app-hub-studio/lastpass-premium](https://github.com/app-hub-studio/lastpass-premium) | Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium. | `Rust` | 208 | 0 | 2026-12-27 |
-| [tatianat40/iobit-malware-fighter-pro-11](https://github.com/tatianat40/iobit-malware-fighter-pro-11) | IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ran… | `Rust` | 207 | 0 | 2026-12-27 |
+| [putraxu/comodo-antivirus-free](https://github.com/putraxu/comodo-antivirus-free) | Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free. | `Rust` | 255 | 0 | 2026-12-27 |
+| [hemantpowell66/1password-individual-8](https://github.com/hemantpowell66/1password-individual-8) | 1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small… | `Rust` | 252 | 0 | 2026-12-27 |
+| [EynaExp/reva](https://github.com/EynaExp/reva) | REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain. | `JavaScript` | 243 | 40 | 2026-12-24 |
+| [tatianat40/iobit-malware-fighter-pro-11](https://github.com/tatianat40/iobit-malware-fighter-pro-11) | IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ran… | `Rust` | 241 | 0 | 2026-12-27 |
+| [vadim-ozcan/f-secure-id-protection-pro](https://github.com/vadim-ozcan/f-secure-id-protection-pro) | Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro. | `Rust` | 241 | 0 | 2026-12-27 |
+| [ikennaj0shi/kaspersky-antivirus-free-cloud](https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud) | Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time. | `Rust` | 240 | 0 | 2026-12-27 |
+| [app-hub-studio/lastpass-premium](https://github.com/app-hub-studio/lastpass-premium) | Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium. | `Rust` | 239 | 0 | 2026-12-27 |
 
 ## Systems & Cloud
 
