@@ -1,20 +1,32 @@
 {
   "source": "hackernews",
-  "updated_at": "2027-01-01T20:45:12Z",
-  "updated_label": "2027-01-01 20:00 UTC",
-  "content_hash": "b56f078342af1e52",
+  "updated_at": "2027-01-02T01:53:33Z",
+  "updated_label": "2027-01-02 01:00 UTC",
+  "content_hash": "08b940b5cf24a177",
   "stats": {
     "top_count": 15,
     "show_count": 10,
     "ask_count": 10,
-    "avg_top_score": 183.6,
-    "max_top_score": 729,
-    "total_comments": 1439
+    "avg_top_score": 234.5,
+    "max_top_score": 885,
+    "total_comments": 1741
   },
   "keywords": {
-    "AI": 5
+    "AI": 5,
+    "Rust": 1
   },
   "top": [
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_url": "https://news.ycombinator.com/item?id=51147014",
+      "domain": "news.ycombinator.com",
+      "by": "newswangerd",
+      "score": 268,
+      "comments": 249,
+      "time": 1798812739
+    },
     {
       "id": 51148915,
       "title": "TRELLIS.3",
@@ -22,42 +34,64 @@
       "hn_url": "https://news.ycombinator.com/item?id=51148915",
       "domain": "microsoft.github.io",
       "by": "lasajar",
-      "score": 378,
-      "comments": 128,
+      "score": 684,
+      "comments": 231,
       "time": 1798823218
     },
     {
-      "id": 51150192,
-      "title": "OoOpsie: A new project from Matt Godbolt",
-      "url": "https://ooopsie.dev/#program=sum-array",
-      "hn_url": "https://news.ycombinator.com/item?id=51150192",
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146566",
       "domain": "ooopsie.dev",
-      "by": "gidellav",
-      "score": 216,
-      "comments": 50,
-      "time": 1798828345
+      "by": "mattgodbolt",
+      "score": 168,
+      "comments": 94,
+      "time": 1798810159
     },
     {
-      "id": 51146184,
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "hn_url": "https://news.ycombinator.com/item?id=51146184",
-      "domain": "charemza.name",
-      "by": "michalc",
-      "score": 729,
-      "comments": 158,
-      "time": 1798807570
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "hn_url": "https://news.ycombinator.com/item?id=51092557",
+      "domain": "github.com",
+      "by": "wondersky",
+      "score": 114,
+      "comments": 28,
+      "time": 1798484961
     },
     {
-      "id": 51150413,
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "hn_url": "https://news.ycombinator.com/item?id=51150413",
-      "domain": "news.ycombinator.com",
-      "by": "smsm42",
-      "score": 151,
-      "comments": 35,
-      "time": 1798829315
+      "id": 51154626,
+      "title": "OpenAudible Has Been Discontinued",
+      "url": "https://openaudible.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51154626",
+      "domain": "openaudible.org",
+      "by": "lousando",
+      "score": 18,
+      "comments": 7,
+      "time": 1798851162
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "hn_url": "https://news.ycombinator.com/item?id=51151577",
+      "domain": "blog.archive.org",
+      "by": "ChrisArchitect",
+      "score": 153,
+      "comments": 48,
+      "time": 1798834456
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "hn_url": "https://news.ycombinator.com/item?id=51152038",
+      "domain": "arxiv.org",
+      "by": "freelaptops",
+      "score": 139,
+      "comments": 28,
+      "time": 1798836843
     },
     {
       "id": 51147917,
@@ -66,122 +100,111 @@
       "hn_url": "https://news.ycombinator.com/item?id=51147917",
       "domain": "codemanship.wordpress.com",
       "by": "lokicik",
-      "score": 262,
-      "comments": 282,
+      "score": 474,
+      "comments": 453,
       "time": 1798818182
     },
     {
-      "id": 51148557,
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "hn_url": "https://news.ycombinator.com/item?id=51148557",
-      "domain": "lesswrong.com",
-      "by": "ModelForge",
-      "score": 172,
-      "comments": 52,
-      "time": 1798821510
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146184",
+      "domain": "charemza.name",
+      "by": "michalc",
+      "score": 885,
+      "comments": 199,
+      "time": 1798807570
     },
     {
-      "id": 51151467,
-      "title": "Fil-C's Legacy Capability Models",
-      "url": "https://fil-c.org/legacy_capability_models",
-      "hn_url": "https://news.ycombinator.com/item?id=51151467",
-      "domain": "fil-c.org",
-      "by": "pizlonator",
-      "score": 16,
-      "comments": 1,
-      "time": 1798833792
-    },
-    {
-      "id": 51148479,
-      "title": "Chongqing on Cyberpunk 35mm",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "hn_url": "https://news.ycombinator.com/item?id=51148479",
-      "domain": "shellzine.net",
-      "by": "zdw",
-      "score": 156,
-      "comments": 31,
-      "time": 1798821133
-    },
-    {
-      "id": 51111830,
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "url": "https://github.com/idlehandsdev/the-bell",
-      "hn_url": "https://news.ycombinator.com/item?id=51111830",
-      "domain": "github.com",
-      "by": "mottiden",
-      "score": 86,
-      "comments": 6,
-      "time": 1798586745
-    },
-    {
-      "id": 51147592,
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "hn_url": "https://news.ycombinator.com/item?id=51147592",
-      "domain": "standardebooks.org",
-      "by": "contact9879",
-      "score": 143,
-      "comments": 27,
-      "time": 1798816169
-    },
-    {
-      "id": 51146328,
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "hn_url": "https://news.ycombinator.com/item?id=51146328",
-      "domain": "news.ycombinator.com",
-      "by": "DGAP",
-      "score": 234,
-      "comments": 515,
-      "time": 1798808689
-    },
-    {
-      "id": 51150910,
-      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-      "url": "https://news.ycombinator.com/item?id=51150910",
-      "hn_url": "https://news.ycombinator.com/item?id=51150910",
-      "domain": "news.ycombinator.com",
-      "by": "fishsander",
-      "score": 48,
-      "comments": 24,
-      "time": 1798831336
-    },
-    {
-      "id": 51148842,
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "url": "https://www.workatastartup.com/jobs/130666",
-      "hn_url": "https://news.ycombinator.com/item?id=51148842",
-      "domain": "workatastartup.com",
-      "by": "brianjkim21",
-      "score": 1,
-      "comments": 0,
-      "time": 1798822854
-    },
-    {
-      "id": 51148099,
-      "title": "Functor, Applicative, Monad",
-      "url": "https://vitez.me/functor-applicative-monad",
-      "hn_url": "https://news.ycombinator.com/item?id=51148099",
-      "domain": "vitez.me",
-      "by": "todsacerdoti",
-      "score": 83,
-      "comments": 41,
-      "time": 1798819209
-    },
-    {
-      "id": 51148392,
-      "title": "Crusader Kings III and AI Use",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-      "hn_url": "https://news.ycombinator.com/item?id=51148392",
-      "domain": "forum.paradoxplaza.com",
-      "by": "atom058",
-      "score": 79,
+      "id": 51153027,
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "hn_url": "https://news.ycombinator.com/item?id=51153027",
+      "domain": "quantamagazine.org",
+      "by": "bcaulfield",
+      "score": 62,
       "comments": 89,
-      "time": 1798820672
+      "time": 1798842311
+    },
+    {
+      "id": 51148809,
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "hn_url": "https://news.ycombinator.com/item?id=51148809",
+      "domain": "media.ccc.de",
+      "by": "titusblair",
+      "score": 54,
+      "comments": 4,
+      "time": 1798822698
+    },
+    {
+      "id": 51153896,
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "hn_url": "https://news.ycombinator.com/item?id=51153896",
+      "domain": "fredric-cover.me",
+      "by": "fredric-cover",
+      "score": 31,
+      "comments": 20,
+      "time": 1798846858
+    },
+    {
+      "id": 51144935,
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "hn_url": "https://news.ycombinator.com/item?id=51144935",
+      "domain": "news.ycombinator.com",
+      "by": "philbo",
+      "score": 93,
+      "comments": 196,
+      "time": 1798798106
+    },
+    {
+      "id": 51150413,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "hn_url": "https://news.ycombinator.com/item?id=51150413",
+      "domain": "news.ycombinator.com",
+      "by": "smsm42",
+      "score": 324,
+      "comments": 86,
+      "time": 1798829315
+    },
+    {
+      "id": 51152947,
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51152947",
+      "domain": "weirdstuff.com",
+      "by": "bananaboy",
+      "score": 50,
+      "comments": 9,
+      "time": 1798841860
     }
   ],
   "show": [
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146566",
+      "domain": "ooopsie.dev",
+      "by": "mattgodbolt",
+      "score": 168,
+      "comments": 94,
+      "time": 1798810159
+    },
+    {
+      "id": 51148106,
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "url": "https://playbigdill.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51148106",
+      "domain": "playbigdill.com",
+      "by": "zhengmingw",
+      "score": 36,
+      "comments": 12,
+      "time": 1798819233
+    },
     {
       "id": 51135410,
       "title": "Show HN: Big Wide – A social network built on RSS",
@@ -189,9 +212,75 @@
       "hn_url": "https://news.ycombinator.com/item?id=51135410",
       "domain": "bigwide.net",
       "by": "tjansen",
-      "score": 70,
-      "comments": 16,
+      "score": 121,
+      "comments": 38,
       "time": 1798736271
+    },
+    {
+      "id": 51148930,
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://github.com/calebj0seph/yonder",
+      "hn_url": "https://news.ycombinator.com/item?id=51148930",
+      "domain": "github.com",
+      "by": "calebj0seph",
+      "score": 18,
+      "comments": 3,
+      "time": 1798823270
+    },
+    {
+      "id": 51152027,
+      "title": "Show HN: Math Skill Trees",
+      "url": "https://mathy.game/skill-trees",
+      "hn_url": "https://news.ycombinator.com/item?id=51152027",
+      "domain": "mathy.game",
+      "by": "gmays",
+      "score": 25,
+      "comments": 4,
+      "time": 1798836785
+    },
+    {
+      "id": 51147606,
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "url": "https://whimsy.fm/archive",
+      "hn_url": "https://news.ycombinator.com/item?id=51147606",
+      "domain": "whimsy.fm",
+      "by": "michaelbenko",
+      "score": 18,
+      "comments": 17,
+      "time": 1798816295
+    },
+    {
+      "id": 51141439,
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "url": "https://github.com/rubberduckmaths/octonary-cubic",
+      "hn_url": "https://news.ycombinator.com/item?id=51141439",
+      "domain": "github.com",
+      "by": "AnotherGoodName",
+      "score": 15,
+      "comments": 1,
+      "time": 1798767146
+    },
+    {
+      "id": 51154910,
+      "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+      "url": "https://github.com/francozanardi/elephant",
+      "hn_url": "https://news.ycombinator.com/item?id=51154910",
+      "domain": "github.com",
+      "by": "francozanardi",
+      "score": 3,
+      "comments": 0,
+      "time": 1798853104
+    },
+    {
+      "id": 51148773,
+      "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "hn_url": "https://news.ycombinator.com/item?id=51148773",
+      "domain": "github.com",
+      "by": "iamjackg",
+      "score": 20,
+      "comments": 2,
+      "time": 1798822577
     },
     {
       "id": 51151198,
@@ -200,100 +289,34 @@
       "hn_url": "https://news.ycombinator.com/item?id=51151198",
       "domain": "brandonbarker.me",
       "by": "ProjectBarks",
-      "score": 3,
-      "comments": 1,
-      "time": 1798832570
-    },
-    {
-      "id": 51148773,
-      "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
-      "url": "https://github.com/iamjackg/mi1gba",
-      "hn_url": "https://news.ycombinator.com/item?id=51148773",
-      "domain": "github.com",
-      "by": "iamjackg",
-      "score": 14,
-      "comments": 2,
-      "time": 1798822577
-    },
-    {
-      "id": 51145206,
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://github.com/ianchitdas/Cadence",
-      "hn_url": "https://news.ycombinator.com/item?id=51145206",
-      "domain": "github.com",
-      "by": "anchit555",
-      "score": 99,
-      "comments": 30,
-      "time": 1798800395
-    },
-    {
-      "id": 51150679,
-      "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
-      "url": "https://github.com/molarmuaz/SkillForum",
-      "hn_url": "https://news.ycombinator.com/item?id=51150679",
-      "domain": "github.com",
-      "by": "molarmuaz",
-      "score": 3,
-      "comments": 0,
-      "time": 1798830300
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "hn_url": "https://news.ycombinator.com/item?id=51096951",
-      "domain": "omalled.com",
-      "by": "omalled",
-      "score": 34,
-      "comments": 6,
-      "time": 1798504099
-    },
-    {
-      "id": 51149752,
-      "title": "Show HN: KWOP – Can you land the cat on all fours?",
-      "url": "https://specr.net/kwop/",
-      "hn_url": "https://news.ycombinator.com/item?id=51149752",
-      "domain": "specr.net",
-      "by": "vunderba",
-      "score": 3,
-      "comments": 0,
-      "time": 1798826611
-    },
-    {
-      "id": 51143447,
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "url": "https://henrygetz.github.io/PhotoBomb3D/",
-      "hn_url": "https://news.ycombinator.com/item?id=51143447",
-      "domain": "henrygetz.github.io",
-      "by": "photofold3d",
-      "score": 53,
+      "score": 8,
       "comments": 5,
-      "time": 1798783227
-    },
-    {
-      "id": 51149361,
-      "title": "Show HN: Build a live job index from company career websites",
-      "url": "https://recuity.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=51149361",
-      "domain": "recuity.ai",
-      "by": "gurmitteotia",
-      "score": 2,
-      "comments": 0,
-      "time": 1798825081
-    },
-    {
-      "id": 51129845,
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "url": "https://github.com/sunmodza/picgrep",
-      "hn_url": "https://news.ycombinator.com/item?id=51129845",
-      "domain": "github.com",
-      "by": "sunmodza",
-      "score": 223,
-      "comments": 43,
-      "time": 1798703734
+      "time": 1798832570
     }
   ],
   "ask": [
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_url": "https://news.ycombinator.com/item?id=51147014",
+      "domain": "news.ycombinator.com",
+      "by": "newswangerd",
+      "score": 268,
+      "comments": 249,
+      "time": 1798812739
+    },
+    {
+      "id": 51144935,
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "hn_url": "https://news.ycombinator.com/item?id=51144935",
+      "domain": "news.ycombinator.com",
+      "by": "philbo",
+      "score": 93,
+      "comments": 196,
+      "time": 1798798106
+    },
     {
       "id": 51150413,
       "title": "Tell HN: Travis CI shutting down by July 2027",
@@ -301,8 +324,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51150413",
       "domain": "news.ycombinator.com",
       "by": "smsm42",
-      "score": 151,
-      "comments": 35,
+      "score": 324,
+      "comments": 86,
       "time": 1798829315
     },
     {
@@ -312,9 +335,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51146328",
       "domain": "news.ycombinator.com",
       "by": "DGAP",
-      "score": 234,
-      "comments": 515,
+      "score": 414,
+      "comments": 870,
       "time": 1798808689
+    },
+    {
+      "id": 51149801,
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "hn_url": "https://news.ycombinator.com/item?id=51149801",
+      "domain": "news.ycombinator.com",
+      "by": "hentrep",
+      "score": 78,
+      "comments": 125,
+      "time": 1798826808
+    },
+    {
+      "id": 51154938,
+      "title": "AI Has Dehumanized Me",
+      "url": "https://news.ycombinator.com/item?id=51154938",
+      "hn_url": "https://news.ycombinator.com/item?id=51154938",
+      "domain": "news.ycombinator.com",
+      "by": "fivedogit",
+      "score": 9,
+      "comments": 2,
+      "time": 1798853309
+    },
+    {
+      "id": 51153304,
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "hn_url": "https://news.ycombinator.com/item?id=51153304",
+      "domain": "news.ycombinator.com",
+      "by": "msp26",
+      "score": 23,
+      "comments": 5,
+      "time": 1798843663
     },
     {
       "id": 51150910,
@@ -323,20 +379,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51150910",
       "domain": "news.ycombinator.com",
       "by": "fishsander",
-      "score": 48,
-      "comments": 24,
+      "score": 96,
+      "comments": 67,
       "time": 1798831336
-    },
-    {
-      "id": 51145835,
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "hn_url": "https://news.ycombinator.com/item?id=51145835",
-      "domain": "news.ycombinator.com",
-      "by": "azalemeth",
-      "score": 397,
-      "comments": 259,
-      "time": 1798804957
     },
     {
       "id": 51139671,
@@ -345,64 +390,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51139671",
       "domain": "news.ycombinator.com",
       "by": "matt3210",
-      "score": 881,
-      "comments": 625,
+      "score": 891,
+      "comments": 645,
       "time": 1798756382
     },
     {
-      "id": 51150359,
-      "title": "Are LLMs aware that they're being trained using RL?",
-      "url": "https://news.ycombinator.com/item?id=51150359",
-      "hn_url": "https://news.ycombinator.com/item?id=51150359",
+      "id": 51145835,
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "hn_url": "https://news.ycombinator.com/item?id=51145835",
       "domain": "news.ycombinator.com",
-      "by": "4m1rk",
-      "score": 7,
-      "comments": 3,
-      "time": 1798829094
-    },
-    {
-      "id": 51139409,
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "hn_url": "https://news.ycombinator.com/item?id=51139409",
-      "domain": "news.ycombinator.com",
-      "by": "Michelangelo11",
-      "score": 530,
-      "comments": 345,
-      "time": 1798754700
-    },
-    {
-      "id": 51150978,
-      "title": "Ask HN: The future of SWE is homelessness",
-      "url": "https://news.ycombinator.com/item?id=51150978",
-      "hn_url": "https://news.ycombinator.com/item?id=51150978",
-      "domain": "news.ycombinator.com",
-      "by": "piratesAndSons",
-      "score": 3,
-      "comments": 2,
-      "time": 1798831642
-    },
-    {
-      "id": 51150818,
-      "title": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
-      "url": "https://news.ycombinator.com/item?id=51150818",
-      "hn_url": "https://news.ycombinator.com/item?id=51150818",
-      "domain": "news.ycombinator.com",
-      "by": "oroml",
-      "score": 3,
-      "comments": 1,
-      "time": 1798830906
-    },
-    {
-      "id": 51149801,
-      "title": "Ask HN: Print Magazines Worth Supporting?",
-      "url": "https://news.ycombinator.com/item?id=51149801",
-      "hn_url": "https://news.ycombinator.com/item?id=51149801",
-      "domain": "news.ycombinator.com",
-      "by": "hentrep",
-      "score": 20,
-      "comments": 44,
-      "time": 1798826808
+      "by": "azalemeth",
+      "score": 416,
+      "comments": 276,
+      "time": 1798804957
     }
   ]
 }
