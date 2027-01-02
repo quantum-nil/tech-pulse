@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2027-01-02 06:00 UTC` · **Days Tracked:** `13` · **Total Snapshots:** `86`
+> **Last Refreshed:** `2027-01-02 18:00 UTC` · **Days Tracked:** `13` · **Total Snapshots:** `90`
 
 ## Live Trend Dashboard
 
@@ -17,8 +17,8 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2027-01-02 01:00 UTC` | Avg score `234.5` · `1741` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2027-01-01 20:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2027-01-02 16:00 UTC` | Avg score `218.6` · `1315` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2027-01-02 16:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2027-01-01 12:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-31 22:00 UTC` | `1883` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
@@ -28,15 +28,15 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 ### Top Hacker News Stories
 
-- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) — **268 pts**, 249 comments ([HN](https://news.ycombinator.com/item?id=51147014))
-- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) — **684 pts**, 231 comments ([HN](https://news.ycombinator.com/item?id=51148915))
-- [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) — **168 pts**, 94 comments ([HN](https://news.ycombinator.com/item?id=51146566))
-- [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh) — **114 pts**, 28 comments ([HN](https://news.ycombinator.com/item?id=51092557))
-- [OpenAudible Has Been Discontinued](https://openaudible.org/) — **18 pts**, 7 comments ([HN](https://news.ycombinator.com/item?id=51154626))
+- [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/) — **156 pts**, 42 comments ([HN](https://news.ycombinator.com/item?id=51159838))
+- [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/) — **225 pts**, 76 comments ([HN](https://news.ycombinator.com/item?id=51159201))
+- [Old Dell Optiplex running 27B model at 15 tps](https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/) — **26 pts**, 18 comments ([HN](https://news.ycombinator.com/item?id=51160922))
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) — **765 pts**, 137 comments ([HN](https://news.ycombinator.com/item?id=51155532))
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) — **589 pts**, 221 comments ([HN](https://news.ycombinator.com/item?id=51156787))
 
 ### Rising GitHub Repositories
 
-- **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3434★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
+- **AI & ML:** [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) (979★, `Python`) — deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
 - **Security & Privacy:** [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) (681★, `Rust`) — For developers using AI coding agents, Cursor Rules is the rules file collection that enc…
 - **Systems & Cloud:** [fursonek/smooth](https://github.com/fursonek/smooth) (14206★, `Rust`) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
