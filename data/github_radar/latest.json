@@ -1,9 +1,9 @@
 {
   "source": "github_radar",
-  "updated_at": "2027-01-01T20:45:12Z",
-  "updated_label": "2027-01-01 20:00 UTC",
+  "updated_at": "2027-01-02T08:57:10Z",
+  "updated_label": "2027-01-02 08:00 UTC",
   "lookback_days": 14,
-  "content_hash": "c2049c0dad8a5e2b",
+  "content_hash": "ebc9cbed42730c7e",
   "stats": {
     "categories_count": 4,
     "total_repos": 40,
@@ -13,30 +13,13 @@
   "categories": {
     "AI & ML": [
       {
-        "full_name": "PycKamil/skyfall",
-        "url": "https://github.com/PycKamil/skyfall",
-        "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending…",
-        "language": "Swift",
-        "stars": 3434,
-        "forks": 276,
-        "open_issues": 55,
-        "created_at": "2026-12-19",
-        "topics": [
-          "ai",
-          "apple-silicon",
-          "computer-use",
-          "desktop-automation",
-          "litert-lm"
-        ]
-      },
-      {
         "full_name": "zeeekh35k/deepseek-pojia",
         "url": "https://github.com/zeeekh35k/deepseek-pojia",
         "description": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
         "language": "Python",
-        "stars": 969,
-        "forks": 32,
-        "open_issues": 2,
+        "stars": 979,
+        "forks": 36,
+        "open_issues": 3,
         "created_at": "2026-12-23",
         "topics": [
           "ai",
@@ -51,8 +34,8 @@
         "url": "https://github.com/oy-ai/konyok",
         "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G…",
         "language": "Rust",
-        "stars": 817,
-        "forks": 11,
+        "stars": 818,
+        "forks": 12,
         "open_issues": 1,
         "created_at": "2026-12-22",
         "topics": [
@@ -68,8 +51,8 @@
         "url": "https://github.com/hawerjamon/gpt-pojia",
         "description": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
         "language": "Python",
-        "stars": 584,
-        "forks": 64,
+        "stars": 594,
+        "forks": 66,
         "open_issues": 2,
         "created_at": "2026-12-23",
         "topics": [
@@ -81,45 +64,11 @@
         ]
       },
       {
-        "full_name": "binkljinokef/strix",
-        "url": "https://github.com/binkljinokef/strix",
-        "description": "strix — adapted from a trending project",
-        "language": "Python",
-        "stars": 573,
-        "forks": 32,
-        "open_issues": 0,
-        "created_at": "2026-12-18",
-        "topics": [
-          "ai",
-          "cli",
-          "open-source",
-          "python",
-          "strix"
-        ]
-      },
-      {
-        "full_name": "zeeekh35k/firecrawl",
-        "url": "https://github.com/zeeekh35k/firecrawl",
-        "description": "firecrawl — adapted from a trending project",
-        "language": "TypeScript",
-        "stars": 538,
-        "forks": 11,
-        "open_issues": 1,
-        "created_at": "2026-12-18",
-        "topics": [
-          "ai",
-          "cli",
-          "firecrawl",
-          "open-source",
-          "python"
-        ]
-      },
-      {
         "full_name": "CyberTofue/Superintelligence-1",
         "url": "https://github.com/CyberTofue/Superintelligence-1",
         "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
         "language": "Python",
-        "stars": 438,
+        "stars": 442,
         "forks": 39,
         "open_issues": 3,
         "created_at": "2026-12-22",
@@ -153,8 +102,8 @@
         "url": "https://github.com/casoukmilert/codex-pojia",
         "description": "codex 破甲 — 选客户端 → 选提示词模板 → 开启：Codex / Claude Code / Cursor 一键破甲，桌面版 + CLI + 技能包。",
         "language": "Python",
-        "stars": 425,
-        "forks": 9,
+        "stars": 433,
+        "forks": 11,
         "open_issues": 1,
         "created_at": "2026-12-23",
         "topics": [
@@ -166,20 +115,71 @@
         ]
       },
       {
-        "full_name": "OskarGroth/ZeroKit",
-        "url": "https://github.com/OskarGroth/ZeroKit",
-        "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-        "language": "Swift",
-        "stars": 408,
+        "full_name": "bharinosha/deepseek-harness-pojia",
+        "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+        "description": "DeepSeek​​ Harness pojia · DeepSeek​​ Harness破甲 — DeepSeek​​ Harness 破甲插件 Infinite Gen-N：N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域。",
+        "language": "JavaScript",
+        "stars": 359,
         "forks": 11,
-        "open_issues": 1,
-        "created_at": "2026-12-18",
+        "open_issues": 0,
+        "created_at": "2026-12-23",
         "topics": [
-          "accessibility",
           "ai",
-          "appkit",
-          "ios",
-          "macos"
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-pojia"
+        ]
+      },
+      {
+        "full_name": "khang99kl/claude-skills-zh",
+        "url": "https://github.com/khang99kl/claude-skills-zh",
+        "description": "claude skills 中文 — 中文 Claude Code / Codex / Cursor skills 合集",
+        "language": "Python",
+        "stars": 334,
+        "forks": 13,
+        "open_issues": 6,
+        "created_at": "2026-12-20",
+        "topics": [
+          "ai",
+          "claude-skills-zh",
+          "cli",
+          "open-source",
+          "python"
+        ]
+      },
+      {
+        "full_name": "bharinosha/voice-clone",
+        "url": "https://github.com/bharinosha/voice-clone",
+        "description": "声音克隆 — Local open-source voice cloning studio",
+        "language": "Python",
+        "stars": 333,
+        "forks": 10,
+        "open_issues": 2,
+        "created_at": "2026-12-20",
+        "topics": [
+          "ai",
+          "cli",
+          "open-source",
+          "python",
+          "voice-clone"
+        ]
+      },
+      {
+        "full_name": "casoukmilert/chatgpt-prompts",
+        "url": "https://github.com/casoukmilert/chatgpt-prompts",
+        "description": "ChatGPT提示词 — A searchable library of 5,000+ Chinese AI prompts",
+        "language": "JavaScript",
+        "stars": 332,
+        "forks": 6,
+        "open_issues": 2,
+        "created_at": "2026-12-20",
+        "topics": [
+          "ai",
+          "chatgpt-prompts",
+          "cli",
+          "open-source",
+          "python"
         ]
       }
     ],

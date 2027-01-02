@@ -1,6 +1,6 @@
 # GitHub Open-Source Radar
 
-> Last updated: **2027-01-01 20:00 UTC** (`2027-01-01T20:45:12Z`)
+> Last updated: **2027-01-02 08:00 UTC** (`2027-01-02T08:57:10Z`)
 
 Tracking newly created rising repositories from the last **14 days**.
 
@@ -8,16 +8,16 @@ Tracking newly created rising repositories from the last **14 days**.
 
 | Repository | Description | Language | Stars | Forks | Created |
 |---|---|---|---:|---:|---|
-| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending… | `Swift` | 3434 | 276 | 2026-12-19 |
-| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。 | `Python` | 969 | 32 | 2026-12-23 |
-| [oy-ai/konyok](https://github.com/oy-ai/konyok) | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G… | `Rust` | 817 | 11 | 2026-12-22 |
-| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。 | `Python` | 584 | 64 | 2026-12-23 |
-| [binkljinokef/strix](https://github.com/binkljinokef/strix) | strix — adapted from a trending project | `Python` | 573 | 32 | 2026-12-18 |
-| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) | firecrawl — adapted from a trending project | `TypeScript` | 538 | 11 | 2026-12-18 |
-| [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) | Superintelligence 1: 72.9M SOTA frontier reasoning language model | `Python` | 438 | 39 | 2026-12-22 |
+| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。 | `Python` | 979 | 36 | 2026-12-23 |
+| [oy-ai/konyok](https://github.com/oy-ai/konyok) | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G… | `Rust` | 818 | 12 | 2026-12-22 |
+| [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。 | `Python` | 594 | 66 | 2026-12-23 |
+| [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) | Superintelligence 1: 72.9M SOTA frontier reasoning language model | `Python` | 442 | 39 | 2026-12-22 |
 | [hawerjamon/claude-prompts](https://github.com/hawerjamon/claude-prompts) | Claude提示词 — Claude Code skill: hand-drawn style prompt recipes | `Python` | 435 | 8 | 2026-12-20 |
-| [casoukmilert/codex-pojia](https://github.com/casoukmilert/codex-pojia) | codex 破甲 — 选客户端 → 选提示词模板 → 开启：Codex / Claude Code / Cursor 一键破甲，桌面版 + CLI + 技能包。 | `Python` | 425 | 9 | 2026-12-23 |
-| [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit) | An exploration of direct-to-Metal UI for Apple platforms in the agentic era. | `Swift` | 408 | 11 | 2026-12-18 |
+| [casoukmilert/codex-pojia](https://github.com/casoukmilert/codex-pojia) | codex 破甲 — 选客户端 → 选提示词模板 → 开启：Codex / Claude Code / Cursor 一键破甲，桌面版 + CLI + 技能包。 | `Python` | 433 | 11 | 2026-12-23 |
+| [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia) | DeepSeek​​ Harness pojia · DeepSeek​​ Harness破甲 — DeepSeek​​ Harness 破甲插件 Infinite Gen-N：N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域。 | `JavaScript` | 359 | 11 | 2026-12-23 |
+| [khang99kl/claude-skills-zh](https://github.com/khang99kl/claude-skills-zh) | claude skills 中文 — 中文 Claude Code / Codex / Cursor skills 合集 | `Python` | 334 | 13 | 2026-12-20 |
+| [bharinosha/voice-clone](https://github.com/bharinosha/voice-clone) | 声音克隆 — Local open-source voice cloning studio | `Python` | 333 | 10 | 2026-12-20 |
+| [casoukmilert/chatgpt-prompts](https://github.com/casoukmilert/chatgpt-prompts) | ChatGPT提示词 — A searchable library of 5,000+ Chinese AI prompts | `JavaScript` | 332 | 6 | 2026-12-20 |
 
 ## Developer Tools
 
