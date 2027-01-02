@@ -7,7 +7,7 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 - **arXiv CS & AI Research** — Latest preprints from `cs.AI`, `cs.LG`, `cs.CL`, `cs.CR`, and `cs.SE`
 - **Security Alerts** — CISA Known Exploited Vulnerabilities (KEV) & GitHub Security Advisories
 
-> **Last Refreshed:** `2027-01-01 20:00 UTC` · **Days Tracked:** `12` · **Total Snapshots:** `83`
+> **Last Refreshed:** `2027-01-02 06:00 UTC` · **Days Tracked:** `13` · **Total Snapshots:** `86`
 
 ## Live Trend Dashboard
 
@@ -17,28 +17,28 @@ An automated, zero-API-key **Tech, AI, Open-Source & Security Intelligence Hub**
 
 | Feed | Latest Update | Summary | Raw Data |
 |---|---|---|---|
-| [Hacker News](feeds/hackernews.md) | `2027-01-01 12:00 UTC` | Avg score `275.4` · `1505` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
-| [GitHub Radar](feeds/github_radar.md) | `2027-01-01 12:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
+| [Hacker News](feeds/hackernews.md) | `2027-01-02 01:00 UTC` | Avg score `234.5` · `1741` comments | [JSON](data/hackernews/latest.json) · [CSV](data/hackernews/history.csv) |
+| [GitHub Radar](feeds/github_radar.md) | `2027-01-01 20:00 UTC` | `40` repos · top `14206★` | [JSON](data/github_radar/latest.json) · [CSV](data/github_radar/history.csv) |
 | [arXiv Research](feeds/arxiv.md) | `2027-01-01 12:00 UTC` | `20` latest papers | [JSON](data/arxiv/latest.json) · [CSV](data/arxiv/history.csv) |
 | [Security Alerts](feeds/security.md) | `2026-12-31 22:00 UTC` | `1883` KEV CVEs · `15` GHSAs | [JSON](data/security/latest.json) · [CSV](data/security/history.csv) |
 
-**Recent Daily Digests:** [2027-01-01](digests/2027-01-01.md) · [2026-12-31](digests/2026-12-31.md) · [2026-12-30](digests/2026-12-30.md) · [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md) · [2026-12-26](digests/2026-12-26.md)
+**Recent Daily Digests:** [2027-01-02](digests/2027-01-02.md) · [2027-01-01](digests/2027-01-01.md) · [2026-12-31](digests/2026-12-31.md) · [2026-12-30](digests/2026-12-30.md) · [2026-12-29](digests/2026-12-29.md) · [2026-12-28](digests/2026-12-28.md) · [2026-12-27](digests/2026-12-27.md)
 
 ## Current Highlights
 
 ### Top Hacker News Stories
 
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) — **498 pts**, 128 comments ([HN](https://news.ycombinator.com/item?id=51143884))
-- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) — **660 pts**, 132 comments ([HN](https://news.ycombinator.com/item?id=51137492))
-- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) — **243 pts**, 73 comments ([HN](https://news.ycombinator.com/item?id=51143406))
-- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) — **102 pts**, 30 comments ([HN](https://news.ycombinator.com/item?id=51144190))
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) — **898 pts**, 225 comments ([HN](https://news.ycombinator.com/item?id=51136885))
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) — **268 pts**, 249 comments ([HN](https://news.ycombinator.com/item?id=51147014))
+- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) — **684 pts**, 231 comments ([HN](https://news.ycombinator.com/item?id=51148915))
+- [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) — **168 pts**, 94 comments ([HN](https://news.ycombinator.com/item?id=51146566))
+- [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh) — **114 pts**, 28 comments ([HN](https://news.ycombinator.com/item?id=51092557))
+- [OpenAudible Has Been Discontinued](https://openaudible.org/) — **18 pts**, 7 comments ([HN](https://news.ycombinator.com/item?id=51154626))
 
 ### Rising GitHub Repositories
 
 - **AI & ML:** [PycKamil/skyfall](https://github.com/PycKamil/skyfall) (3434★, `Swift`) — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands…
 - **Developer Tools:** [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) (1679★, `Rust`) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for…
-- **Security & Privacy:** [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) (642★, `Rust`) — For developers using AI coding agents, Cursor Rules is the rules file collection that enc…
+- **Security & Privacy:** [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) (681★, `Rust`) — For developers using AI coding agents, Cursor Rules is the rules file collection that enc…
 - **Systems & Cloud:** [fursonek/smooth](https://github.com/fursonek/smooth) (14206★, `Rust`) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
 ### Latest arXiv Preprints
